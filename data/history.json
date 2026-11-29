@@ -1,107 +1,5 @@
 [
   {
-    "timestamp": "2026-11-28T04:15:24.634167+09:00",
-    "label": "04:15",
-    "items": [
-      {
-        "keyword": "파기환송",
-        "traffic_raw": "5000+",
-        "traffic": 5000,
-        "news": {
-          "title": "“12·3 계엄은 내란 아니다” 31%, 2년 새 내란인식 14%P 줄어···조희대 탄핵 찬성 35%·반대 42%[한국갤럽]",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202611271047001"
-        }
-      },
-      {
-        "keyword": "교사",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "교실서 담임 머리채 폭행…\"누가 유출\" 학부모 진정 결국",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008866807"
-        }
-      },
-      {
-        "keyword": "박서진",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "'장구의 신' 박서진, 하다하다 5억짜리 장구까지 연주 '초긴장'(살림남)",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/11/27/MM3TONLEMMYWMNLDGM3GMYZYHA/"
-        }
-      },
-      {
-        "keyword": "온두라스 u-17 대 일본 u-17",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "FIFA U-17 World Cup - Japan beat Honduras to advance",
-          "source": "The AFC",
-          "url": "https://www.the-afc.com/en/national/fifa_u-17_world_cup.html/news/japan-beat-honduras-to-advance"
-        }
-      },
-      {
-        "keyword": "굿파트너2",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "‘굿파트너2’ 장나라·박해진, 수임 경쟁 불붙었다…김혜윤의 위기 돌파는?",
-          "source": "제민일보",
-          "url": "http://www.jemin.com/news/articleView.html?idxno=848665"
-        }
-      },
-      {
-        "keyword": "강지영",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "[방송소식] MBC라디오, 다음 달 1일 'FM4U 패밀리데이'",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261127082100005"
-        }
-      },
-      {
-        "keyword": "국군간호사관학교",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": null
-      },
-      {
-        "keyword": "연애남매2",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "만난 지 24시간도 안 됐는데 스킨십…‘연애남매2’ 오늘 첫 공개",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/ent/article/all/20261127/135102776/1"
-        }
-      },
-      {
-        "keyword": "신지아",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "피겨 신지아, 개인 최고 75.31점으로 시니어 GP 6차 쇼트 2위",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8724677"
-        }
-      },
-      {
-        "keyword": "금새록",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "연우 \"급격한 다이어트 면역력 떨어져…많이 울었다\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261127_0003885403"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-28T11:21:53.971788+09:00",
     "label": "11:21",
     "items": [
@@ -509,6 +407,108 @@
           "title": "[데이비스컵] 리턴하는 푸에츠",
           "source": "국제뉴스",
           "url": "https://www.gukjenews.com/news/articleView.html?idxno=3764705"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-11-29T17:09:11.675920+09:00",
+    "label": "17:09",
+    "items": [
+      {
+        "keyword": "상속",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "“집 줬더니 연락 끊겨”…증여한 집 다시 돌려받을 수 있나 [상속리포트]",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261127/135103376/2"
+        }
+      },
+      {
+        "keyword": "건강",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "건강검진서 폐암 놓친 의사…3억5천만원 이상 배상 판결",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261127048400051"
+        }
+      },
+      {
+        "keyword": "경남 대 서울e",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "K리그2 3위 싸움 최종 승자는 서울 이랜드...대구FC, 후반 동점골 허용해 4위로",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/football/2026/11/29/4AUKPVJENZBF3HX37JM36AUQFE/"
+        }
+      },
+      {
+        "keyword": "이노스페이스",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "이노스페이스, 내일 새벽 로켓 ‘세빛’ 3개월 만에 재발사 도전",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/science/2026/11/29/YD5DCYLPLBFWLK65TVJM7MI5HI/"
+        }
+      },
+      {
+        "keyword": "뇌물",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "'1천178억원 뇌물죄'…中광시자치구 전 주석 사형 집행유예",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261127166600089"
+        }
+      },
+      {
+        "keyword": "박재현",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "양육비 못 준 적도...'서프라이즈 장동건' 베트남서 새출발 - 머니투데이",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/11/29/2026112908235282855"
+        }
+      },
+      {
+        "keyword": "충남 아산 fc 대 부산",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": null
+      },
+      {
+        "keyword": "예멘",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "후티-사우디, 수도 겨냥해 맞불 난타전…무력 충돌 격화",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261129008300009"
+        }
+      },
+      {
+        "keyword": "정유공장",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "태국 방콕 정유공장 폭발…7명 부상·주민 대피",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8724635"
+        }
+      },
+      {
+        "keyword": "포틀랜드 팀버스 대 댈러스",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "Matchday | Timbers with must-win Game 2 battle Saturday against FC Dallas",
+          "source": "Portland Timbers",
+          "url": "https://www.timbers.com/news/matchday-timbers-with-must-win-game-2-battle-saturday-against-fc-dallas"
         }
       }
     ]

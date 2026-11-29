@@ -1,105 +1,101 @@
 {
-  "timestamp": "2026-11-29T09:55:28.728268+09:00",
-  "label": "09:55",
+  "timestamp": "2026-11-29T17:09:11.675920+09:00",
+  "label": "17:09",
   "items": [
     {
-      "keyword": "연금",
-      "traffic_raw": "10000+",
-      "traffic": 10000,
+      "keyword": "상속",
+      "traffic_raw": "2000+",
+      "traffic": 2000,
       "news": {
-        "title": "고수의 퇴직연금 세 원칙…\"쏠림 방지·분산 투자·목표 수익률 설정\"",
-        "source": "마켓인",
-        "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01256246645650640"
+        "title": "“집 줬더니 연락 끊겨”…증여한 집 다시 돌려받을 수 있나 [상속리포트]",
+        "source": "동아일보",
+        "url": "https://www.donga.com/news/Economy/article/all/20261127/135103376/2"
       }
     },
     {
-      "keyword": "사랑이 온다",
+      "keyword": "건강",
+      "traffic_raw": "2000+",
+      "traffic": 2000,
+      "news": {
+        "title": "건강검진서 폐암 놓친 의사…3억5천만원 이상 배상 판결",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261127048400051"
+      }
+    },
+    {
+      "keyword": "경남 대 서울e",
       "traffic_raw": "1000+",
       "traffic": 1000,
       "news": {
-        "title": "＂키우는 건 아무나 못 해＂윤하빈에게 해답을 준 박수오 [사랑이 온다] | KBS 261128 방송",
-        "source": "대한민국 대표 공영미디어 KBS",
-        "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206512-01-000_MFSC11&program_code=T2026-0039&program_id=PS-2026206512-01-000&section_code=03&broadcast_complete_yn=N&section_id=27798"
-      }
-    },
-    {
-      "keyword": "lpga",
-      "traffic_raw": "500+",
-      "traffic": 500,
-      "news": {
-        "title": "LPGA Golfer Kim Kaufman Opens Up About Breast Cancer Diagnosis",
-        "source": "Breast Cancer Research Foundation | BCRF",
-        "url": "https://www.bcrf.org/blog/kim-kaufman-breast-cancer-survivor-story/"
-      }
-    },
-    {
-      "keyword": "테슬라",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "테슬라 유럽 자율주행 승인 또 연기…기존 허가도 무효 가능성",
-        "source": "글로벌이코노믹",
-        "url": "https://www.g-enews.com/article/Global-Biz/2026/11/2026112618173971829a1f309431_1"
-      }
-    },
-    {
-      "keyword": "배우",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "키 190cm '문짝남신' 男 배우에 푹 빠지더니…한국인 '열광' [김예랑의 K컬처인사이드]",
-        "source": "한국경제",
-        "url": "https://www.hankyung.com/article/202611274681H"
-      }
-    },
-    {
-      "keyword": "예산",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "교통·의료·농업 지원 줄줄이 감액…제주 내년 예산 진통",
-        "source": "제민일보",
-        "url": "https://www.jemin.com/news/articleView.html?idxno=848790"
-      }
-    },
-    {
-      "keyword": "휴온스 pba 챔피언십",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "‘당구 여신’ 정수빈, ‘무적’ 김가영 또 꺾었다 ... 시즌 2승째",
+        "title": "K리그2 3위 싸움 최종 승자는 서울 이랜드...대구FC, 후반 동점골 허용해 4위로",
         "source": "조선일보",
-        "url": "https://www.chosun.com/sports/sports_general/2026/11/29/7LRD23XDXFE37CO4SOL3WDAWGM/"
+        "url": "https://www.chosun.com/sports/football/2026/11/29/4AUKPVJENZBF3HX37JM36AUQFE/"
       }
     },
     {
-      "keyword": "순찰",
+      "keyword": "이노스페이스",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "'순찰 시간에 족구' 파출소 경찰관, 중징계 불복 소송 패소",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261127159400054"
+        "title": "이노스페이스, 내일 새벽 로켓 ‘세빛’ 3개월 만에 재발사 도전",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/science/2026/11/29/YD5DCYLPLBFWLK65TVJM7MI5HI/"
       }
     },
     {
-      "keyword": "조선민주주의인민공화국",
-      "traffic_raw": "100+",
-      "traffic": 100,
+      "keyword": "뇌물",
+      "traffic_raw": "200+",
+      "traffic": 200,
       "news": {
-        "title": "[한반도브리핑] 외교·안보 '자주파' 동반 퇴진…김정은, 핵시설 시찰",
+        "title": "'1천178억원 뇌물죄'…中광시자치구 전 주석 사형 집행유예",
         "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/MYH20261128008800038"
+        "url": "https://www.yna.co.kr/view/AKR20261127166600089"
       }
     },
     {
-      "keyword": "데이비스컵",
+      "keyword": "박재현",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "양육비 못 준 적도...'서프라이즈 장동건' 베트남서 새출발 - 머니투데이",
+        "source": "머니투데이",
+        "url": "https://www.mt.co.kr/entertainment/2026/11/29/2026112908235282855"
+      }
+    },
+    {
+      "keyword": "충남 아산 fc 대 부산",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": null
+    },
+    {
+      "keyword": "예멘",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "[데이비스컵] 리턴하는 푸에츠",
-        "source": "국제뉴스",
-        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3764705"
+        "title": "후티-사우디, 수도 겨냥해 맞불 난타전…무력 충돌 격화",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261129008300009"
+      }
+    },
+    {
+      "keyword": "정유공장",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "태국 방콕 정유공장 폭발…7명 부상·주민 대피",
+        "source": "KBS 뉴스",
+        "url": "https://news.kbs.co.kr/news/view.do?ncd=8724635"
+      }
+    },
+    {
+      "keyword": "포틀랜드 팀버스 대 댈러스",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "Matchday | Timbers with must-win Game 2 battle Saturday against FC Dallas",
+        "source": "Portland Timbers",
+        "url": "https://www.timbers.com/news/matchday-timbers-with-must-win-game-2-battle-saturday-against-fc-dallas"
       }
     }
   ]
