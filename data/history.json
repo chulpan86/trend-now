@@ -516,5 +516,111 @@
         "news": null
       }
     ]
+  },
+  {
+    "timestamp": "2026-11-30T14:07:04.627819+09:00",
+    "label": "14:07",
+    "items": [
+      {
+        "keyword": "세종중학교",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "[속보] 세종 한 중학교서 교직원 3명 흉기 피습…40대 피의자 검거",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725908"
+        }
+      },
+      {
+        "keyword": "체포",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "한양대 논술고사서 ‘초소형 카메라’ 걸렸다···경찰, 부정행위 혐의 수험생 수사 중",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202611301023001"
+        }
+      },
+      {
+        "keyword": "농구",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "‘통한의 2초’ 남자 농구 대표팀 사우디에 역전패",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725788"
+        }
+      },
+      {
+        "keyword": "손태영",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "손태영, 권상우 판박이 아들에 \"듬직해…피로가 녹아\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261129_0003887732"
+        }
+      },
+      {
+        "keyword": "김장훈",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "200억 기부 김장훈 \"전 재산 3000만원\"…네티즌 \"설마\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261129_0003887812"
+        }
+      },
+      {
+        "keyword": "잔도",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "전국 8도 절벽 위를 걷다 [잔도 특집 Best 8]",
+          "source": "월간산",
+          "url": "https://san.chosun.com/news/articleView.html?idxno=26278"
+        }
+      },
+      {
+        "keyword": "스페이스x",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "테슬라 주주에 20% 웃돈 줄까…스페이스X와 합병 협상 구체화",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Inter/article/all/20261130/135113903/1"
+        }
+      },
+      {
+        "keyword": "파산",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "美 유나이티드피델리티은행 파산…퍼스트시티즌스가 예금·자산 인수",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447061"
+        }
+      },
+      {
+        "keyword": "포브스",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "암호화폐 3대 스타트업 실패…포브스 ‘불명예의 전당' 선정",
+          "source": "BeInCrypto",
+          "url": "https://kr.beincrypto.com/crypto-founders-forbes-hall-of-shame/"
+        }
+      },
+      {
+        "keyword": "warriors vs clippers",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "Warriors Face Clippers as Curry Absence Exposes Roster Problems",
+          "source": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/warriors-clippers-curry-absence"
+        }
+      }
+    ]
   }
 ]
