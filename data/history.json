@@ -1,213 +1,5 @@
 [
   {
-    "timestamp": "2026-11-29T17:09:11.675920+09:00",
-    "label": "17:09",
-    "items": [
-      {
-        "keyword": "상속",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "“집 줬더니 연락 끊겨”…증여한 집 다시 돌려받을 수 있나 [상속리포트]",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Economy/article/all/20261127/135103376/2"
-        }
-      },
-      {
-        "keyword": "건강",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "건강검진서 폐암 놓친 의사…3억5천만원 이상 배상 판결",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261127048400051"
-        }
-      },
-      {
-        "keyword": "경남 대 서울e",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "K리그2 3위 싸움 최종 승자는 서울 이랜드...대구FC, 후반 동점골 허용해 4위로",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/football/2026/11/29/4AUKPVJENZBF3HX37JM36AUQFE/"
-        }
-      },
-      {
-        "keyword": "이노스페이스",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "이노스페이스, 내일 새벽 로켓 ‘세빛’ 3개월 만에 재발사 도전",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/science/2026/11/29/YD5DCYLPLBFWLK65TVJM7MI5HI/"
-        }
-      },
-      {
-        "keyword": "뇌물",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "'1천178억원 뇌물죄'…中광시자치구 전 주석 사형 집행유예",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261127166600089"
-        }
-      },
-      {
-        "keyword": "박재현",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "양육비 못 준 적도...'서프라이즈 장동건' 베트남서 새출발 - 머니투데이",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/11/29/2026112908235282855"
-        }
-      },
-      {
-        "keyword": "충남 아산 fc 대 부산",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": null
-      },
-      {
-        "keyword": "예멘",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "후티-사우디, 수도 겨냥해 맞불 난타전…무력 충돌 격화",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261129008300009"
-        }
-      },
-      {
-        "keyword": "정유공장",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "태국 방콕 정유공장 폭발…7명 부상·주민 대피",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8724635"
-        }
-      },
-      {
-        "keyword": "포틀랜드 팀버스 대 댈러스",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "Matchday | Timbers with must-win Game 2 battle Saturday against FC Dallas",
-          "source": "Portland Timbers",
-          "url": "https://www.timbers.com/news/matchday-timbers-with-must-win-game-2-battle-saturday-against-fc-dallas"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-11-30T02:17:48.729431+09:00",
-    "label": "02:17",
-    "items": [
-      {
-        "keyword": "바르셀로나",
-        "traffic_raw": "10000+",
-        "traffic": 10000,
-        "news": {
-          "title": "이강인, 73일 만에 시즌 3호골…아틀레티코, 엘체에 3-2 승리",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725309"
-        }
-      },
-      {
-        "keyword": "프리미어리그 순위",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "마레스카, \"우리는 발전과 미래를 만드는 데 집중하고 있다\"",
-          "source": "Manchester City FC",
-          "url": "https://kr.mancity.com/news/mens/enzo-maresca-arsenal-manchester-city-manager-preview-63931398"
-        }
-      },
-      {
-        "keyword": "deportivo vs barcelona",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "Deportivo - Barcelona en directo | Cubarsí y Olmo vuelven al once",
-          "source": "EL PAÍS",
-          "url": "https://elpais.com/deportes/futbol/2026-11-29/deportivo-barcelona-en-directo-el-partido-de-la-liga-en-vivo.html"
-        }
-      },
-      {
-        "keyword": "arsenal vs man city",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "Arsenal vs Man City LIVE: Premier League score, commentary, stats & updates",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cjr4gwnw4674t"
-        }
-      },
-      {
-        "keyword": "sunderland vs spurs",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "Sunderland 0-2 Tottenham: James Maddison's double downs 10-man Sunderland after Thomas Meunier's red card",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/13613234/sunderland-0-2-tottenham-james-maddisons-double-downs-10-man-sunderland-after-thomas-meuniers-red-card"
-        }
-      },
-      {
-        "keyword": "피에르에므리크 오바메양",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "Aubameyang escapes injury in car crash ahead of Barcelona clash",
-          "source": "Vanguard News",
-          "url": "https://www.vanguardngr.com/2026/11/aubameyang-escapes-injury-in-car-crash-ahead-of-barcelona-clash/"
-        }
-      },
-      {
-        "keyword": "프리미어리그 경기",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "호앙 안 지아 라이, 맨체스터 유나이티드, 레알 마드리드 경기를 어디서 생중계로 볼 수 있나요?",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/xem-truc-tiep-hoang-anh-gia-lai-man-united-va-real-madrid-tren-kenh-nao"
-        }
-      },
-      {
-        "keyword": "김재윤",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "‘세이브왕’ 삼성 김재윤 “내년엔 KS 우승 마운드 직접 지키고파”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725370"
-        }
-      },
-      {
-        "keyword": "크리스탈 팰리스",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "감독도 바꿨는데…맨유, 안방서 브렌트퍼드에 89년 만의 패배",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261129017900007"
-        }
-      },
-      {
-        "keyword": "rsa",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-11-30T08:29:32.494079+09:00",
     "label": "08:29",
     "items": [
@@ -513,6 +305,112 @@
           "title": "'달이 뜨는 강’은 주연 교체까지 감행했다…‘시그널2’와 무엇이 달랐나",
           "source": "YTN",
           "url": "https://www.ytn.co.kr/_sn/0117_202611260823416232"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T17:06:46.800483+09:00",
+    "label": "17:06",
+    "items": [
+      {
+        "keyword": "다올투자증권",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "유진투자증권, 3002억원에 다올투자증권 품는다…합병 추진(종합)",
+          "source": "마켓인",
+          "url": "https://marketin.edaily.co.kr/News/Read?newsId=03998326645674256"
+        }
+      },
+      {
+        "keyword": "식중독",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "[부산소식] 부산시, 식약처 식중독 예방관리 최우수기관",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261130014500051"
+        }
+      },
+      {
+        "keyword": "헬로 키티 리 유저 블컵",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "스타벅스, 헬로키티 한정판 상품 출시 1분만에 품절… 연말 특수 공략 통했다",
+          "source": "브릿지경제",
+          "url": "https://www.viva100.com/article/20261201500454"
+        }
+      },
+      {
+        "keyword": "적금",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "“주식은 무서워”…연4% 따박따박, 예금에 다시 눈길",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/economy/finance/1289829.html"
+        }
+      },
+      {
+        "keyword": "김보규",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "'코미디에 빠지다' 활약 개그맨 MC캉캉, 45세로 별세",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261201108000005"
+        }
+      },
+      {
+        "keyword": "프라페",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "\"초코칩인 줄 알았는데\"...천안 카페 프라페서 나온 알갱이의 정체 [자막뉴스]",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0134_202611301855308754"
+        }
+      },
+      {
+        "keyword": "렉스턴 phev",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "하이브리드로 돌아온 렉스턴…충전·주유 한 번에 1191㎞ 달린다",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/auto/2026/12/01/RRDG2IY3EBDKLEWRPOLRGJBEME/"
+        }
+      },
+      {
+        "keyword": "한국은행",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "10월 거주자 외화예금 1,570억 달러 돌파…“달러화·기업예금 증가”",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725994"
+        }
+      },
+      {
+        "keyword": "한화시스템",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "한화시스템, 국방 초거대 AI 사업 수주…軍 지휘통제체계 지능화 나선다",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261201/135122486/1"
+        }
+      },
+      {
+        "keyword": "삼성생명",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "[단독] 삼성생명, 글로벌사업본부 신설…'해외 투자' 확대 속도 낸다",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612011371i"
         }
       }
     ]
