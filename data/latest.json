@@ -1,105 +1,105 @@
 {
-  "timestamp": "2026-12-01T17:06:46.800483+09:00",
-  "label": "17:06",
+  "timestamp": "2026-12-02T15:18:32.134965+09:00",
+  "label": "15:18",
   "items": [
     {
-      "keyword": "다올투자증권",
+      "keyword": "이상화",
+      "traffic_raw": "10000+",
+      "traffic": 10000,
+      "news": {
+        "title": "\"눈치 볼 수밖에\" 강남, 이상화와 결혼 7년만 합의서...왜?",
+        "source": "머니투데이",
+        "url": "https://www.mt.co.kr/entertainment/2026/12/02/2026120205445064373"
+      }
+    },
+    {
+      "keyword": "영동 고속도로",
       "traffic_raw": "5000+",
       "traffic": 5000,
       "news": {
-        "title": "유진투자증권, 3002억원에 다올투자증권 품는다…합병 추진(종합)",
-        "source": "마켓인",
-        "url": "https://marketin.edaily.co.kr/News/Read?newsId=03998326645674256"
-      }
-    },
-    {
-      "keyword": "식중독",
-      "traffic_raw": "2000+",
-      "traffic": 2000,
-      "news": {
-        "title": "[부산소식] 부산시, 식약처 식중독 예방관리 최우수기관",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261130014500051"
-      }
-    },
-    {
-      "keyword": "헬로 키티 리 유저 블컵",
-      "traffic_raw": "1000+",
-      "traffic": 1000,
-      "news": {
-        "title": "스타벅스, 헬로키티 한정판 상품 출시 1분만에 품절… 연말 특수 공략 통했다",
-        "source": "브릿지경제",
-        "url": "https://www.viva100.com/article/20261201500454"
-      }
-    },
-    {
-      "keyword": "적금",
-      "traffic_raw": "500+",
-      "traffic": 500,
-      "news": {
-        "title": "“주식은 무서워”…연4% 따박따박, 예금에 다시 눈길",
-        "source": "한겨레",
-        "url": "https://www.hani.co.kr/arti/economy/finance/1289829.html"
-      }
-    },
-    {
-      "keyword": "김보규",
-      "traffic_raw": "500+",
-      "traffic": 500,
-      "news": {
-        "title": "'코미디에 빠지다' 활약 개그맨 MC캉캉, 45세로 별세",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261201108000005"
-      }
-    },
-    {
-      "keyword": "프라페",
-      "traffic_raw": "500+",
-      "traffic": 500,
-      "news": {
-        "title": "\"초코칩인 줄 알았는데\"...천안 카페 프라페서 나온 알갱이의 정체 [자막뉴스]",
-        "source": "YTN",
-        "url": "https://www.ytn.co.kr/_ln/0134_202611301855308754"
-      }
-    },
-    {
-      "keyword": "렉스턴 phev",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "하이브리드로 돌아온 렉스턴…충전·주유 한 번에 1191㎞ 달린다",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/economy/auto/2026/12/01/RRDG2IY3EBDKLEWRPOLRGJBEME/"
-      }
-    },
-    {
-      "keyword": "한국은행",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "10월 거주자 외화예금 1,570억 달러 돌파…“달러화·기업예금 증가”",
-        "source": "KBS 뉴스",
-        "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725994"
-      }
-    },
-    {
-      "keyword": "한화시스템",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": {
-        "title": "한화시스템, 국방 초거대 AI 사업 수주…軍 지휘통제체계 지능화 나선다",
+        "title": "고속도로 잘못 진입한 승용차 역주행…버스 충돌해 80대 부부 사망",
         "source": "동아일보",
-        "url": "https://www.donga.com/news/Economy/article/all/20261201/135122486/1"
+        "url": "https://www.donga.com/news/Society/article/all/20261202/135126727/2"
       }
     },
     {
-      "keyword": "삼성생명",
+      "keyword": "경기남부광역철도",
+      "traffic_raw": "500+",
+      "traffic": 500,
+      "news": {
+        "title": "성남 지나는 ‘GTX-D’ 5차 국가철도망 반영…도촌야탑역 신설 대안되나",
+        "source": "경인일보",
+        "url": "https://www.kyeongin.com/article/1775822"
+      }
+    },
+    {
+      "keyword": "일본",
+      "traffic_raw": "500+",
+      "traffic": 500,
+      "news": {
+        "title": "여대생 떠민 중국 유학생…일본서 다시 떠오른 ‘한국인 이수현’ [현장영상]",
+        "source": "KBS 뉴스",
+        "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728140"
+      }
+    },
+    {
+      "keyword": "오마이뉴스",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "\"유시민 작가, 고맙다\"는 박용진의 반어법",
+        "source": "OhmyNews",
+        "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290525"
+      }
+    },
+    {
+      "keyword": "텔레비전",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "싼 맛에 중국산 TV 사는 줄 알았는데…2030 '뜻밖의 선택' [텔레비전(戰)]",
+        "source": "한국경제",
+        "url": "https://www.hankyung.com/article/202612012715g"
+      }
+    },
+    {
+      "keyword": "국채",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "'825조 원' 예산안 합의‥미래대응기금 신설",
+        "source": "MBC 뉴스",
+        "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6870289_36967.html"
+      }
+    },
+    {
+      "keyword": "구직",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "“400명 뽑는데 800명 몰렸다”…쿠팡 물류센터로 쏠린 구직 열기, 왜?",
+        "source": "동아일보",
+        "url": "https://www.donga.com/news/Society/article/all/20261202/135126635/1"
+      }
+    },
+    {
+      "keyword": "빈곤",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "[단독] 삼성생명, 글로벌사업본부 신설…'해외 투자' 확대 속도 낸다",
-        "source": "한국경제",
-        "url": "https://www.hankyung.com/article/202612011371i"
+        "title": "고령층, 지인과 만남 줄고 6.5년은 아픈 채 살아",
+        "source": "YTN 사이언스",
+        "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612021113581504"
+      }
+    },
+    {
+      "keyword": "미래에셋",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "[게시판] 미래에셋 런던법인, 英리테일 ETF 시장 유동성 공급",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261202071600008"
       }
     }
   ]

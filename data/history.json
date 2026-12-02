@@ -1,315 +1,5 @@
 [
   {
-    "timestamp": "2026-11-30T08:29:32.494079+09:00",
-    "label": "08:29",
-    "items": [
-      {
-        "keyword": "골프",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "16년 만의 우승 앤서니 김 \"얼굴 뼈 녹아 오른쪽 시력 40%만 남아\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/international/international_general/2026/11/29/TVDV25J5MBFI5MHBQB3H4CMAII/"
-        }
-      },
-      {
-        "keyword": "정준하",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "정준하 \"14살 아들, 지드래곤 '좋아요' 받고 기획사 연락 쏟아져\" - 머니투데이",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/11/29/2026112922195580642"
-        }
-      },
-      {
-        "keyword": "브레인악셀",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "“리트만점자, 12000원 올린 ‘브레인 악셀’ 중판 발행하려 했다”",
-          "source": "주간경향",
-          "url": "https://weekly.khan.co.kr/article/202611292315001"
-        }
-      },
-      {
-        "keyword": "갓세븐 마크",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "갓세븐 마크, 깜짝 결혼 발표…\"소중한 사람과 인생 함께하기로\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261130_0003887913"
-        }
-      },
-      {
-        "keyword": "한화에어로스페이스",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "한화에어로도 AI DC 시장 뛰어든 이유…무기 다음은 '군 데이터'",
-          "source": "Daum",
-          "url": "https://v.daum.net/v/YESwzKd8Ix"
-        }
-      },
-      {
-        "keyword": "thứ hạng của arsenal gặp man city",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "TRỰC TIẾPTrực tiếp Arsenal vs Manchester City: Arsenal nhỉnh hơn trước Manchester City, chưa có bàn thắng",
-          "source": "شبكة تواصل الإخبارية",
-          "url": "https://twaslnews1.twaslnews.com/8504893/"
-        }
-      },
-      {
-        "keyword": "비행기",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "“여진만 100회 이상”…미국 LA서 대규모 지진 발생 우려도",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725647"
-        }
-      },
-      {
-        "keyword": "트와이스",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "트와이스 미나, 끈 하나로 아찔한 뒤태…파격 백리스 [DA★]",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/ent/article/all/20261129/135108825/1"
-        }
-      },
-      {
-        "keyword": "김천시",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "MZ들 김천하면 김밥천국 떠오른다…덕분에 ‘도시 평판’ 3위",
-          "source": "미주중앙일보",
-          "url": "https://www.koreadaily.com/article/20261128130038025"
-        }
-      },
-      {
-        "keyword": "그래픽 처리 장치",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": null
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-11-30T14:07:04.627819+09:00",
-    "label": "14:07",
-    "items": [
-      {
-        "keyword": "세종중학교",
-        "traffic_raw": "5000+",
-        "traffic": 5000,
-        "news": {
-          "title": "[속보] 세종 한 중학교서 교직원 3명 흉기 피습…40대 피의자 검거",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725908"
-        }
-      },
-      {
-        "keyword": "체포",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "한양대 논술고사서 ‘초소형 카메라’ 걸렸다···경찰, 부정행위 혐의 수험생 수사 중",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202611301023001"
-        }
-      },
-      {
-        "keyword": "농구",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "‘통한의 2초’ 남자 농구 대표팀 사우디에 역전패",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725788"
-        }
-      },
-      {
-        "keyword": "손태영",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "손태영, 권상우 판박이 아들에 \"듬직해…피로가 녹아\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261129_0003887732"
-        }
-      },
-      {
-        "keyword": "김장훈",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "200억 기부 김장훈 \"전 재산 3000만원\"…네티즌 \"설마\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261129_0003887812"
-        }
-      },
-      {
-        "keyword": "잔도",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "전국 8도 절벽 위를 걷다 [잔도 특집 Best 8]",
-          "source": "월간산",
-          "url": "https://san.chosun.com/news/articleView.html?idxno=26278"
-        }
-      },
-      {
-        "keyword": "스페이스x",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "테슬라 주주에 20% 웃돈 줄까…스페이스X와 합병 협상 구체화",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Inter/article/all/20261130/135113903/1"
-        }
-      },
-      {
-        "keyword": "파산",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "美 유나이티드피델리티은행 파산…퍼스트시티즌스가 예금·자산 인수",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447061"
-        }
-      },
-      {
-        "keyword": "포브스",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "암호화폐 3대 스타트업 실패…포브스 ‘불명예의 전당' 선정",
-          "source": "BeInCrypto",
-          "url": "https://kr.beincrypto.com/crypto-founders-forbes-hall-of-shame/"
-        }
-      },
-      {
-        "keyword": "warriors vs clippers",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "Warriors Face Clippers as Curry Absence Exposes Roster Problems",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/warriors-clippers-curry-absence"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T02:46:14.020262+09:00",
-    "label": "02:46",
-    "items": [
-      {
-        "keyword": "김지찬",
-        "traffic_raw": "5000+",
-        "traffic": 5000,
-        "news": {
-          "title": "흥행에 기부까지 ‘겨울 야구’ 붐…야구팬들은 즐겁다",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Sports/article/all/20261130/135115940/1"
-        }
-      },
-      {
-        "keyword": "함덕주",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "KBO, 2027년 보류 선수 명단 공시…롯데 최다 62명",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261130161200007"
-        }
-      },
-      {
-        "keyword": "김병준",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "‘원조 친노’에서 보수 비대위원장까지…김병준 전 회장 별세",
-          "source": "한겨레",
-          "url": "https://www.hani.co.kr/arti/politics/politics_general/1289861.html"
-        }
-      },
-      {
-        "keyword": "일본",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "LG 트윈스, 일본 시부야서 팝업 행사…3일간 700여명 방문",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261130112400007"
-        }
-      },
-      {
-        "keyword": "유지애",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "'♥유지애' 곽시양, 결혼 소감 \"서로 아끼고 존중하며 잘 살 것\"",
-          "source": "MBC",
-          "url": "https://m.imbc.com/enews/view/526426"
-        }
-      },
-      {
-        "keyword": "김성원",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "김성원 국회의원, 의용소방대원 수당지급 의무화 법안 대표발의!",
-          "source": "일간투데이",
-          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=807080"
-        }
-      },
-      {
-        "keyword": "에코프로 비엠",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "에코프로비엠, 목표가 48% 하향…실적 회복 지연에 눈높이 조정-다올",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01420246645650968"
-        }
-      },
-      {
-        "keyword": "카드고릴라",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": null
-      },
-      {
-        "keyword": "그랜드 테프트 오토",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "[보안으로 본 게임] GTA 6, 범죄 활극에서 포착된 물리보안 요소는?",
-          "source": "보안뉴스",
-          "url": "https://www.boannews.com/news/articleView.html?idxno=147587"
-        }
-      },
-      {
-        "keyword": "조진웅",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "'달이 뜨는 강’은 주연 교체까지 감행했다…‘시그널2’와 무엇이 달랐나",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_sn/0117_202611260823416232"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-01T17:06:46.800483+09:00",
     "label": "17:06",
     "items": [
@@ -411,6 +101,112 @@
           "title": "[단독] 삼성생명, 글로벌사업본부 신설…'해외 투자' 확대 속도 낸다",
           "source": "한국경제",
           "url": "https://www.hankyung.com/article/202612011371i"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-02T15:18:32.134965+09:00",
+    "label": "15:18",
+    "items": [
+      {
+        "keyword": "이상화",
+        "traffic_raw": "10000+",
+        "traffic": 10000,
+        "news": {
+          "title": "\"눈치 볼 수밖에\" 강남, 이상화와 결혼 7년만 합의서...왜?",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/02/2026120205445064373"
+        }
+      },
+      {
+        "keyword": "영동 고속도로",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "고속도로 잘못 진입한 승용차 역주행…버스 충돌해 80대 부부 사망",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261202/135126727/2"
+        }
+      },
+      {
+        "keyword": "경기남부광역철도",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "성남 지나는 ‘GTX-D’ 5차 국가철도망 반영…도촌야탑역 신설 대안되나",
+          "source": "경인일보",
+          "url": "https://www.kyeongin.com/article/1775822"
+        }
+      },
+      {
+        "keyword": "일본",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "여대생 떠민 중국 유학생…일본서 다시 떠오른 ‘한국인 이수현’ [현장영상]",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728140"
+        }
+      },
+      {
+        "keyword": "오마이뉴스",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "\"유시민 작가, 고맙다\"는 박용진의 반어법",
+          "source": "OhmyNews",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290525"
+        }
+      },
+      {
+        "keyword": "텔레비전",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "싼 맛에 중국산 TV 사는 줄 알았는데…2030 '뜻밖의 선택' [텔레비전(戰)]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612012715g"
+        }
+      },
+      {
+        "keyword": "국채",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "'825조 원' 예산안 합의‥미래대응기금 신설",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6870289_36967.html"
+        }
+      },
+      {
+        "keyword": "구직",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "“400명 뽑는데 800명 몰렸다”…쿠팡 물류센터로 쏠린 구직 열기, 왜?",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261202/135126635/1"
+        }
+      },
+      {
+        "keyword": "빈곤",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "고령층, 지인과 만남 줄고 6.5년은 아픈 채 살아",
+          "source": "YTN 사이언스",
+          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612021113581504"
+        }
+      },
+      {
+        "keyword": "미래에셋",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "[게시판] 미래에셋 런던법인, 英리테일 ETF 시장 유동성 공급",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261202071600008"
         }
       }
     ]
