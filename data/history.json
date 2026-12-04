@@ -206,5 +206,111 @@
         }
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-05T00:31:03.251437+09:00",
+    "label": "00:31",
+    "items": [
+      {
+        "keyword": "박철규",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "\"분유 먹이느라\" 생방송 지각?...9개월 딸 안고 등장한 박철규 아나",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/04/2026120417353075590"
+        }
+      },
+      {
+        "keyword": "문희경",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "61세 문희경, 라인댄스 세계대회 1위…‘나잇살’ 관리에도 도움 될까 [바디플랜]",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Culture/article/all/20261204/135143023/2"
+        }
+      },
+      {
+        "keyword": "경상북도",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "[산청소식]군, 산청향교 기로연 등",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261203_0003894448"
+        }
+      },
+      {
+        "keyword": "sbs",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "Jun Hyun-moo to Host MBC and SBS Entertainment Awards on Consecutive Days",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/04/YK34RLURIBG35BVH73VJY3IUKM/"
+        }
+      },
+      {
+        "keyword": "최형우",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "구자욱 떠나보낸 최형우…FA 선배의 묵직한 조언",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261204235430xKS"
+        }
+      },
+      {
+        "keyword": "정연",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "트와이스 정연, 슬림해지니 청순미 폭발..시선강탈",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/03/HFSDGZBWMJRGMNBXMM3TGN3GGQ/"
+        }
+      },
+      {
+        "keyword": "김용건",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "\"31년 떨어져 지냈다\"...박정수, 둘째 딸 생각에 '울컥'",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120320541450505"
+        }
+      },
+      {
+        "keyword": "온통대전",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "[기획]온통대전 2.0, 성적표는 '합격점'… 진짜 승부는 지금부터",
+          "source": "디트NEWS24",
+          "url": "https://www.dtnews24.com/news/articleView.html?idxno=818052"
+        }
+      },
+      {
+        "keyword": "부자 아빠 가난한 아빠",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "은행도 정부도 필요 없다더니…“재산 0원 될 수도” 비트코인 종말론 다시 고개 [이윤정 기자의 소소월드]",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612041022001"
+        }
+      },
+      {
+        "keyword": "한지민",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "\"떨어져 있고 싶어\" 한지민, '갱년기' 발언한 이서진에 거리두기",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/04/GRSWKNRTMQ2DGYZSHBQTIOJXMI/"
+        }
+      }
+    ]
   }
 ]
