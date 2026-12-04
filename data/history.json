@@ -1,107 +1,5 @@
 [
   {
-    "timestamp": "2026-12-03T17:28:09.616937+09:00",
-    "label": "17:28",
-    "items": [
-      {
-        "keyword": "김상욱",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "울산시민행동 \"김상욱 시장에 대한 정치적 공세 이제 그만\"",
-          "source": "OhmyNews",
-          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290970"
-        }
-      },
-      {
-        "keyword": "홍서범",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "'아들 불륜' 홍서범 조갑경, 딸 가게도 폐업…투자 실패 재조명",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120310202027154"
-        }
-      },
-      {
-        "keyword": "lg tv 매각",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "[단독]LG전자 TV사업 재편 추진..中업체 LCD TV 외주 확대 검토",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/industry/2026/12/03/2026120313490312921"
-        }
-      },
-      {
-        "keyword": "아동수당",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "내년 1월생부터 아동수당 월 20만원…첫째 낳으면 현금 1000만 원",
-          "source": "부산일보",
-          "url": "https://www.busan.com/view/busan/view.php?code=2026120307322552250"
-        }
-      },
-      {
-        "keyword": "비트코인 시세",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "비트코인, 6만달러 붕괴…한 달 새 23% 넘게 하락",
-          "source": "제민일보",
-          "url": "http://www.jemin.com/news/articleView.html?idxno=849545"
-        }
-      },
-      {
-        "keyword": "태권도",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "북한, 태권도 유네스코 인류무형유산 단독 등재...정부 '늑장 대응' 논란",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0106_202612031255584220"
-        }
-      },
-      {
-        "keyword": "정용진",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "문 닫은 홈플러스, 내일부터 점포당 5명만 남긴다…최소 운영체제 돌입",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Economy/article/all/20261203/135136218/1"
-        }
-      },
-      {
-        "keyword": "엔비디아 ceo 중국 ai 반도체 우회 반입 시인 관련 최신 뉴스 알려줘",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": null
-      },
-      {
-        "keyword": "최형우",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "'이럴수가' 12년 만에 우승했는데 왕조 꿈 물거품되나…'300억썰까지' 삼성, '구원 듀오' 지킬 수 있을까",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/baseball/2026/12/03/MJRWKNJQG5SDCMRUGU3TENZQGA/"
-        }
-      },
-      {
-        "keyword": "고속철도",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "라오스 ‘빚더미 철도’ 본 베트남의 손절… 중국 일대일로 남진 막혔다",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/international/china/2026/12/01/HGRSWHJJ6JARLPYJF2HXUGHGXU/"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-04T15:54:48.195184+09:00",
     "label": "15:54",
     "items": [
@@ -309,6 +207,112 @@
           "title": "\"떨어져 있고 싶어\" 한지민, '갱년기' 발언한 이서진에 거리두기",
           "source": "조선일보",
           "url": "https://www.chosun.com/entertainments/broadcast/2026/12/04/GRSWKNRTMQ2DGYZSHBQTIOJXMI/"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-05T07:53:21.084235+09:00",
+    "label": "07:53",
+    "items": [
+      {
+        "keyword": "날씨",
+        "traffic_raw": "500000+",
+        "traffic": 500000,
+        "news": {
+          "title": "[오늘 날씨] 전국 '최대 120㎜' 요란한 비…낮 기온 10~18도 포근",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2026/12/05/2026120417172695609"
+        }
+      },
+      {
+        "keyword": "thời tiết",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "Dự báo thời tiết đêm 4 và ngày 5/12",
+          "source": "Báo Lào Cai điện tử",
+          "url": "https://baolaocai.vn/du-bao-thoi-tiet-dem-4-va-ngay-512-post916175.html"
+        }
+      },
+      {
+        "keyword": "weather",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "Light rain to arrive in N.J. Friday night, followed by warm Saturday",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/news/weather-news/articles/light-rain-arrive-n-j-205145552.html"
+        }
+      },
+      {
+        "keyword": "สภาพอากาศ",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "มาแล้ว! กรมอุตุฯ คาดหมายอากาศ 7 วันข้างหน้า ตั้งแต่ 4 -10 ธ.ค.69",
+          "source": "แนวหน้า",
+          "url": "https://www.naewna.com/n/national-news/228086/"
+        }
+      },
+      {
+        "keyword": "погода",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "Прогноз погоды в Комсомольске-на-Амуре на субботу, 5 декабря",
+          "source": "Новости Хабаровска",
+          "url": "https://www.dvnovosti.ru/komsomolsk/2026/12/05/200061/"
+        }
+      },
+      {
+        "keyword": "반도체 산업",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "\"중국이 제일 무서워요\"…잘나가던 K반도체에 켜진 경고등 [분석+]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612040042g"
+        }
+      },
+      {
+        "keyword": "天気",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "12月5日(土) 各地の気温変化と最適な服装",
+          "source": "ウェザーニュース",
+          "url": "https://weathernews.jp/news/202612/040161/"
+        }
+      },
+      {
+        "keyword": "신상출시 편스토랑",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "“김장 400포기” 황윤성 가족 총출동…이찬원까지",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Entertainment/article/all/20261204/135141582/1"
+        }
+      },
+      {
+        "keyword": "오청원배 세계여자바둑대회",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "오유진, 루자 꺾고 16강 진출",
+          "source": "사이버오로",
+          "url": "https://www.cyberoro.com/news/news_view.oro?num=533001"
+        }
+      },
+      {
+        "keyword": "toulouse vs psg",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "Paris Saint-Germain player ratings vs Toulouse: Ferran Torres and Nuno Mendes impress as champions cruise in the pink city",
+          "source": "شبكة تواصل الإخبارية",
+          "url": "https://twaslnews1.twaslnews.com/8860328/"
         }
       }
     ]
