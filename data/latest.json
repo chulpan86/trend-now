@@ -1,101 +1,105 @@
 {
-  "timestamp": "2026-12-03T17:28:09.616937+09:00",
-  "label": "17:28",
+  "timestamp": "2026-12-04T15:54:48.195184+09:00",
+  "label": "15:54",
   "items": [
     {
-      "keyword": "김상욱",
+      "keyword": "번개",
       "traffic_raw": "2000+",
       "traffic": 2000,
       "news": {
-        "title": "울산시민행동 \"김상욱 시장에 대한 정치적 공세 이제 그만\"",
-        "source": "OhmyNews",
-        "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290970"
+        "title": "최대 120㎜...주말 전국에 겨울비 쏟아진다",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/national/transport-environment/2026/12/04/UVNP2DQSARGG3IH73RQGX6RAAU/"
       }
     },
     {
-      "keyword": "홍서범",
-      "traffic_raw": "2000+",
-      "traffic": 2000,
-      "news": {
-        "title": "'아들 불륜' 홍서범 조갑경, 딸 가게도 폐업…투자 실패 재조명",
-        "source": "머니투데이",
-        "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120310202027154"
-      }
-    },
-    {
-      "keyword": "lg tv 매각",
+      "keyword": "lg전자",
       "traffic_raw": "1000+",
       "traffic": 1000,
       "news": {
-        "title": "[단독]LG전자 TV사업 재편 추진..中업체 LCD TV 외주 확대 검토",
+        "title": "[단독]LG전자, TV사업 재편…中업체에 중저가 모델 넘긴다",
         "source": "머니투데이",
         "url": "https://www.mt.co.kr/industry/2026/12/03/2026120313490312921"
       }
     },
     {
-      "keyword": "아동수당",
+      "keyword": "하이마트",
+      "traffic_raw": "1000+",
+      "traffic": 1000,
+      "news": {
+        "title": "아이폰·갤럭시를 10원에 판다고?…10년 만에 '역대급 세일'",
+        "source": "한국경제",
+        "url": "https://www.hankyung.com/article/202612037928g"
+      }
+    },
+    {
+      "keyword": "단타",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "내년 1월생부터 아동수당 월 20만원…첫째 낳으면 현금 1000만 원",
-        "source": "부산일보",
-        "url": "https://www.busan.com/view/busan/view.php?code=2026120307322552250"
+        "title": "하이닉스로 14억 날리고도…63억 벌어들인 주식 고수 비법",
+        "source": "한국경제",
+        "url": "https://www.hankyung.com/article/2026120384817"
       }
     },
     {
-      "keyword": "비트코인 시세",
+      "keyword": "판결",
+      "traffic_raw": "500+",
+      "traffic": 500,
+      "news": {
+        "title": "서울버스 통상임금 기준 ‘209시간’ 인정…기사 1인당 2776만원 추가지급",
+        "source": "JTBC",
+        "url": "https://news.jtbc.co.kr/article/NB12331335"
+      }
+    },
+    {
+      "keyword": "인도네시아 대통령",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "비트코인, 6만달러 붕괴…한 달 새 23% 넘게 하락",
-        "source": "제민일보",
-        "url": "http://www.jemin.com/news/articleView.html?idxno=849545"
+        "title": "인니 대통령 \"지난달 2000억 달러 희토류 발견\"",
+        "source": "글로벌이코노믹",
+        "url": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120323094727888c1ed9d56c_1"
       }
     },
     {
-      "keyword": "태권도",
+      "keyword": "미국 항공 우주국",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "북한, 태권도 유네스코 인류무형유산 단독 등재...정부 '늑장 대응' 논란",
-        "source": "YTN",
-        "url": "https://www.ytn.co.kr/_ln/0106_202612031255584220"
+        "title": "미 NASA 달 탐사차 바퀴 중고장터 올렸다 덜미···전직 공군, 절도 혐의 인정",
+        "source": "경향신문",
+        "url": "https://www.khan.co.kr/article/202612041122011"
       }
     },
     {
-      "keyword": "정용진",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "문 닫은 홈플러스, 내일부터 점포당 5명만 남긴다…최소 운영체제 돌입",
-        "source": "동아일보",
-        "url": "https://www.donga.com/news/Economy/article/all/20261203/135136218/1"
-      }
-    },
-    {
-      "keyword": "엔비디아 ceo 중국 ai 반도체 우회 반입 시인 관련 최신 뉴스 알려줘",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": null
-    },
-    {
-      "keyword": "최형우",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "'이럴수가' 12년 만에 우승했는데 왕조 꿈 물거품되나…'300억썰까지' 삼성, '구원 듀오' 지킬 수 있을까",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/sports/baseball/2026/12/03/MJRWKNJQG5SDCMRUGU3TENZQGA/"
-      }
-    },
-    {
-      "keyword": "고속철도",
+      "keyword": "kma",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "라오스 ‘빚더미 철도’ 본 베트남의 손절… 중국 일대일로 남진 막혔다",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/international/china/2026/12/01/HGRSWHJJ6JARLPYJF2HXUGHGXU/"
+        "title": "Iowa gas price freefall continues",
+        "source": "KMAland.com",
+        "url": "https://www.kmaland.com/news/iowa-gas-price-freefall-continues/article_fbfb4d35-d002-4dee-9ce4-514f1ebd8eed.html"
+      }
+    },
+    {
+      "keyword": "오픈ai 매출",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "오픈AI, 연환산 매출 목표치 20% 밑돌아…IPO 앞두고 '빨간불'",
+        "source": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261204_0003895931"
+      }
+    },
+    {
+      "keyword": "윤호중",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "퇴임 앞둔 윤호중 장관 “유시민, 진보적 지성의 몰락···추미애, 재정위기 과장” 작심 발언",
+        "source": "경향신문",
+        "url": "https://www.khan.co.kr/article/202612040932001"
       }
     }
   ]
