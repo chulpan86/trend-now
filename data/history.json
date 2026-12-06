@@ -528,5 +528,111 @@
         }
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-06T11:52:09.504571+09:00",
+    "label": "11:52",
+    "items": [
+      {
+        "keyword": "성과급",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261205039100003"
+        }
+      },
+      {
+        "keyword": "kf-21 보라매",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "스텔스기·로봇 병사 앞세운 중국, 여객기 엔진 국산화는 2028년 이후로 밀렸다",
+          "source": "글로벌이코노믹",
+          "url": "https://www.g-enews.com/article/Economy/2026/12/202612060606434801fda4f5ab74_1"
+        }
+      },
+      {
+        "keyword": "연말정산",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "[TheTax] '13월의 월급'이냐 세금 폭탄이냐…연말정산 꼭 챙겨야 할 것들",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/economy/2026/12/05/2026120418491483076"
+        }
+      },
+      {
+        "keyword": "축구",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "축구협회 독립성 강조한 FIFA…“회장 선거는 내년 상반기 이내”",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731035"
+        }
+      },
+      {
+        "keyword": "은마아파트",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "대치 은마, 상가에 또 재건축 발목…\"1.5조 더 낼 수도\" 무슨 일?",
+          "source": "땅집고",
+          "url": "https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120202352.html"
+        }
+      },
+      {
+        "keyword": "조원태",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "조원태 회장 지분 추격에 한진칼 주가 급락…하루만에 16% 빠졌다",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448189"
+        }
+      },
+      {
+        "keyword": "뉴잉글랜드 대 콜럼버스 크루",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "뉴잉글랜드 레볼루션 vs 콜럼버스 크루 경기 예측: 승리 시 다음 라운드 진출",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-new-england-revolution-vs-columbus-crew-thang-de-di-tiep"
+        }
+      },
+      {
+        "keyword": "대한민국의 전시작전권 전환",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "빗속에도 도심 곳곳 집회…'전작권 환수''광화문 국민대회'",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261205039600004"
+        }
+      },
+      {
+        "keyword": "봉평터널",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "전남광주서 고속도로 사고 잇따라…1명 경상",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261205038800054"
+        }
+      },
+      {
+        "keyword": "별자리",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "[오늘의 운세] 2026년 12월 06일 띠별 운세",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0121_202612060000000001"
+        }
+      }
+    ]
   }
 ]
