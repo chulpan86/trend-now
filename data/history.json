@@ -1,213 +1,5 @@
 [
   {
-    "timestamp": "2026-12-06T11:52:09.504571+09:00",
-    "label": "11:52",
-    "items": [
-      {
-        "keyword": "성과급",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261205039100003"
-        }
-      },
-      {
-        "keyword": "kf-21 보라매",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "스텔스기·로봇 병사 앞세운 중국, 여객기 엔진 국산화는 2028년 이후로 밀렸다",
-          "source": "글로벌이코노믹",
-          "url": "https://www.g-enews.com/article/Economy/2026/12/202612060606434801fda4f5ab74_1"
-        }
-      },
-      {
-        "keyword": "연말정산",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "[TheTax] '13월의 월급'이냐 세금 폭탄이냐…연말정산 꼭 챙겨야 할 것들",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/economy/2026/12/05/2026120418491483076"
-        }
-      },
-      {
-        "keyword": "축구",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "축구협회 독립성 강조한 FIFA…“회장 선거는 내년 상반기 이내”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731035"
-        }
-      },
-      {
-        "keyword": "은마아파트",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "대치 은마, 상가에 또 재건축 발목…\"1.5조 더 낼 수도\" 무슨 일?",
-          "source": "땅집고",
-          "url": "https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120202352.html"
-        }
-      },
-      {
-        "keyword": "조원태",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "조원태 회장 지분 추격에 한진칼 주가 급락…하루만에 16% 빠졌다",
-          "source": "연합인포맥스",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448189"
-        }
-      },
-      {
-        "keyword": "뉴잉글랜드 대 콜럼버스 크루",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "뉴잉글랜드 레볼루션 vs 콜럼버스 크루 경기 예측: 승리 시 다음 라운드 진출",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-new-england-revolution-vs-columbus-crew-thang-de-di-tiep"
-        }
-      },
-      {
-        "keyword": "대한민국의 전시작전권 전환",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "빗속에도 도심 곳곳 집회…'전작권 환수''광화문 국민대회'",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261205039600004"
-        }
-      },
-      {
-        "keyword": "봉평터널",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "전남광주서 고속도로 사고 잇따라…1명 경상",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261205038800054"
-        }
-      },
-      {
-        "keyword": "별자리",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "[오늘의 운세] 2026년 12월 06일 띠별 운세",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0121_202612060000000001"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-06T20:09:19.073438+09:00",
-    "label": "20:09",
-    "items": [
-      {
-        "keyword": "조세",
-        "traffic_raw": "20000+",
-        "traffic": 20000,
-        "news": null
-      },
-      {
-        "keyword": "원희",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "런닝맨 : 원희, 한입만 찬스 사용해서 고기 탑 쌓고 여유롭게 성공↗ (ft. 하하)",
-          "source": "programs.sbs.co.kr",
-          "url": "https://programs.sbs.co.kr/enter/runningman/clip/52880/OC484573231"
-        }
-      },
-      {
-        "keyword": "persebaya vs persib bandung",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "Bobotoh Gelar Nobar PERSIB di 10 Lokasi Bandung",
-          "source": "شبكة تواصل الإخبارية",
-          "url": "https://twaslnews1.twaslnews.com/8947582/"
-        }
-      },
-      {
-        "keyword": "더 제너레이션 매치",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "밝은 표정의 원태인",
-          "source": "뉴시스",
-          "url": "https://mobile.newsis.com/photo/NISI20261206_0021557991"
-        }
-      },
-      {
-        "keyword": "복면가왕",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "첫 무대는 6연승 강승윤..美에 팔린 '복면가왕', 11개월만 돌아온다",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/05/G42TEOLEMZRWIMTBGFQTINBRMI/"
-        }
-      },
-      {
-        "keyword": "관저",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "이 대통령 부부, 오늘 청와대 관저 복귀‥\"국정 컨트롤타워 완성\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/6871308_36911.html"
-        }
-      },
-      {
-        "keyword": "sbs",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "Magnitude 2.3 earthquake strikes west of Jeju, with no damage expected",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/en/en-society/2026/12/06/IV5LVMHLDNFC7HP7TEPU47HBM4/"
-        }
-      },
-      {
-        "keyword": "무기",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "中, 인공위성서 무기 쏴 미사일 요격 시도…‘스타워즈’ 현실로?",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/science/2026/12/06/A4R2LSGXEFBNNIMNRHHJAEYBJI/"
-        }
-      },
-      {
-        "keyword": "아시아 아티스트 어워즈",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "대만서 10만석 매진된 'AAA'...디즈니+로 글로벌 생중계",
-          "source": "지디넷코리아",
-          "url": "https://zdnet.co.kr/view/?no=20261206105116"
-        }
-      },
-      {
-        "keyword": "상담사",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "인간상담사에게 한숨쉬며 전화 안끊는 'AI비서'…악성민원인 됐다",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261204160300004"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-07T04:39:48.066468+09:00",
     "label": "04:39",
     "items": [
@@ -513,6 +305,112 @@
           "title": "‘엘니뇨백서’ 저자들의 경고…온난화 ‘한계선’ 임박 [취재후]",
           "source": "KBS 뉴스",
           "url": "https://news.kbs.co.kr/news/view.do?ncd=8731125"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-08T09:10:22.666845+09:00",
+    "label": "09:10",
+    "items": [
+      {
+        "keyword": "성유리",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "‘완전체 핑클’ 21년만에 재결합…“다양한 모습 보여드릴 것”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Culture/article/all/20261207/135155521/1"
+        }
+      },
+      {
+        "keyword": "경제",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "테슬라-스페이스X 합병 무산‥뉴욕증시 일제 하락",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871691_37012.html"
+        }
+      },
+      {
+        "keyword": "의왕시",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "의왕시의회, 출산장려금 최대 1천만원으로 확대",
+          "source": "브릿지경제",
+          "url": "https://www.viva100.com/article/20261207500610"
+        }
+      },
+      {
+        "keyword": "서울중앙지방법원",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "‘판사 389명’ 속한 국내 최대 법원도 \"부당한 탄핵 반대\"",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12331776"
+        }
+      },
+      {
+        "keyword": "아이온큐",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "IonQ, Notch Compute와 유타주에서 1억 달러 이상 양자 기술 계약",
+          "source": "Investing.com 한국어",
+          "url": "https://kr.investing.com/news/company-news/article-93CH-2201953"
+        }
+      },
+      {
+        "keyword": "10억",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "금융자산 10억이상 부자, 작년 처음 50만명 넘겨… “증시 덕분”",
+          "source": "동아비즈니스리뷰",
+          "url": "https://dbr.donga.com/kfocus/view/article_no/4094"
+        }
+      },
+      {
+        "keyword": "가계부채",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "주담대 위험가중치 : 내년부터 대출 한도·금리가 달라질 수 있어요",
+          "source": "네이버페이 머니스토리",
+          "url": "https://story.pay.naver.com/content/3995"
+        }
+      },
+      {
+        "keyword": "광주공항",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "국회 국방위, ‘광주 군공항 선개발’ 특별법 여당 주도 통과",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8732047"
+        }
+      },
+      {
+        "keyword": "일기예보",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "[영상] 2026년 12월 8일 오늘 밤과 내일 날씨 예보: 전국적으로 약간의 비가 내리겠고, 내일 새벽 북부 지역에는 안개가 낄 것으로 예상됩니다.",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/ko/video-du-bao-thoi-tiet-dem-nay-va-ngay-mai-8-12-2026-ca-nuoc-it-mua-khu-vuc-bac-bo-sang-som-mai-co-suong-mu"
+        }
+      },
+      {
+        "keyword": "박은빈",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "박은빈, 6년 만의 사극 MBC ‘궁에는 개꽃이 산다’에서 김재원과 호흡",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612070941003"
         }
       }
     ]
