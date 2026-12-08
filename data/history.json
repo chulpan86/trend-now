@@ -1,103 +1,5 @@
 [
   {
-    "timestamp": "2026-12-07T04:39:48.066468+09:00",
-    "label": "04:39",
-    "items": [
-      {
-        "keyword": "토트넘 대 아스널",
-        "traffic_raw": "20000+",
-        "traffic": 20000,
-        "news": {
-          "title": "'환상적인 선제골→골대 두 차례 강타' 토트넘 아스날 잡을 기회 놓쳤다! 북런던 더비 1-1 무승부...리그 4경기 무패+10위 유지",
-          "source": "MHN스포츠",
-          "url": "https://mhnse.com/news/articleView.html?idxno=1726419"
-        }
-      },
-      {
-        "keyword": "spurs vs arsenal",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "Tottenham v Arsenal: Premier League – live",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/football/live/2026/dec/06/tottenham-v-arsenal-premier-league-live"
-        }
-      },
-      {
-        "keyword": "하투하",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": null
-      },
-      {
-        "keyword": "유벤투스 대 우디네세",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "유벤투스 vs 우디네세 중계 – 세리에A 실시간 무료 생중계 | All Football",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/live/4549240"
-        }
-      },
-      {
-        "keyword": "축구중계",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "오늘 해외축구 중계 일정 (2026년 12월 6일) – 어디서 보나요 · 실시간 중계 채널 | All Football",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/where-to-watch"
-        }
-      },
-      {
-        "keyword": "athletic bilbao vs real madrid standings",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "Athletic Club 1-1 Real Madrid: Dean Huijsen grabs leveller for 10-man visitors",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c60rk9vvqnert"
-        }
-      },
-      {
-        "keyword": "arsenal",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "Arsenal Urged to Bench Guimaraes for Tottenham Derby",
-          "source": "Demokratis.co.id",
-          "url": "https://demokratis.co.id/en/arsenal-bench-guimaraes-tottenham-derby"
-        }
-      },
-      {
-        "keyword": "해외축구",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "축구 예측 적중률: 최근 30일 결과",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/predictions/results"
-        }
-      },
-      {
-        "keyword": "무료중계",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "Esteghlal vs 네프치 페르가나 중계 – AFC 챔피언스리그 엘리트 실시간 무료 생중계 | All Football",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/ko/live/4621419"
-        }
-      },
-      {
-        "keyword": "정성호",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": null
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-07T10:35:30.382158+09:00",
     "label": "10:35",
     "items": [
@@ -411,6 +313,112 @@
           "title": "박은빈, 6년 만의 사극 MBC ‘궁에는 개꽃이 산다’에서 김재원과 호흡",
           "source": "스포츠경향",
           "url": "https://sports.khan.co.kr/article/202612070941003"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-08T20:28:47.463928+09:00",
+    "label": "20:28",
+    "items": [
+      {
+        "keyword": "현대위아",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "현대위아, 글로벌 기후변화 대응평가 3년 연속 최고 등급",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/industry/2026/12/08/2026120817225460676"
+        }
+      },
+      {
+        "keyword": "계약 결혼",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "'계약결혼' 국화, 영수와 현커 불발…\"추가 촬영도 거절\" 왜",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120810280233359"
+        }
+      },
+      {
+        "keyword": "안양 정관장 대 울산 현대모비스",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "‘프림 아직 아프다’ 위기의 현대모비스, 스펠맨과 3주 계약 연장 완료…8일 정관장전 출전 불가",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/sports/12228865"
+        }
+      },
+      {
+        "keyword": "회사",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "회사 징계절차때 변호사 동석 허용?…조력 필요 vs 조사 해쳐",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261208177000004"
+        }
+      },
+      {
+        "keyword": "루이바오",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "\"루이·후이바오와 뜨거운 안녕\" 에버랜드, 15일 쌍둥이 판다 환송식",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261208_0003899801"
+        }
+      },
+      {
+        "keyword": "현대카드",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "현대카드, 해킹으로 가맹점주 80만명 정보 유출",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/econo/article/6871872_36932.html"
+        }
+      },
+      {
+        "keyword": "한강버스",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "권익위, '한강버스 의혹' 수사기관 송부‥\"송금내역 등 확인\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/6871758_36911.html"
+        }
+      },
+      {
+        "keyword": "박성한",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "SSG 박성한 유격수 부문 골든글러브 수상",
+          "source": "뉴시스",
+          "url": "https://mobile.newsis.com/photo/NISI20261208_0021560842"
+        }
+      },
+      {
+        "keyword": "김용림",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "김용림, 남편 故 남일우 빈자리에 '눈물'…\"너무 이상하더라\"",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/08/2026120811084537238"
+        }
+      },
+      {
+        "keyword": "대동",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "대동, 재무 부담 해소 위해 희망퇴직·주 4일제 도입",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04008166645676552&mediaCodeNo=257"
         }
       }
     ]
