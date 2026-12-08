@@ -1,217 +1,5 @@
 [
   {
-    "timestamp": "2026-12-07T10:35:30.382158+09:00",
-    "label": "10:35",
-    "items": [
-      {
-        "keyword": "샘 올트먼",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
-          "source": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218152"
-        }
-      },
-      {
-        "keyword": "오클라호마시티 대 la 레이커스",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "Los Angeles Lakers 45 - Oklahoma City Thunder 47: 2nd 4:35",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/los-angeles-lakers-oklahoma-city-thunder-2026120625/"
-        }
-      },
-      {
-        "keyword": "피클",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\"",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0103_202612070914437002"
-        }
-      },
-      {
-        "keyword": "경제학자",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "[임기범의 AI 혁신 스토리] AI 시대, 자격증이 보증하는 것",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261207033000371"
-        }
-      },
-      {
-        "keyword": "애널리스트",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "[속보] 한준호 \"학벌로 사람 평가하는 우리 사회 시선서 자유롭지 못했다\"",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12331656"
-        }
-      },
-      {
-        "keyword": "김시우",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "우즈, 골프 황제가 돌아왔다…첫날 최하위",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8730709"
-        }
-      },
-      {
-        "keyword": "최저임금",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "\"월급 300만원인데 더 떼간다고?\"…새해 달라지는 10가지",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612049551H"
-        }
-      },
-      {
-        "keyword": "qwen4",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "Run Qwen4 35B A3B on AMD Ryzen™ AI Max Agentic PCs and Radeon™ GPUs",
-          "source": "AMD",
-          "url": "https://www.amd.com/en/blogs/2026/run-qwen4-35b-a3b-on-amd-ryzen-ai-max-agentic-and-pcs-radeon-gpus.html"
-        }
-      },
-      {
-        "keyword": "teams",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "Key for each team to win the CFP title and what could stop them",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50694144/cfp-how-win-title"
-        }
-      },
-      {
-        "keyword": "청룡영화상 남우주연상",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "송윤아, ♥설경구 청룡영화제 4번째 남우주연상 축하…남편 위한 케이크",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/celebrity-topic/6377368"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-07T19:44:06.249476+09:00",
-    "label": "19:44",
-    "items": [
-      {
-        "keyword": "일본 방위성",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "日, 민간 드론 개발사에 자위대 훈련장 개방",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261207054600009"
-        }
-      },
-      {
-        "keyword": "고등학생",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "K뷰티 열풍에…뷰티 디자이너, 의사 제치고 중고생 희망직업 3위",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20261207/135156284/1"
-        }
-      },
-      {
-        "keyword": "유조선",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "美중부사령부 \"오만만서 '이란 봉쇄 위반' 유조선 1척 무력화\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261207003800071"
-        }
-      },
-      {
-        "keyword": "코오롱티슈진",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "코오롱티슈진 TG-C, 美 임상 3상 두번째도 1차 지표 미충족",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261207152700017"
-        }
-      },
-      {
-        "keyword": "한준호 아나운서",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "한준호 “국민께 실망감 안겨드려 죄송…경솔한 발언 사과”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8731750"
-        }
-      },
-      {
-        "keyword": "맘다니",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "‘한류 전도사’ 대니얼 대 킴, 뉴욕 중국인 폭행 사망에 “아시아계 과연 안전할 수 있을지 의문”",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/international/us/2026/12/07/KNOV2DBZ6BFVBMW6OIGZX5F2GQ/"
-        }
-      },
-      {
-        "keyword": "소방",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "광양소방서, 11명 신규 소방관 임용…시민 안전·현장 대응력 강화",
-          "source": "한국사회복지저널",
-          "url": "http://www.ksw-news.com/news/articleView.html?idxno=3073469"
-        }
-      },
-      {
-        "keyword": "위례신도시",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "'호반써밋 에디션 위례' 견본주택 주말 새 6천명 방문",
-          "source": "마켓인",
-          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02551846645676224"
-        }
-      },
-      {
-        "keyword": "입원",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "아미타불교요양병원, 입원 환우에 방한 조끼 보시행",
-          "source": "현대불교",
-          "url": "https://www.hyunbulnews.com/news/articleView.html?idxno=506786"
-        }
-      },
-      {
-        "keyword": "엘리뇨",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "‘엘니뇨백서’ 저자들의 경고…온난화 ‘한계선’ 임박 [취재후]",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8731125"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-08T09:10:22.666845+09:00",
     "label": "09:10",
     "items": [
@@ -419,6 +207,112 @@
           "title": "대동, 재무 부담 해소 위해 희망퇴직·주 4일제 도입",
           "source": "이데일리",
           "url": "https://www.edaily.co.kr/News/Read?newsId=04008166645676552&mediaCodeNo=257"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-09T07:47:28.098071+09:00",
+    "label": "07:47",
+    "items": [
+      {
+        "keyword": "백지연",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "리트 만점자 인터뷰한 백지연의 거짓말 감별법…\"본인이 한 말도 잊어\"",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR202612081000041fD"
+        }
+      },
+      {
+        "keyword": "weather",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "A bright but chilly Tuesday across Colorado",
+          "source": "Denver7",
+          "url": "https://www.denver7.com/weather/denver-weather/a-bright-but-chilly-tuesday-across-colorado"
+        }
+      },
+      {
+        "keyword": "สภาพอากาศ",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "สภาพอากาศวันนี้ -14 ธ.ค.อีสาน กลาง ตะวันออก ฝนฟ้าคะนอง ลมกระโชกแรง",
+          "source": "Thansettakij",
+          "url": "https://www.thansettakij.com/general-news/675474"
+        }
+      },
+      {
+        "keyword": "погода",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "Прогноз погоды в Хабаровске и крае на среду, 9 декабря",
+          "source": "Новости Хабаровска",
+          "url": "https://www.dvnovosti.ru/khab/2026/12/09/200157/"
+        }
+      },
+      {
+        "keyword": "aston villa vs psg",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "Aston Villa 1-1 PSG: Willian Pacho scores late to earn holders draw",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c6rmgld78ykrt"
+        }
+      },
+      {
+        "keyword": "барселона – манчестер сити",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "«Барселона» на своем поле обыграла «Манчестер Сити» в матче ЛЧ",
+          "source": "sport-express.net",
+          "url": "https://www.sport-express.net/football/champions-league/news/barselona-manchester-siti-rezultat-matcha-6-tura-obschego-etapa-ligi-chempionov-8-dekabrya-2026-2484103/"
+        }
+      },
+      {
+        "keyword": "지뢰",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "[단독] 北 지뢰에 우리 장병 발목 잃었는데 … 홍익표 \"대북 확성기 재개 안 돼\"",
+          "source": "뉴데일리",
+          "url": "https://www.newdaily.co.kr/site/data/html/2026/12/08/2026120850261.html"
+        }
+      },
+      {
+        "keyword": "스완지 시티 대 볼턴",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "Swansea City v Bolton Wanderers: Championship stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cq99ek7yjz0xt"
+        }
+      },
+      {
+        "keyword": "전상현",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "[무등의 아침] “KIA, 전상현·김태군 ‘집안 단속’…외부 FA 영입전도 뛰어드나”",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8732953"
+        }
+      },
+      {
+        "keyword": "บาร์ซา พบ แมนซิตี",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "บาร์เซโลนา vs แมนซิตี้: โรดรีบ่นกับยามาล และเอ่ยถึงฮาแลนด์และราฟินญ่า",
+          "source": "Vietnam.vn",
+          "url": "https://www.vietnam.vn/th/barca-dau-man-city-rodri-can-nhan-yamal-nhac-haaland-va-raphinha"
         }
       }
     ]
