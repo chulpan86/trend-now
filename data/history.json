@@ -1,111 +1,5 @@
 [
   {
-    "timestamp": "2026-12-08T09:10:22.666845+09:00",
-    "label": "09:10",
-    "items": [
-      {
-        "keyword": "성유리",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "‘완전체 핑클’ 21년만에 재결합…“다양한 모습 보여드릴 것”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Culture/article/all/20261207/135155521/1"
-        }
-      },
-      {
-        "keyword": "경제",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "테슬라-스페이스X 합병 무산‥뉴욕증시 일제 하락",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871691_37012.html"
-        }
-      },
-      {
-        "keyword": "의왕시",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "의왕시의회, 출산장려금 최대 1천만원으로 확대",
-          "source": "브릿지경제",
-          "url": "https://www.viva100.com/article/20261207500610"
-        }
-      },
-      {
-        "keyword": "서울중앙지방법원",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "‘판사 389명’ 속한 국내 최대 법원도 \"부당한 탄핵 반대\"",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12331776"
-        }
-      },
-      {
-        "keyword": "아이온큐",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "IonQ, Notch Compute와 유타주에서 1억 달러 이상 양자 기술 계약",
-          "source": "Investing.com 한국어",
-          "url": "https://kr.investing.com/news/company-news/article-93CH-2201953"
-        }
-      },
-      {
-        "keyword": "10억",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "금융자산 10억이상 부자, 작년 처음 50만명 넘겨… “증시 덕분”",
-          "source": "동아비즈니스리뷰",
-          "url": "https://dbr.donga.com/kfocus/view/article_no/4094"
-        }
-      },
-      {
-        "keyword": "가계부채",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "주담대 위험가중치 : 내년부터 대출 한도·금리가 달라질 수 있어요",
-          "source": "네이버페이 머니스토리",
-          "url": "https://story.pay.naver.com/content/3995"
-        }
-      },
-      {
-        "keyword": "광주공항",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "국회 국방위, ‘광주 군공항 선개발’ 특별법 여당 주도 통과",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8732047"
-        }
-      },
-      {
-        "keyword": "일기예보",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "[영상] 2026년 12월 8일 오늘 밤과 내일 날씨 예보: 전국적으로 약간의 비가 내리겠고, 내일 새벽 북부 지역에는 안개가 낄 것으로 예상됩니다.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/video-du-bao-thoi-tiet-dem-nay-va-ngay-mai-8-12-2026-ca-nuoc-it-mua-khu-vuc-bac-bo-sang-som-mai-co-suong-mu"
-        }
-      },
-      {
-        "keyword": "박은빈",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "박은빈, 6년 만의 사극 MBC ‘궁에는 개꽃이 산다’에서 김재원과 호흡",
-          "source": "스포츠경향",
-          "url": "https://sports.khan.co.kr/article/202612070941003"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-08T20:28:47.463928+09:00",
     "label": "20:28",
     "items": [
@@ -419,6 +313,112 @@
           "title": "F&F, '판권' 넘어 테일러메이드 본사 노리지만…현지 경영진은 냉담",
           "source": "인베스트조선",
           "url": "https://www.investchosun.com/site/data/html_dir/2026/12/07/2026120780106.html"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-10T07:55:16.316221+09:00",
+    "label": "07:55",
+    "items": [
+      {
+        "keyword": "날씨",
+        "traffic_raw": "500000+",
+        "traffic": 500000,
+        "news": {
+          "title": "[오늘 날씨] 전국 곳곳 비 또는 눈…강원 산지 대설특보",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2026/12/10/2026120917294771794"
+        }
+      },
+      {
+        "keyword": "weather",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "Paris at Christmas 2026: Markets, New Year’s Eve and Weather",
+          "source": "Wego Travel Blog",
+          "url": "https://blog.wego.com/paris-christmas-new-year/"
+        }
+      },
+      {
+        "keyword": "천위페이",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "‘중국의 자존심 지켰다!’ 천위페이, 월드투어 파이널에서 신두 제압…왕즈이는 첫 패",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/sports_general/2026/12/09/GA3TOMDDMU4TCN3CMM4TEODGGU/"
+        }
+      },
+      {
+        "keyword": "이민정",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "이병헌♥이민정, 단독주택 얼마나 크길래..집 안에 백화점 크리스마스 트리 완성 [핫피플]",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/08/MI2DSNDFMRSGMNBUMZRTONTDMQ/"
+        }
+      },
+      {
+        "keyword": "혈당",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "“아침 사과가 금이라더니”…먹는 순서 바꿨더니 혈당에 놀라운 변화 [헬시타임]",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20124904"
+        }
+      },
+      {
+        "keyword": "liverpool vs porto",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "Liverpool vs Porto: UEFA Champions League stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/crd91gngjeqnt"
+        }
+      },
+      {
+        "keyword": "강진광주고속도로",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "강진군, 고속도로 '빨대효과' 선제 대응",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261209000290"
+        }
+      },
+      {
+        "keyword": "psv vs atlético",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "Atletico draw 1-1 at PSV, weakening direct route to Champions League last 16",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/en/en-sports/2026/12/10/E3XKFTUDDJGRXKHKQZYSEO5RWM/"
+        }
+      },
+      {
+        "keyword": "광역철도",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "노후산단 주변 주민건강 위협…경북 22개 시군 특별법 제정 촉구",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261209059600053"
+        }
+      },
+      {
+        "keyword": "실업급여",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "실업급여, 총액은 그대로인데 매달 받는 돈은 줄어든다",
+          "source": "유스연합",
+          "url": "https://www.youthassembly.kr/news/1066678"
         }
       }
     ]
