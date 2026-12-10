@@ -1,106 +1,98 @@
 {
-  "timestamp": "2026-12-10T07:55:16.316221+09:00",
-  "label": "07:55",
+  "timestamp": "2026-12-10T19:57:43.382209+09:00",
+  "label": "19:57",
   "items": [
     {
-      "keyword": "날씨",
-      "traffic_raw": "500000+",
-      "traffic": 500000,
+      "keyword": "조희대",
+      "traffic_raw": "10000+",
+      "traffic": 10000,
       "news": {
-        "title": "[오늘 날씨] 전국 곳곳 비 또는 눈…강원 산지 대설특보",
-        "source": "머니투데이",
-        "url": "https://www.mt.co.kr/society/2026/12/10/2026120917294771794"
+        "title": "[속보] 국회, 조희대 대법원장 탄핵소추안 ‘가결’…헌정사 최초",
+        "source": "KBS 뉴스",
+        "url": "https://news.kbs.co.kr/news/view.do?ncd=8735457"
       }
     },
     {
-      "keyword": "weather",
-      "traffic_raw": "5000+",
-      "traffic": 5000,
+      "keyword": "chatgpt",
+      "traffic_raw": "2000+",
+      "traffic": 2000,
       "news": {
-        "title": "Paris at Christmas 2026: Markets, New Year’s Eve and Weather",
-        "source": "Wego Travel Blog",
-        "url": "https://blog.wego.com/paris-christmas-new-year/"
+        "title": "Is ChatGPT down? What OpenAI has confirmed Thursday, Dec. 10.",
+        "source": "Mashable",
+        "url": "https://mashable.com/tech/chatgpt-down-openai-confirms-issues"
       }
     },
     {
-      "keyword": "천위페이",
-      "traffic_raw": "5000+",
-      "traffic": 5000,
+      "keyword": "개인정보",
+      "traffic_raw": "2000+",
+      "traffic": 2000,
       "news": {
-        "title": "‘중국의 자존심 지켰다!’ 천위페이, 월드투어 파이널에서 신두 제압…왕즈이는 첫 패",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/sports/sports_general/2026/12/09/GA3TOMDDMU4TCN3CMM4TEODGGU/"
+        "title": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
+        "source": "보안뉴스",
+        "url": "https://www.boannews.com/news/articleView.html?idxno=147917"
       }
     },
     {
-      "keyword": "이민정",
-      "traffic_raw": "1000+",
-      "traffic": 1000,
+      "keyword": "대구 한국가스공사 대 원주 db",
+      "traffic_raw": "500+",
+      "traffic": 500,
+      "news": null
+    },
+    {
+      "keyword": "지수",
+      "traffic_raw": "500+",
+      "traffic": 500,
       "news": {
-        "title": "이병헌♥이민정, 단독주택 얼마나 크길래..집 안에 백화점 크리스마스 트리 완성 [핫피플]",
-        "source": "Chosunbiz",
-        "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/08/MI2DSNDFMRSGMNBUMZRTONTDMQ/"
+        "title": "AI 투자 사이클 동력 여전…월가 \"내년 S&P500 17% 오른다\"",
+        "source": "한국경제",
+        "url": "https://www.hankyung.com/article/202612090255i"
       }
     },
     {
-      "keyword": "혈당",
+      "keyword": "icc cwc qualifiers playoff",
+      "traffic_raw": "500+",
+      "traffic": 500,
+      "news": {
+        "title": "Italy Beats Canada by Six Wickets in World Cup Qualifier as Smuts Hits 110 Not Out",
+        "source": "Wisevoter",
+        "url": "https://wisevoter.com/world/2026/12/09/italy-beats-canada-world-cup-qualifier"
+      }
+    },
+    {
+      "keyword": "박진영 배우",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "“아침 사과가 금이라더니”…먹는 순서 바꿨더니 혈당에 놀라운 변화 [헬시타임]",
-        "source": "서울경제",
-        "url": "https://www.sedaily.com/article/20124904"
+        "title": "유퀴즈 상금에 사비 5000만원 보태 ‘쾌척’···‘100일의 거짓말’ 박진영, 독립유공자 후손들에 5100만원 기부",
+        "source": "경향신문",
+        "url": "https://www.khan.co.kr/article/202612101010001"
       }
     },
     {
-      "keyword": "liverpool vs porto",
+      "keyword": "거제경찰서",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "Liverpool vs Porto: UEFA Champions League stats & head-to-head",
-        "source": "BBC",
-        "url": "https://www.bbc.com/sport/football/live/crd91gngjeqnt"
-      }
-    },
-    {
-      "keyword": "강진광주고속도로",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "강진군, 고속도로 '빨대효과' 선제 대응",
-        "source": "뉴스핌",
-        "url": "https://www.newspim.com/news/view/20261209000290"
-      }
-    },
-    {
-      "keyword": "psv vs atlético",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": {
-        "title": "Atletico draw 1-1 at PSV, weakening direct route to Champions League last 16",
-        "source": "Chosunbiz",
-        "url": "https://biz.chosun.com/en/en-sports/2026/12/10/E3XKFTUDDJGRXKHKQZYSEO5RWM/"
-      }
-    },
-    {
-      "keyword": "광역철도",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": {
-        "title": "노후산단 주변 주민건강 위협…경북 22개 시군 특별법 제정 촉구",
+        "title": "대전경찰청, 성비위 등 의혹받는 경남경찰청 간부 강제수사 착수",
         "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261209059600053"
+        "url": "https://www.yna.co.kr/view/AKR20261209182900063"
       }
     },
     {
-      "keyword": "실업급여",
+      "keyword": "총선",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "실업급여, 총액은 그대로인데 매달 받는 돈은 줄어든다",
-        "source": "유스연합",
-        "url": "https://www.youthassembly.kr/news/1066678"
+        "title": "[단독] 민주당 경기도당, 2026년 지역위원장 경선 공고에 ‘2024년’ 오기 ‘망신’",
+        "source": "경기일보",
+        "url": "https://www.kyeonggi.com/article/20261207580477"
       }
+    },
+    {
+      "keyword": "새마을금고",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": null
     }
   ]
 }
