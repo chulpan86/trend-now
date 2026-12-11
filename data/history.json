@@ -1,111 +1,5 @@
 [
   {
-    "timestamp": "2026-12-09T16:19:55.842216+09:00",
-    "label": "16:19",
-    "items": [
-      {
-        "keyword": "bwf 월드투어 파이널",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "전무후무 '12승' 정조준 안세영, 배드민턴 왕중왕전 첫판 완승",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261209099200007"
-        }
-      },
-      {
-        "keyword": "김광규",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "김광규, 30년 된 연희동 집 싹 고쳤다...\"모델하우스 같아\" 만족",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/09/2026120905390216605"
-        }
-      },
-      {
-        "keyword": "삼성sds",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "메리츠증권, 삼성SDS 목표가↑…\"AI발 보안 위협이 AX 촉진\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261208033500008"
-        }
-      },
-      {
-        "keyword": "황정민",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "잠정조치 기간에 또‥'황정민 스토킹' 40대 여성 구속",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/society/article/6872074_36918.html"
-        }
-      },
-      {
-        "keyword": "글 항아리",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "[단독] AI로 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다",
-          "source": "한겨레",
-          "url": "https://www.hani.co.kr/arti/society/labor/1291141.html"
-        }
-      },
-      {
-        "keyword": "손빈",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "손빈아, '트롯스타' 11월 월간·49주차 주간 랭킹 동시 1위",
-          "source": "싱글리스트",
-          "url": "https://www.slist.kr/news/articleView.html?idxno=788436"
-        }
-      },
-      {
-        "keyword": "베트남",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "Vietnam Says US Trade Deal Done Days After Unveiling Trump Tower",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-09/vietnam-says-us-trade-deal-done-days-after-unveiling-trump-tower"
-        }
-      },
-      {
-        "keyword": "이혜숙",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "“아줌마가 막아줄게”…이혜숙, 성범죄 위기 여중생 구해",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Society/article/all/20261209/135167747/2"
-        }
-      },
-      {
-        "keyword": "부총리",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "배경훈 \"6G 기술이 피지컬 AI 시대 주도‥투자 늘려야\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/econo/article/6872076_36932.html"
-        }
-      },
-      {
-        "keyword": "테일러메이드",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "F&F, '판권' 넘어 테일러메이드 본사 노리지만…현지 경영진은 냉담",
-          "source": "인베스트조선",
-          "url": "https://www.investchosun.com/site/data/html_dir/2026/12/07/2026120780106.html"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-10T07:55:16.316221+09:00",
     "label": "07:55",
     "items": [
@@ -306,6 +200,108 @@
         "traffic_raw": "100+",
         "traffic": 100,
         "news": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-11T13:06:50.317542+09:00",
+    "label": "13:06",
+    "items": [
+      {
+        "keyword": "기안84",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "보육원 기부에 썼던 기안84 그림이 1억5000만원에…당근 매물 뜨자 들썩인 이유",
+          "source": "세계일보",
+          "url": "https://www.segye.com/newsView/20261203518392"
+        }
+      },
+      {
+        "keyword": "혜리",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": null
+      },
+      {
+        "keyword": "대기 오염",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "AI 데이터센터 대기오염 배출, 위성에서 포착…배출허용량 초과 확인",
+          "source": "기후에너지데이터뱅크",
+          "url": "https://edata.ekn.kr/article/view/ekn202612100002"
+        }
+      },
+      {
+        "keyword": "최정",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "다시 주장 맡은 SSG 최정 \"문학 마지막 시즌, 멋지게 마무리하고 싶다\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261210_0003904168"
+        }
+      },
+      {
+        "keyword": "이승우",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "월드컵 16강 이끈 벤투, 4년 만에 한국 복귀",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/football/2026/12/11/XWXUKPTX35F2JNOXC6NPKBJ57Q/"
+        }
+      },
+      {
+        "keyword": "사이드카",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "[속보] 코스피, 4% 안팎 급락 출발‥매도 사이드카 발동",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/econo/article/6872639_36932.html"
+        }
+      },
+      {
+        "keyword": "조권",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "열애설 조권, 의미심장 영상 공유 \"진심 때문에 공격\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261210_0003903389"
+        }
+      },
+      {
+        "keyword": "위성락",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "\"한미, 핵잠·농축·재처리 협의 재개 합의...전작권 전환도 생산적 논의\"",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_ln/0104_202612110807564904"
+        }
+      },
+      {
+        "keyword": "김소현",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "신민아·이진욱 로맨스에 박은빈 사극…MBC 내년 라인업",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261211047100005"
+        }
+      },
+      {
+        "keyword": "기후변화",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "DL이앤씨, 기후변화 대응 평가 최고 A등급 획득",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261210053000003"
+        }
       }
     ]
   }

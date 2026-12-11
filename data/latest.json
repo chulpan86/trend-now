@@ -1,98 +1,102 @@
 {
-  "timestamp": "2026-12-10T19:57:43.382209+09:00",
-  "label": "19:57",
+  "timestamp": "2026-12-11T13:06:50.317542+09:00",
+  "label": "13:06",
   "items": [
     {
-      "keyword": "조희대",
-      "traffic_raw": "10000+",
-      "traffic": 10000,
+      "keyword": "기안84",
+      "traffic_raw": "5000+",
+      "traffic": 5000,
       "news": {
-        "title": "[속보] 국회, 조희대 대법원장 탄핵소추안 ‘가결’…헌정사 최초",
-        "source": "KBS 뉴스",
-        "url": "https://news.kbs.co.kr/news/view.do?ncd=8735457"
+        "title": "보육원 기부에 썼던 기안84 그림이 1억5000만원에…당근 매물 뜨자 들썩인 이유",
+        "source": "세계일보",
+        "url": "https://www.segye.com/newsView/20261203518392"
       }
     },
     {
-      "keyword": "chatgpt",
+      "keyword": "혜리",
       "traffic_raw": "2000+",
       "traffic": 2000,
-      "news": {
-        "title": "Is ChatGPT down? What OpenAI has confirmed Thursday, Dec. 10.",
-        "source": "Mashable",
-        "url": "https://mashable.com/tech/chatgpt-down-openai-confirms-issues"
-      }
-    },
-    {
-      "keyword": "개인정보",
-      "traffic_raw": "2000+",
-      "traffic": 2000,
-      "news": {
-        "title": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
-        "source": "보안뉴스",
-        "url": "https://www.boannews.com/news/articleView.html?idxno=147917"
-      }
-    },
-    {
-      "keyword": "대구 한국가스공사 대 원주 db",
-      "traffic_raw": "500+",
-      "traffic": 500,
       "news": null
     },
     {
-      "keyword": "지수",
+      "keyword": "대기 오염",
+      "traffic_raw": "1000+",
+      "traffic": 1000,
+      "news": {
+        "title": "AI 데이터센터 대기오염 배출, 위성에서 포착…배출허용량 초과 확인",
+        "source": "기후에너지데이터뱅크",
+        "url": "https://edata.ekn.kr/article/view/ekn202612100002"
+      }
+    },
+    {
+      "keyword": "최정",
+      "traffic_raw": "1000+",
+      "traffic": 1000,
+      "news": {
+        "title": "다시 주장 맡은 SSG 최정 \"문학 마지막 시즌, 멋지게 마무리하고 싶다\"",
+        "source": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261210_0003904168"
+      }
+    },
+    {
+      "keyword": "이승우",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "AI 투자 사이클 동력 여전…월가 \"내년 S&P500 17% 오른다\"",
-        "source": "한국경제",
-        "url": "https://www.hankyung.com/article/202612090255i"
+        "title": "월드컵 16강 이끈 벤투, 4년 만에 한국 복귀",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/sports/football/2026/12/11/XWXUKPTX35F2JNOXC6NPKBJ57Q/"
       }
     },
     {
-      "keyword": "icc cwc qualifiers playoff",
-      "traffic_raw": "500+",
-      "traffic": 500,
-      "news": {
-        "title": "Italy Beats Canada by Six Wickets in World Cup Qualifier as Smuts Hits 110 Not Out",
-        "source": "Wisevoter",
-        "url": "https://wisevoter.com/world/2026/12/09/italy-beats-canada-world-cup-qualifier"
-      }
-    },
-    {
-      "keyword": "박진영 배우",
+      "keyword": "사이드카",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "유퀴즈 상금에 사비 5000만원 보태 ‘쾌척’···‘100일의 거짓말’ 박진영, 독립유공자 후손들에 5100만원 기부",
-        "source": "경향신문",
-        "url": "https://www.khan.co.kr/article/202612101010001"
+        "title": "[속보] 코스피, 4% 안팎 급락 출발‥매도 사이드카 발동",
+        "source": "MBC 뉴스",
+        "url": "https://imnews.imbc.com/news/2026/econo/article/6872639_36932.html"
       }
     },
     {
-      "keyword": "거제경찰서",
+      "keyword": "조권",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "대전경찰청, 성비위 등 의혹받는 경남경찰청 간부 강제수사 착수",
+        "title": "열애설 조권, 의미심장 영상 공유 \"진심 때문에 공격\"",
+        "source": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261210_0003903389"
+      }
+    },
+    {
+      "keyword": "위성락",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "\"한미, 핵잠·농축·재처리 협의 재개 합의...전작권 전환도 생산적 논의\"",
+        "source": "YTN",
+        "url": "https://www.ytn.co.kr/_ln/0104_202612110807564904"
+      }
+    },
+    {
+      "keyword": "김소현",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "신민아·이진욱 로맨스에 박은빈 사극…MBC 내년 라인업",
         "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261209182900063"
+        "url": "https://www.yna.co.kr/view/AKR20261211047100005"
       }
     },
     {
-      "keyword": "총선",
+      "keyword": "기후변화",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "[단독] 민주당 경기도당, 2026년 지역위원장 경선 공고에 ‘2024년’ 오기 ‘망신’",
-        "source": "경기일보",
-        "url": "https://www.kyeonggi.com/article/20261207580477"
+        "title": "DL이앤씨, 기후변화 대응 평가 최고 A등급 획득",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261210053000003"
       }
-    },
-    {
-      "keyword": "새마을금고",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": null
     }
   ]
 }
