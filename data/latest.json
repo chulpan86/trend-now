@@ -1,101 +1,105 @@
 {
-  "timestamp": "2026-12-11T13:06:50.317542+09:00",
-  "label": "13:06",
+  "timestamp": "2026-12-12T06:33:56.831169+09:00",
+  "label": "06:33",
   "items": [
     {
-      "keyword": "기안84",
-      "traffic_raw": "5000+",
-      "traffic": 5000,
-      "news": {
-        "title": "보육원 기부에 썼던 기안84 그림이 1억5000만원에…당근 매물 뜨자 들썩인 이유",
-        "source": "세계일보",
-        "url": "https://www.segye.com/newsView/20261203518392"
-      }
-    },
-    {
-      "keyword": "혜리",
-      "traffic_raw": "2000+",
-      "traffic": 2000,
-      "news": null
-    },
-    {
-      "keyword": "대기 오염",
-      "traffic_raw": "1000+",
-      "traffic": 1000,
-      "news": {
-        "title": "AI 데이터센터 대기오염 배출, 위성에서 포착…배출허용량 초과 확인",
-        "source": "기후에너지데이터뱅크",
-        "url": "https://edata.ekn.kr/article/view/ekn202612100002"
-      }
-    },
-    {
-      "keyword": "최정",
-      "traffic_raw": "1000+",
-      "traffic": 1000,
-      "news": {
-        "title": "다시 주장 맡은 SSG 최정 \"문학 마지막 시즌, 멋지게 마무리하고 싶다\"",
-        "source": "뉴시스",
-        "url": "https://www.newsis.com/view/NISX20261210_0003904168"
-      }
-    },
-    {
-      "keyword": "이승우",
+      "keyword": "강성태",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "월드컵 16강 이끈 벤투, 4년 만에 한국 복귀",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/sports/football/2026/12/11/XWXUKPTX35F2JNOXC6NPKBJ57Q/"
+        "title": "\"수능 만점 받고도 대학 떨어져\"…서울대 정시 개편에 분노한 강성태",
+        "source": "이데일리",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=03890086645677536&mediaCodeNo=257"
       }
     },
     {
-      "keyword": "사이드카",
-      "traffic_raw": "200+",
-      "traffic": 200,
+      "keyword": "류현진",
+      "traffic_raw": "500+",
+      "traffic": 500,
       "news": {
-        "title": "[속보] 코스피, 4% 안팎 급락 출발‥매도 사이드카 발동",
-        "source": "MBC 뉴스",
-        "url": "https://imnews.imbc.com/news/2026/econo/article/6872639_36932.html"
-      }
-    },
-    {
-      "keyword": "조권",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "열애설 조권, 의미심장 영상 공유 \"진심 때문에 공격\"",
-        "source": "뉴시스",
-        "url": "https://www.newsis.com/view/NISX20261210_0003903389"
-      }
-    },
-    {
-      "keyword": "위성락",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "\"한미, 핵잠·농축·재처리 협의 재개 합의...전작권 전환도 생산적 논의\"",
+        "title": "‘비서진’ 이서진·김광규, 류현진·배지현 사이서 진땀…“부부싸움 부추긴 것 같아”",
         "source": "YTN",
-        "url": "https://www.ytn.co.kr/_ln/0104_202612110807564904"
+        "url": "https://www.ytn.co.kr/_ln/0117_202612111125533232"
       }
     },
     {
-      "keyword": "김소현",
-      "traffic_raw": "100+",
-      "traffic": 100,
+      "keyword": "청계천",
+      "traffic_raw": "200+",
+      "traffic": 200,
       "news": {
-        "title": "신민아·이진욱 로맨스에 박은빈 사극…MBC 내년 라인업",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261211047100005"
+        "title": "이번 주말은 여기다! 서울에서 즐기는 빛·야경·예술",
+        "source": "서울특별시",
+        "url": "https://mediahub.seoul.go.kr/archives/2020319"
       }
     },
     {
-      "keyword": "기후변화",
+      "keyword": "임금",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "국민 70% \"정년 65세로 올려야\"……20대도 67%가 찬성[한국갤럽]",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261211066200001"
+      }
+    },
+    {
+      "keyword": "바타",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "지예은·바타, 오늘 결혼…“알콩달콩 잘 살겠다”",
+        "source": "동아일보",
+        "url": "https://www.donga.com/news/Entertainment/article/all/20261212/135187756/1"
+      }
+    },
+    {
+      "keyword": "제임스 매디슨",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "韓에서 십자인대 파열 부상 당했던 소니 절친의 솔직 고백…\"관중석에서 경기를 지켜보는 것 정말 싫어, 지난 15개월 동안 충분히 했다\"",
+        "source": "마이데일리",
+        "url": "https://mydaily.co.kr/page/view/2026121017032937820"
+      }
+    },
+    {
+      "keyword": "김호중",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "'음주 뺑소니' 김호중 조기출소→발목 재수술?...실제 근황은",
+        "source": "머니투데이",
+        "url": "https://www.mt.co.kr/entertainment/2026/12/11/2026121118151934085"
+      }
+    },
+    {
+      "keyword": "lpba 당구",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "DL이앤씨, 기후변화 대응 평가 최고 A등급 획득",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261210053000003"
+        "title": "‘캄보디아 특급’ 스롱, ‘여제’ 김가영 꺾고 LPBA 7차투어 4강행",
+        "source": "동아일보",
+        "url": "https://www.donga.com/news/Sports/article/all/20261211/135183718/1"
+      }
+    },
+    {
+      "keyword": "칸",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "‘2026 SLL 윈터’, 12일 개막… ‘칸’·‘너구리’·‘리헨즈’·‘쇼메이커’ 출격",
+        "source": "OSEN",
+        "url": "https://www.osen.co.kr/article/G1112922270"
+      }
+    },
+    {
+      "keyword": "한국경제신문",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "[인사] 한국경제신문",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/national/obituary-personnel/2026/12/12/ZED6VTHAQJES7OZLTQGD47UJ54/"
       }
     }
   ]
