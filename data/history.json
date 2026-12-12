@@ -1,103 +1,5 @@
 [
   {
-    "timestamp": "2026-12-10T19:57:43.382209+09:00",
-    "label": "19:57",
-    "items": [
-      {
-        "keyword": "조희대",
-        "traffic_raw": "10000+",
-        "traffic": 10000,
-        "news": {
-          "title": "[속보] 국회, 조희대 대법원장 탄핵소추안 ‘가결’…헌정사 최초",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8735457"
-        }
-      },
-      {
-        "keyword": "chatgpt",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "Is ChatGPT down? What OpenAI has confirmed Thursday, Dec. 10.",
-          "source": "Mashable",
-          "url": "https://mashable.com/tech/chatgpt-down-openai-confirms-issues"
-        }
-      },
-      {
-        "keyword": "개인정보",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
-          "source": "보안뉴스",
-          "url": "https://www.boannews.com/news/articleView.html?idxno=147917"
-        }
-      },
-      {
-        "keyword": "대구 한국가스공사 대 원주 db",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": null
-      },
-      {
-        "keyword": "지수",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "AI 투자 사이클 동력 여전…월가 \"내년 S&P500 17% 오른다\"",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612090255i"
-        }
-      },
-      {
-        "keyword": "icc cwc qualifiers playoff",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "Italy Beats Canada by Six Wickets in World Cup Qualifier as Smuts Hits 110 Not Out",
-          "source": "Wisevoter",
-          "url": "https://wisevoter.com/world/2026/12/09/italy-beats-canada-world-cup-qualifier"
-        }
-      },
-      {
-        "keyword": "박진영 배우",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "유퀴즈 상금에 사비 5000만원 보태 ‘쾌척’···‘100일의 거짓말’ 박진영, 독립유공자 후손들에 5100만원 기부",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612101010001"
-        }
-      },
-      {
-        "keyword": "거제경찰서",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "대전경찰청, 성비위 등 의혹받는 경남경찰청 간부 강제수사 착수",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261209182900063"
-        }
-      },
-      {
-        "keyword": "총선",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "[단독] 민주당 경기도당, 2026년 지역위원장 경선 공고에 ‘2024년’ 오기 ‘망신’",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261207580477"
-        }
-      },
-      {
-        "keyword": "새마을금고",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": null
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-11T13:06:50.317542+09:00",
     "label": "13:06",
     "items": [
@@ -301,6 +203,108 @@
           "title": "[인사] 한국경제신문",
           "source": "조선일보",
           "url": "https://www.chosun.com/national/obituary-personnel/2026/12/12/ZED6VTHAQJES7OZLTQGD47UJ54/"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-12T20:36:10.931375+09:00",
+    "label": "20:36",
+    "items": [
+      {
+        "keyword": "박현호",
+        "traffic_raw": "10000+",
+        "traffic": 10000,
+        "news": {
+          "title": "은가은·박현호, 10개월 딸 혈관종 고백…“태어날 때부터 있어” (살림남)",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12232687"
+        }
+      },
+      {
+        "keyword": "넥슨",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "넥슨 ‘휙’ 국내 시험 운영…메이플스토리 월드에서 AI로 게임·웹툰 만든다",
+          "source": "제민일보",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=851412"
+        }
+      },
+      {
+        "keyword": "icc cwc qualifiers playoff",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "ICC Cricket World Cup Qualifier play-off - Can Jersey earn ODI status?",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/cricket/articles/c6n831e42z04o"
+        }
+      },
+      {
+        "keyword": "이지호",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "이재용 장남 이지호, UAE 아크부대 해외 파병 자원",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/industry-company/2026/12/11/5FORTDX6W5H3RCEIMEK527HV5U/"
+        }
+      },
+      {
+        "keyword": "인벤",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": null
+      },
+      {
+        "keyword": "도경완",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "'가난 코스프레 논란' 도경완, 이번엔 한정판 시계 자랑",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/12/2026121213304719412"
+        }
+      },
+      {
+        "keyword": "풀무원",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "“현관 비밀번호 바꾸세요”… 풀무원, 고객 개인정보 유출",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11638203"
+        }
+      },
+      {
+        "keyword": "메이플 자유전직",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "메이플 셀렉션 쇼케이스 일정, 생중계 투표 채널·VIP 사우나 6개 수령법",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3779010"
+        }
+      },
+      {
+        "keyword": "프랑스",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "From the French Riviera, the Mayor of Cannes Shakes Up France’s Election",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html"
+        }
+      },
+      {
+        "keyword": "광주",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "광주 신가동 재개발 잡음…비대위 \"조합장 비리 의혹 수사 촉구\"",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261211001054"
         }
       }
     ]
