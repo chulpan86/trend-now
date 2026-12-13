@@ -1,107 +1,5 @@
 [
   {
-    "timestamp": "2026-12-11T13:06:50.317542+09:00",
-    "label": "13:06",
-    "items": [
-      {
-        "keyword": "기안84",
-        "traffic_raw": "5000+",
-        "traffic": 5000,
-        "news": {
-          "title": "보육원 기부에 썼던 기안84 그림이 1억5000만원에…당근 매물 뜨자 들썩인 이유",
-          "source": "세계일보",
-          "url": "https://www.segye.com/newsView/20261203518392"
-        }
-      },
-      {
-        "keyword": "혜리",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": null
-      },
-      {
-        "keyword": "대기 오염",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "AI 데이터센터 대기오염 배출, 위성에서 포착…배출허용량 초과 확인",
-          "source": "기후에너지데이터뱅크",
-          "url": "https://edata.ekn.kr/article/view/ekn202612100002"
-        }
-      },
-      {
-        "keyword": "최정",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "다시 주장 맡은 SSG 최정 \"문학 마지막 시즌, 멋지게 마무리하고 싶다\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261210_0003904168"
-        }
-      },
-      {
-        "keyword": "이승우",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "월드컵 16강 이끈 벤투, 4년 만에 한국 복귀",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/football/2026/12/11/XWXUKPTX35F2JNOXC6NPKBJ57Q/"
-        }
-      },
-      {
-        "keyword": "사이드카",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "[속보] 코스피, 4% 안팎 급락 출발‥매도 사이드카 발동",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/econo/article/6872639_36932.html"
-        }
-      },
-      {
-        "keyword": "조권",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "열애설 조권, 의미심장 영상 공유 \"진심 때문에 공격\"",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261210_0003903389"
-        }
-      },
-      {
-        "keyword": "위성락",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "\"한미, 핵잠·농축·재처리 협의 재개 합의...전작권 전환도 생산적 논의\"",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0104_202612110807564904"
-        }
-      },
-      {
-        "keyword": "김소현",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "신민아·이진욱 로맨스에 박은빈 사극…MBC 내년 라인업",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261211047100005"
-        }
-      },
-      {
-        "keyword": "기후변화",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "DL이앤씨, 기후변화 대응 평가 최고 A등급 획득",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261210053000003"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-12T06:33:56.831169+09:00",
     "label": "06:33",
     "items": [
@@ -305,6 +203,112 @@
           "title": "광주 신가동 재개발 잡음…비대위 \"조합장 비리 의혹 수사 촉구\"",
           "source": "뉴스핌",
           "url": "https://www.newspim.com/news/view/20261211001054"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-13T12:31:58.219491+09:00",
+    "label": "12:31",
+    "items": [
+      {
+        "keyword": "화이트캡스 대 세인트루이스 시티 sc",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "손흥민도 100% 동의, \"MLS 압박감 없다\" 슈퍼스타 폭탄 발언...사실은 오해, \"경기 스타일 말한 것\"",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/football/2026-12-13/202612130100075350005831"
+        }
+      },
+      {
+        "keyword": "ufc",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "Live Now! UFC 335 ‘Oliveira vs. Lopes’ play-by-play, results & round scoring",
+          "source": "Sherdog",
+          "url": "https://www.sherdog.com/news/news/UFC-335-Oliveira-vs-Lopes-playbyplay-results-round-scoring-203971"
+        }
+      },
+      {
+        "keyword": "찰스 올리베이라",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "UFC 335 올리베이라·로페스 BMF 타이틀전…티빙 13일 오전 8시 30분 편성",
+          "source": "제민일보",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=851501"
+        }
+      },
+      {
+        "keyword": "한국거래소",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "금값 올들어 20%대↓…金현물시장 출범이래 연간 최대폭 하락",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261212026200008"
+        }
+      },
+      {
+        "keyword": "포스코퓨처엠",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "에코프로비엠, 캐나다 양극재 공장 공사 중단 1년 반…에코프로 측 \"퀘벡 입지 유지\"",
+          "source": "글로벌이코노믹",
+          "url": "https://www.g-enews.com/article/World/2026/12/202612091810405025fbbec65dfb_1"
+        }
+      },
+      {
+        "keyword": "이영지",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "“다시 돌려주세요. 제발” 이영지 1200만뷰 영상 날아갔다…유튜브가 문제 삼은 건",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20125938"
+        }
+      },
+      {
+        "keyword": "형사",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "李 “불법 부동산 투기 전담기구 설치…투기 이익 넘는 환수조치“",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20261213/135189080/1"
+        }
+      },
+      {
+        "keyword": "진영승",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "진영승 합참의장, 볼음도 해병대 소초·해군 전탐감시대 현장점검…“적 도발 시 단호 대응” 지시",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11638206"
+        }
+      },
+      {
+        "keyword": "여군",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "여군 상관 몸매 품평하며 \"유격의 묘미\"… 1심 무죄, 2심서 벌금형",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/national_general/2026/12/12/23CGCCAI45BZJBOA7ZIVKBYM3A/"
+        }
+      },
+      {
+        "keyword": "액추에이터",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "현대모비스·보스턴 다이내믹스, 휴머노이드 핵심 부품 협력…로봇 시장 공략",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=851523"
         }
       }
     ]
