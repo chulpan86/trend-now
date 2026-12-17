@@ -418,5 +418,107 @@
         "news": null
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-17T17:04:29.706389+09:00",
+    "label": "17:04",
+    "items": [
+      {
+        "keyword": "전 청조",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "'남현희 재혼' 얼굴공개 후 실체 드러나도...전청조, 사기 멈추지 않는 이유",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/society/2026/12/17/2026121708190852210"
+        }
+      },
+      {
+        "keyword": "종정",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "조계종 최고지도자 종정에 대원스님…종단 대표 선승(종합)",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217097751005"
+        }
+      },
+      {
+        "keyword": "쿠키 영상",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "“멀티버스는 역병”···길 잃은 마블, ‘로다주’에게 다시 운명을 걸다",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612170600091"
+        }
+      },
+      {
+        "keyword": "김도영",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "시상식 시즌 OFF…도영이는 이제 잠수 탔어요",
+          "source": "스포츠경향",
+          "url": "https://sports.khan.co.kr/article/202612160905006"
+        }
+      },
+      {
+        "keyword": "세탁기",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "세탁기 필터가 잡는 것, 하수처리장 방류수에 남는 것",
+          "source": "비건뉴스",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=424121"
+        }
+      },
+      {
+        "keyword": "ai 버블",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "그 많은 AI채권, 누구한테 얼마나 갔을까…\"생보사가 약한 고리\"",
+          "source": "연합인포맥스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450137"
+        }
+      },
+      {
+        "keyword": "2030년 fifa 월드컵",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "2030 월드컵 6개 개최국 모두 자동 출전…아시아는 8+1장 유지",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217090100007"
+        }
+      },
+      {
+        "keyword": "비행기",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "통합 진에어도 출범 임박…LCC들, 몸집 키우고 서비스 차별 경쟁",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261216146900003"
+        }
+      },
+      {
+        "keyword": "노원구",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "노원구 “국제 기후행동 평가 2년 연속 ‘리더십’”…국내 평가서도 최우수상",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11639286"
+        }
+      },
+      {
+        "keyword": "ngân hàng",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": null
+      }
+    ]
   }
 ]
