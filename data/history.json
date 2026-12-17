@@ -520,5 +520,111 @@
         }
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-18T05:08:24.980445+09:00",
+    "label": "05:08",
+    "items": [
+      {
+        "keyword": "토마스 프랑크",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "토트넘서 못한 우승까지 단 두 걸음…팰리스 이끌고 준결승 오른 프랑크의 결연한 각오 \"승리 위해 전력 다할 것\"",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A5-%E1%84%86%E1%85%A9%E1%86%BA%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%83%E1%85%A1%E1%86%AB-%E1%84%83%E1%85%AE-%E1%84%80%E1%85%A5%E1%86%AF%E1%84%8B%E1%85%B3%E1%86%B7--%E1%84%91%E1%85%A2%E1%86%AF%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF%E1%84%80%E1%85%A9-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%80%E1%85%A7%E1%86%AF%E1%84%89%E1%85%B3%E1%86%BC-%E1%84%8B%E1%85%A9%E1%84%85%E1%85%B3%E1%86%AB-%E1%84%91%E1%85%B3%E1%84%85%E1%85%A1%E1%86%BC%E1%84%8F%E1%85%B3%E1%84%8B%E1%85%B4-%E1%84%80%E1%85%A7%E1%86%AF%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%80%E1%85%A1%E1%86%A8%E1%84%8B%E1%85%A9-%E1%84%89%E1%85%B3%E1%86%BC%E1%84%85%E1%85%B5-%E1%84%8B%E1%85%B1%E1%84%92%E1%85%A2-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A7%E1%86%A8-%E1%84%83%E1%85%A1%E1%84%92%E1%85%A1%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%BA/bltef6d454191f25add"
+        }
+      },
+      {
+        "keyword": "대진연",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "간담회 나온 與청년위원장 \"탄핵 납득 청년 거의 없다\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/17/NL2OL7WUGJEHHNTFIUWC5TNFUI/"
+        }
+      },
+      {
+        "keyword": "이창용",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "與, 한은 '이전설' 반발에 \"공식화 안됐는데 정치언사…선 넘어\"(종합)",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217062051001"
+        }
+      },
+      {
+        "keyword": "압구정동",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "압구정 36억·반포 22억 '뚝'…강남 분위기 심상치 않다 [시장톡]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026121631496"
+        }
+      },
+      {
+        "keyword": "혼인",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "혼인신고하면 현금 100만원…초혼·재혼 상관없이 정부가 쏜다",
+          "source": "경기일보",
+          "url": "https://www.kyeonggi.com/article/20261217580518"
+        }
+      },
+      {
+        "keyword": "김우석",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "김우석 강나언 2년 만에 결별...“좋은 동료로” [공식]",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/hot-issues/12236580"
+        }
+      },
+      {
+        "keyword": "마이크론 실적발표",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "마이크론, 실적 발표 앞두고 AI 메모리 성장 주목…HBM 수익성이 핵심",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=852619"
+        }
+      },
+      {
+        "keyword": "연구",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "ETRI, '국가연구개발 우수 성과' 8년 연속 최다 선정",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217140100063"
+        }
+      },
+      {
+        "keyword": "편의점",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "[2026결산] \"한국인 일상을 산다\"…방한객 2천만명이 다시 쓴 유통 지도",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214047700030"
+        }
+      },
+      {
+        "keyword": "스팀 겨울할인",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "'정령의 기사단' 80% 할인, CFK 겨울 프로모션 시작",
+          "source": "디스이즈게임",
+          "url": "https://www.thisisgame.com/articles/434380"
+        }
+      }
+    ]
   }
 ]
