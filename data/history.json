@@ -1,111 +1,5 @@
 [
   {
-    "timestamp": "2026-12-16T10:43:54.507125+09:00",
-    "label": "10:43",
-    "items": [
-      {
-        "keyword": "한준호",
-        "traffic_raw": "10000+",
-        "traffic": 10000,
-        "news": {
-          "title": "\"이제 힘 실어야\" \"허언증 장관\"‥여진 계속",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10000873_37012.html"
-        }
-      },
-      {
-        "keyword": "아파트",
-        "traffic_raw": "5000+",
-        "traffic": 5000,
-        "news": {
-          "title": "서울 아파트 평균 월세 170만원 돌파",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/economy/real_estate/2026/12/16/RMC4BHCHRFCFDIFQC5SV3TUZUY/"
-        }
-      },
-      {
-        "keyword": "김하성",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "'파격' 이제는 최강 리그는 멕시코입니다?…ML 선수 120명 품는다, \"어느 팀에 가야돼?\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-baseball/2026/12/15/MZQTANTBMJSWKNLCHA2WMMLBMI/"
-        }
-      },
-      {
-        "keyword": "이상민 이혜영",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "이혜영 '40억 대납' 반전?…\"이상민, 13억 빚 떠안고 지분 양도\"",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/society/2026/12/16/2026121609050926281"
-        }
-      },
-      {
-        "keyword": "김혜경",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "김혜경 여사 명품 착용설에…李 “남대문 시장 가보시라”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Politics/article/all/20261216/135208243/1"
-        }
-      },
-      {
-        "keyword": "저축은행",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "저축은행 레버리지 투자 규제 강화…서민·지역금융 확대",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261215178800002"
-        }
-      },
-      {
-        "keyword": "김영희",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "다른 사람인 줄..‘말자할매’ 김영희, 파리지앵 그 자체 “저때 참 날씬했네”",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/16/GE3TCNDFGI3DENRQGYZTQMZVGA/"
-        }
-      },
-      {
-        "keyword": "수도권 광역급행철도",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "'철도지도 바뀐다' 원주시, GTX-D 원주 연결 최종계획 반영 총력",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261215042800062"
-        }
-      },
-      {
-        "keyword": "정형식",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "“선 넘었다” 이종석 전 헌재소장…“법적 측면에서 과도하다는 의미”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8740125"
-        }
-      },
-      {
-        "keyword": "액화천연가스",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "한일 정상 앞에서 \"알래스카 LNG 협력\"…트럼프 또 투자 청구서 못박기",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/world/2026/12/16/2026121603223258397"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-16T21:58:44.295673+09:00",
     "label": "21:58",
     "items": [
@@ -518,6 +412,112 @@
         "traffic_raw": "100+",
         "traffic": 100,
         "news": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-18T00:29:18.332811+09:00",
+    "label": "00:29",
+    "items": [
+      {
+        "keyword": "소방관",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "\"본능적으로 몸이 움직였다\"…퇴근길 차량 화재 진압한 소방관들",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/local/ulsan/6390797"
+        }
+      },
+      {
+        "keyword": "압구정동",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "112억 넘던 압구정 아파트마저…5개월 만에 무슨 일이?",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026121770241"
+        }
+      },
+      {
+        "keyword": "연구",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "ETRI, '국가연구개발 우수 성과' 8년 연속 최다 선정",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1219332"
+        }
+      },
+      {
+        "keyword": "노무현",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "\"노무현이 옳았다, 원칙 버린 우리가 바보\"…2007년 탈당한 '정동영의 고백'",
+          "source": "뉴스토마토",
+          "url": "https://www.newstomato.com/ReadNews.aspx?no=1324552"
+        }
+      },
+      {
+        "keyword": "정동원",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "정동원 극장가로… 군 복무 공백 달랜다",
+          "source": "뉴스클레임",
+          "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087274"
+        }
+      },
+      {
+        "keyword": "수익률",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "미래대응기금의 운용 방식·수입 기반 강화 방안 Q&A - 전체 | 카드/한컷 | 멀티미디어",
+          "source": "대한민국 정책브리핑",
+          "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978174&pWise=sub&pWiseSub=R3"
+        }
+      },
+      {
+        "keyword": "검단신도시",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "연내 착공 계획했던 검단신도시 연결도로 개설사업…예산 문제로 내년으로",
+          "source": "중부일보",
+          "url": "https://www.joongboo.com/news/articleView.html?idxno=363745586"
+        }
+      },
+      {
+        "keyword": "편의점",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "[2026결산] \"한국인 일상을 산다\"…방한객 2천만명이 다시 쓴 유통 지도",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261214047700030"
+        }
+      },
+      {
+        "keyword": "stray kids skz-replay 2026 pt.2",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "Watch: Stray Kids Show That Some Bonds Are “Irreplaceable” In Heartwarming New MV",
+          "source": "Soompi",
+          "url": "https://www.soompi.com/article/1896190wpp/stray-kids-unveils-tracklist-for-digital-album-skz-replay-2026-pt-2"
+        }
+      },
+      {
+        "keyword": "스타필드 빌리지 청주",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "[똑똑한쇼핑] 스타필드 빌리지 청주, 롯데백화점, 이마트, NS홈쇼핑, KT알파 쇼핑, G마켓, 롯데홈쇼핑, SSG닷컴, 쿠팡이츠, 요기요",
+          "source": "에너지경제신문",
+          "url": "https://www.ekn.kr/web/view.php?key=20261217029494513"
+        }
       }
     ]
   }

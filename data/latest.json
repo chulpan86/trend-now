@@ -1,102 +1,106 @@
 {
-  "timestamp": "2026-12-17T17:04:29.706389+09:00",
-  "label": "17:04",
+  "timestamp": "2026-12-18T00:29:18.332811+09:00",
+  "label": "00:29",
   "items": [
     {
-      "keyword": "전 청조",
+      "keyword": "소방관",
       "traffic_raw": "2000+",
       "traffic": 2000,
       "news": {
-        "title": "'남현희 재혼' 얼굴공개 후 실체 드러나도...전청조, 사기 멈추지 않는 이유",
-        "source": "머니투데이",
-        "url": "https://www.mt.co.kr/society/2026/12/17/2026121708190852210"
+        "title": "\"본능적으로 몸이 움직였다\"…퇴근길 차량 화재 진압한 소방관들",
+        "source": "뉴스1",
+        "url": "https://www.news1.kr/local/ulsan/6390797"
       }
     },
     {
-      "keyword": "종정",
-      "traffic_raw": "1000+",
-      "traffic": 1000,
-      "news": {
-        "title": "조계종 최고지도자 종정에 대원스님…종단 대표 선승(종합)",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261217097751005"
-      }
-    },
-    {
-      "keyword": "쿠키 영상",
-      "traffic_raw": "1000+",
-      "traffic": 1000,
-      "news": {
-        "title": "“멀티버스는 역병”···길 잃은 마블, ‘로다주’에게 다시 운명을 걸다",
-        "source": "경향신문",
-        "url": "https://www.khan.co.kr/article/202612170600091"
-      }
-    },
-    {
-      "keyword": "김도영",
-      "traffic_raw": "1000+",
-      "traffic": 1000,
-      "news": {
-        "title": "시상식 시즌 OFF…도영이는 이제 잠수 탔어요",
-        "source": "스포츠경향",
-        "url": "https://sports.khan.co.kr/article/202612160905006"
-      }
-    },
-    {
-      "keyword": "세탁기",
-      "traffic_raw": "1000+",
-      "traffic": 1000,
-      "news": {
-        "title": "세탁기 필터가 잡는 것, 하수처리장 방류수에 남는 것",
-        "source": "비건뉴스",
-        "url": "https://www.vegannews.co.kr/news/article.html?no=424121"
-      }
-    },
-    {
-      "keyword": "ai 버블",
+      "keyword": "압구정동",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "그 많은 AI채권, 누구한테 얼마나 갔을까…\"생보사가 약한 고리\"",
-        "source": "연합인포맥스",
-        "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450137"
+        "title": "112억 넘던 압구정 아파트마저…5개월 만에 무슨 일이?",
+        "source": "한국경제",
+        "url": "https://www.hankyung.com/article/2026121770241"
       }
     },
     {
-      "keyword": "2030년 fifa 월드컵",
+      "keyword": "연구",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "2030 월드컵 6개 개최국 모두 자동 출전…아시아는 8+1장 유지",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261217090100007"
+        "title": "ETRI, '국가연구개발 우수 성과' 8년 연속 최다 선정",
+        "source": "매일경제 마켓",
+        "url": "https://stock.mk.co.kr/news/view/1219332"
       }
     },
     {
-      "keyword": "비행기",
+      "keyword": "노무현",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "통합 진에어도 출범 임박…LCC들, 몸집 키우고 서비스 차별 경쟁",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261216146900003"
+        "title": "\"노무현이 옳았다, 원칙 버린 우리가 바보\"…2007년 탈당한 '정동영의 고백'",
+        "source": "뉴스토마토",
+        "url": "https://www.newstomato.com/ReadNews.aspx?no=1324552"
       }
     },
     {
-      "keyword": "노원구",
+      "keyword": "정동원",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "정동원 극장가로… 군 복무 공백 달랜다",
+        "source": "뉴스클레임",
+        "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087274"
+      }
+    },
+    {
+      "keyword": "수익률",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "미래대응기금의 운용 방식·수입 기반 강화 방안 Q&A - 전체 | 카드/한컷 | 멀티미디어",
+        "source": "대한민국 정책브리핑",
+        "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148978174&pWise=sub&pWiseSub=R3"
+      }
+    },
+    {
+      "keyword": "검단신도시",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "연내 착공 계획했던 검단신도시 연결도로 개설사업…예산 문제로 내년으로",
+        "source": "중부일보",
+        "url": "https://www.joongboo.com/news/articleView.html?idxno=363745586"
+      }
+    },
+    {
+      "keyword": "편의점",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "노원구 “국제 기후행동 평가 2년 연속 ‘리더십’”…국내 평가서도 최우수상",
-        "source": "문화일보",
-        "url": "https://www.munhwa.com/article/11639286"
+        "title": "[2026결산] \"한국인 일상을 산다\"…방한객 2천만명이 다시 쓴 유통 지도",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261214047700030"
       }
     },
     {
-      "keyword": "ngân hàng",
+      "keyword": "stray kids skz-replay 2026 pt.2",
       "traffic_raw": "100+",
       "traffic": 100,
-      "news": null
+      "news": {
+        "title": "Watch: Stray Kids Show That Some Bonds Are “Irreplaceable” In Heartwarming New MV",
+        "source": "Soompi",
+        "url": "https://www.soompi.com/article/1896190wpp/stray-kids-unveils-tracklist-for-digital-album-skz-replay-2026-pt-2"
+      }
+    },
+    {
+      "keyword": "스타필드 빌리지 청주",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "[똑똑한쇼핑] 스타필드 빌리지 청주, 롯데백화점, 이마트, NS홈쇼핑, KT알파 쇼핑, G마켓, 롯데홈쇼핑, SSG닷컴, 쿠팡이츠, 요기요",
+        "source": "에너지경제신문",
+        "url": "https://www.ekn.kr/web/view.php?key=20261217029494513"
+      }
     }
   ]
 }
