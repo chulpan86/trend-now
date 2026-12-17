@@ -316,5 +316,107 @@
         }
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-17T10:58:25.944868+09:00",
+    "label": "10:58",
+    "items": [
+      {
+        "keyword": "채무",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "40억 채무 공방 마침표…이혜영, 이상민 사과 받아들였다 “더 이상 상처 없길”",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/hot-issues/12236040"
+        }
+      },
+      {
+        "keyword": "한국경제",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "美, 차세대 칩 핵심 ’BSPD’ 기술 수출통제…한국은 ’면제’·대만은 ’제재’, 파운드리 판도 흔들 By The Guru",
+          "source": "Investing.com 한국어",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2211120"
+        }
+      },
+      {
+        "keyword": "순찰",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "동대문구, 청량리 전통시장 상인·경찰·대학생 야간 합동순찰",
+          "source": "국제뉴스",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3783418"
+        }
+      },
+      {
+        "keyword": "한웨",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "“안세영 못 따라간다고? 할 수 없는 부분 있어” 상대 전적 2승 11패 ‘세계 3위 출신’ 中 한웨, 27세에 은퇴설 급부상",
+          "source": "SPOTV NEWS",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025522"
+        }
+      },
+      {
+        "keyword": "정청래",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "정청래 \"탄핵으로 분위기 일신\"...금태섭 \"차라리 단체 회식을 하지\"",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12333415"
+        }
+      },
+      {
+        "keyword": "카트라이더 cbt",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "'카트라이더' 서비스 종료 3년만에 부활 기지개…CBT 모집",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261215056700017"
+        }
+      },
+      {
+        "keyword": "보험 소송",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "변호사 없이 챗GPT로 소송 준비...보험사 상대 승소",
+          "source": "YTN 사이언스",
+          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612161100542678"
+        }
+      },
+      {
+        "keyword": "교직원공제회",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "aT, 내부감사 최우수상…자체감사 A등급·종합청렴도 2등급 달성",
+          "source": "뉴스핌",
+          "url": "https://www.newspim.com/news/view/20261216001144"
+        }
+      },
+      {
+        "keyword": "나는솔로 35기",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "여자들의 첫인상 선택! 근데 이제 엇갈려버린.. #나는솔로 EP.284ㅣSBS PLUS X ENAㅣ수요일 밤 10시 30분",
+          "source": "programs.sbs.co.kr",
+          "url": "https://programs.sbs.co.kr/plus/iamsolo/clip/69611/22000641354"
+        }
+      },
+      {
+        "keyword": "인벤",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": null
+      }
+    ]
   }
 ]
