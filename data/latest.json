@@ -1,105 +1,105 @@
 {
-  "timestamp": "2026-12-18T09:00:58.207630+09:00",
-  "label": "09:00",
+  "timestamp": "2026-12-18T15:01:19.466600+09:00",
+  "label": "15:01",
   "items": [
     {
-      "keyword": "운세",
+      "keyword": "잠수함",
       "traffic_raw": "2000+",
       "traffic": 2000,
       "news": {
-        "title": "[김나인의 주말의 운세] 12월 18일(금)~12월 20일(일)(오늘의 띠별 운세, 생년월일 운세)",
-        "source": "경인일보",
-        "url": "https://www.kyeongin.com/article/1776988"
+        "title": "이 대통령 \"한-페루 방산 협력, 조선 등 전략산업 전반으로 확대\"",
+        "source": "대한민국 정책브리핑",
+        "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978249"
       }
     },
     {
-      "keyword": "임금",
+      "keyword": "차정원",
+      "traffic_raw": "2000+",
+      "traffic": 2000,
+      "news": {
+        "title": "차정원, ♥하정우와 결혼 나흘 만에 소감…“많이 속상하고 아쉬워”",
+        "source": "스포츠동아",
+        "url": "https://sports.donga.com/ent/article/all/20261218/135223653/1"
+      }
+    },
+    {
+      "keyword": "이규한",
       "traffic_raw": "1000+",
       "traffic": 1000,
       "news": {
-        "title": "숙련도·성과 따라 차등 보상…노동부 임금체계 개선 우수기업 6곳",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261217114800530"
+        "title": "47세 이규한, 솔비 어머니와 첫 만남에 대뜸 \"책임지고 싶다\"",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/entertainments/broadcast/2026/12/18/GNQWENLBGVRTONBUG5RDGZDGGQ/"
       }
     },
     {
-      "keyword": "s&p 500",
+      "keyword": "부채비율",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "Wall Street Surges as AI Investment Expansion News Boosts Confidence",
-        "source": "SBS 뉴스",
-        "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008898853"
+        "title": "작년 정부 부채 1400조 원 돌파‥GDP 대비 53%",
+        "source": "MBC 뉴스",
+        "url": "https://imnews.imbc.com/news/2026/econo/article/10001571_36932.html"
       }
     },
     {
-      "keyword": "고소영",
+      "keyword": "농협은행",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "고소영 \"직접 운전해 스케줄 다녀…매니저 기다리게 하는 게 미안해\"",
-        "source": "뉴스1",
-        "url": "https://www.news1.kr/entertain/celebrity-topic/6389326"
+        "title": "농협은행, 취약계층 지원 성금 5000만 원 기탁",
+        "source": "서울경제",
+        "url": "https://www.sedaily.com/article/20128348"
       }
     },
     {
-      "keyword": "가상자산",
+      "keyword": "이재명",
+      "traffic_raw": "500+",
+      "traffic": 500,
+      "news": {
+        "title": "李 지지율 취임 후 최저 31%…국힘 33% 민주 32% ‘첫 역전’ [한국갤럽]",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/politics/assembly/2026/12/18/UJJ2BM7IEJCFXDNNSSIHWB4TBQ/"
+      }
+    },
+    {
+      "keyword": "중동신도시",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "북한 먹잇감…올해 가상화폐 도둑질 사상 최대 13조원",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261218025400009"
+        "title": "[부동산 인사이트] 30년 된 중동신도시, 부천의 미래는 새 아파트에 있다",
+        "source": "비즈한국",
+        "url": "https://bizhankook.com/articles/bucheon-new-apartments-future.html"
       }
     },
     {
-      "keyword": "vix",
+      "keyword": "리노베이션",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "VIX: Below the spike, above the old low for TVC:VIX by Investrade",
-        "source": "TradingView",
-        "url": "https://www.tradingview.com/chart/VIX/2cC3gZb2-VIX-Below-the-spike-above-the-old-low/"
+        "title": "Columbus facing pushback on courthouse plans",
+        "source": "NBC4 WCMH-TV",
+        "url": "https://www.nbc4i.com/news/local-news/columbus/columbus-facing-pushback-on-courthouse-plans/"
       }
     },
     {
-      "keyword": "환희",
-      "traffic_raw": "100+",
-      "traffic": 100,
+      "keyword": "kbo",
+      "traffic_raw": "200+",
+      "traffic": 200,
       "news": {
-        "title": "결혼 못 한 이유?...\"환희-브라이언, 부부 궁합 이혼도 못해\"",
-        "source": "머니투데이",
-        "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121708512226850"
+        "title": "KBO League’s KT Wiz Re-Sign Sam Hilliard, Davis Daniel",
+        "source": "MLB Trade Rumors",
+        "url": "https://www.mlbtraderumors.com/2026/12/kbo-leagues-kt-wiz-re-sign-sam-hilliard-davis-daniel.html"
       }
     },
     {
-      "keyword": "셀트리온",
+      "keyword": "인천광역시",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "셀트리온 '앱토즈마' 美 수요 증가로 공급 제한…이탈리아 긴급 수입",
-        "source": "메디코파마",
-        "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70971"
-      }
-    },
-    {
-      "keyword": "벼",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": {
-        "title": "산물벼 건조설비 확충…명품쌀 생산 박차",
-        "source": "농민신문",
-        "url": "https://www.nongmin.com/article/20261216500543"
-      }
-    },
-    {
-      "keyword": "real ávila พบ เรอัลมาดริด",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": {
-        "title": "Real Ávila 1-3 Real Madrid (Dec 17, 2026) Game Analysis",
-        "source": "ESPN",
-        "url": "https://www.espn.com/soccer/report/_/gameId/401938083"
+        "title": "인천시교육청, 교사 등 90여명과 'AI 시대 진로교육' 방향 논의",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261217000521"
       }
     }
   ]
