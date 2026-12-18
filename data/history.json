@@ -626,5 +626,111 @@
         }
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-18T09:00:58.207630+09:00",
+    "label": "09:00",
+    "items": [
+      {
+        "keyword": "운세",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "[김나인의 주말의 운세] 12월 18일(금)~12월 20일(일)(오늘의 띠별 운세, 생년월일 운세)",
+          "source": "경인일보",
+          "url": "https://www.kyeongin.com/article/1776988"
+        }
+      },
+      {
+        "keyword": "임금",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "숙련도·성과 따라 차등 보상…노동부 임금체계 개선 우수기업 6곳",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261217114800530"
+        }
+      },
+      {
+        "keyword": "s&p 500",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "Wall Street Surges as AI Investment Expansion News Boosts Confidence",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008898853"
+        }
+      },
+      {
+        "keyword": "고소영",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "고소영 \"직접 운전해 스케줄 다녀…매니저 기다리게 하는 게 미안해\"",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/entertain/celebrity-topic/6389326"
+        }
+      },
+      {
+        "keyword": "가상자산",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "북한 먹잇감…올해 가상화폐 도둑질 사상 최대 13조원",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261218025400009"
+        }
+      },
+      {
+        "keyword": "vix",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "VIX: Below the spike, above the old low for TVC:VIX by Investrade",
+          "source": "TradingView",
+          "url": "https://www.tradingview.com/chart/VIX/2cC3gZb2-VIX-Below-the-spike-above-the-old-low/"
+        }
+      },
+      {
+        "keyword": "환희",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "결혼 못 한 이유?...\"환희-브라이언, 부부 궁합 이혼도 못해\"",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121708512226850"
+        }
+      },
+      {
+        "keyword": "셀트리온",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "셀트리온 '앱토즈마' 美 수요 증가로 공급 제한…이탈리아 긴급 수입",
+          "source": "메디코파마",
+          "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70971"
+        }
+      },
+      {
+        "keyword": "벼",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "산물벼 건조설비 확충…명품쌀 생산 박차",
+          "source": "농민신문",
+          "url": "https://www.nongmin.com/article/20261216500543"
+        }
+      },
+      {
+        "keyword": "real ávila พบ เรอัลมาดริด",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "Real Ávila 1-3 Real Madrid (Dec 17, 2026) Game Analysis",
+          "source": "ESPN",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401938083"
+        }
+      }
+    ]
   }
 ]
