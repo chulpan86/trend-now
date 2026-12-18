@@ -1,105 +1,101 @@
 {
-  "timestamp": "2026-12-18T22:29:36.324273+09:00",
-  "label": "22:29",
+  "timestamp": "2026-12-19T03:30:20.802697+09:00",
+  "label": "03:30",
   "items": [
     {
-      "keyword": "xsmb",
+      "keyword": "아들",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "Phân tích thống kê XSMB Thứ 7 Ngày 19/12/2026 - Chốt Số Vàng May Mắn",
-        "source": "HomeUp",
-        "url": "https://homeup.vn/tin-tuc/phan-tich-thong-ke-xsmb-thu-7-ngay-19122026-chot-so-vang-may-man-p7548"
+        "title": "‘유동근♥전인화’ 아들, 택배 상하차까지…“부모에 손 벌리기 싫어”",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/hot-issues/12237420"
       }
     },
     {
-      "keyword": "평창군",
+      "keyword": "일본 지진",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "'눈꽃 명소' 찾았다가‥폭설·강풍에 고립 속출",
-        "source": "MBC 뉴스",
-        "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001674_37004.html"
-      }
-    },
-    {
-      "keyword": "시장",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "이용료 천원! 서울광장 스케이트장, 행사부터 꿀팁까지",
-        "source": "서울특별시",
-        "url": "https://mediahub.seoul.go.kr/archives/2020384"
-      }
-    },
-    {
-      "keyword": "도박",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "“AI가 도박 부추겨 빚더미…해결책 묻자 극단선택 조언” 유족 소송",
-        "source": "동아일보",
-        "url": "https://www.donga.com/news/Inter/article/all/20261218/135225527/2"
-      }
-    },
-    {
-      "keyword": "베스티",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "베스티, 역주행 돌풍에 13년 만에 TV 음악 방송 첫 1위",
+        "title": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
         "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261218174600005"
+        "url": "https://www.yna.co.kr/view/AKR20261218176900530"
       }
     },
     {
-      "keyword": "김도현",
+      "keyword": "김포시",
       "traffic_raw": "200+",
       "traffic": 200,
-      "news": {
-        "title": "단독 김도현, '피라밋' 합류…'100일의 거짓말'·'문무' 이어 열일 행보",
-        "source": "YTN",
-        "url": "https://www.ytn.co.kr/_sn/0117_202612150800012247"
-      }
+      "news": null
     },
     {
-      "keyword": "설현",
+      "keyword": "이하늬",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "설현 “현장 대본은 거의 백지”…‘천천히 강렬하게’ 준비한 자신만의 방식",
+        "title": "이하늬, 둘째 임신 중 D라인 포착…‘천천히 강렬하게’ 촬영 현장 공개",
         "source": "동아일보",
-        "url": "https://www.donga.com/news/Culture/article/all/20261218/135224008/2"
+        "url": "https://www.donga.com/news/Entertainment/article/all/20261217/135222261/1"
       }
     },
     {
-      "keyword": "포항시",
+      "keyword": "해병대 교육훈련단",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "포항문화재단, 해병대 교육훈련단과 장병 문화예술 향유 맞손",
+        "source": "경북매일",
+        "url": "https://www.kbmaeil.com/article/20261216500492"
+      }
+    },
+    {
+      "keyword": "황인범",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "포항 도시 숲 '온실가스 96t 흡수'…지자체 중 최다",
+        "title": "포르투 황인범, 컵대회서 2도움‥팀은 8강 진출",
+        "source": "MBC 뉴스",
+        "url": "https://imnews.imbc.com/news/2026/sports/article/10001498_36946.html"
+      }
+    },
+    {
+      "keyword": "앤트로픽 주가",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "엔비디아, 해외 클라우드에 '칩 임대·수익공유' 제시...시간당 5달러",
+        "source": "YTN",
+        "url": "https://www.ytn.co.kr/_ln/0104_202612180817250997"
+      }
+    },
+    {
+      "keyword": "gta",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "Sideshow and Rockstar Announce Official GTA 6 Figures",
+        "source": "Insider Gaming",
+        "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures/"
+      }
+    },
+    {
+      "keyword": "roblox replay",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "Roblox sees rapid growth in adult users, making up one-third",
+        "source": "게임메카",
+        "url": "https://www.gamemeca.com/en/view.php?gid=1785732"
+      }
+    },
+    {
+      "keyword": "경상북도",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "경북도, 올해 투자유치 13조원 달성…7개사 시상",
         "source": "뉴시스",
-        "url": "https://www.newsis.com/view/NISX20261218_0003915500"
-      }
-    },
-    {
-      "keyword": "스테파니",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": {
-        "title": "\"엄마와 4살차\"...스테파니 '23세 연상' 남친 공개",
-        "source": "머니투데이",
-        "url": "https://www.mt.co.kr/entertainment/2026/12/18/2026121811180374506"
-      }
-    },
-    {
-      "keyword": "키키",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": {
-        "title": "키키, '美 빌보드→英 NME' 글로벌 평단 호평 릴레이",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/entertainments/music/2026/12/18/GBSDCODDGRSDMOBVHFTDIMLCGA/"
+        "url": "https://www.newsis.com/view/NISX20261218_0003914236"
       }
     }
   ]
