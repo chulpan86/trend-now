@@ -1,101 +1,105 @@
 {
-  "timestamp": "2026-12-19T03:30:20.802697+09:00",
-  "label": "03:30",
+  "timestamp": "2026-12-19T07:31:57.855122+09:00",
+  "label": "07:31",
   "items": [
     {
-      "keyword": "아들",
-      "traffic_raw": "500+",
-      "traffic": 500,
+      "keyword": "바이에른 대 베르더",
+      "traffic_raw": "5000+",
+      "traffic": 5000,
       "news": {
-        "title": "‘유동근♥전인화’ 아들, 택배 상하차까지…“부모에 손 벌리기 싫어”",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/hot-issues/12237420"
+        "title": "‘김민재 선발 복귀’ 뮌헨, 브레멘 2-0 제압…공식전 2연패 탈출",
+        "source": "제민일보",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=853102"
       }
     },
     {
-      "keyword": "일본 지진",
+      "keyword": "메이저 리그 사커",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
+        "title": "바이에른 뮌헨 대반전, 김민재 '월드클래스' 동료 맞이하나...레반도프스키 '오피셜' 폭탄 발언, \"필요하다면 기꺼이 갈 것\"",
+        "source": "스포츠조선",
+        "url": "https://www.sportschosun.com/football/2026-12-17/202612170100105830008144"
+      }
+    },
+    {
+      "keyword": "정기예금",
+      "traffic_raw": "500+",
+      "traffic": 500,
+      "news": {
+        "title": "은행 예적금 금리 줄줄이 오른다…농협은행도 0.15%p 인상",
         "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261218176900530"
-      }
-    },
-    {
-      "keyword": "김포시",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": null
-    },
-    {
-      "keyword": "이하늬",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "이하늬, 둘째 임신 중 D라인 포착…‘천천히 강렬하게’ 촬영 현장 공개",
-        "source": "동아일보",
-        "url": "https://www.donga.com/news/Entertainment/article/all/20261217/135222261/1"
-      }
-    },
-    {
-      "keyword": "해병대 교육훈련단",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "포항문화재단, 해병대 교육훈련단과 장병 문화예술 향유 맞손",
-        "source": "경북매일",
-        "url": "https://www.kbmaeil.com/article/20261216500492"
+        "url": "https://www.yna.co.kr/view/AKR20261218052900002"
       }
     },
     {
       "keyword": "황인범",
-      "traffic_raw": "100+",
-      "traffic": 100,
+      "traffic_raw": "500+",
+      "traffic": 500,
       "news": {
-        "title": "포르투 황인범, 컵대회서 2도움‥팀은 8강 진출",
+        "title": "[스포츠 영상] 머리로 한번, 오른발로 한번‥황인범 '폭풍 2도움'",
         "source": "MBC 뉴스",
-        "url": "https://imnews.imbc.com/news/2026/sports/article/10001498_36946.html"
+        "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001689_37004.html"
       }
     },
     {
-      "keyword": "앤트로픽 주가",
-      "traffic_raw": "100+",
-      "traffic": 100,
+      "keyword": "임찬규",
+      "traffic_raw": "200+",
+      "traffic": 200,
       "news": {
-        "title": "엔비디아, 해외 클라우드에 '칩 임대·수익공유' 제시...시간당 5달러",
-        "source": "YTN",
-        "url": "https://www.ytn.co.kr/_ln/0104_202612180817250997"
+        "title": "임찬규♥손새은, 5년 열애 끝 19일 결혼…손나은 제부 된다",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/hot-issues/12236432"
       }
     },
     {
-      "keyword": "gta",
-      "traffic_raw": "100+",
-      "traffic": 100,
+      "keyword": "대한민국의 국회의원",
+      "traffic_raw": "200+",
+      "traffic": 200,
       "news": {
-        "title": "Sideshow and Rockstar Announce Official GTA 6 Figures",
-        "source": "Insider Gaming",
-        "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures/"
+        "title": "여야 국회의원 11명, '전작권 환수 의원 연대' 제안",
+        "source": "OhmyNews",
+        "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003295279"
       }
     },
     {
-      "keyword": "roblox replay",
-      "traffic_raw": "100+",
-      "traffic": 100,
+      "keyword": "마우리시오 포체티노",
+      "traffic_raw": "200+",
+      "traffic": 200,
       "news": {
-        "title": "Roblox sees rapid growth in adult users, making up one-third",
-        "source": "게임메카",
-        "url": "https://www.gamemeca.com/en/view.php?gid=1785732"
+        "title": "‘148년 사상 첫 여성 코치’ 맨유, 스포츠과학 박사 투야 비냐스 합류",
+        "source": "제민일보",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=853002"
       }
     },
     {
-      "keyword": "경상북도",
+      "keyword": "프로시노네 대 라치오",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "라치오, 프로시노네 원정 6대2 승리…로벨라 후반 10분 사이 두 골",
+        "source": "제민일보",
+        "url": "http://www.jemin.com/news/articleView.html?idxno=853086"
+      }
+    },
+    {
+      "keyword": "김예건",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "경북도, 올해 투자유치 13조원 달성…7개사 시상",
-        "source": "뉴시스",
-        "url": "https://www.newsis.com/view/NISX20261218_0003914236"
+        "title": "'김예건 후반 교체' 즈베즈다, UCL 2-1 역전승…'조규성 선발' 미트윌란 무승부",
+        "source": "뉴스핌",
+        "url": "https://www.newspim.com/news/view/20261218000183"
+      }
+    },
+    {
+      "keyword": "한파",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "[오늘 날씨] 주말 아침 전국 영하권…밤부터 제주 눈·비",
+        "source": "머니투데이",
+        "url": "https://www.mt.co.kr/society/2026/12/19/2026121817350399651"
       }
     }
   ]
