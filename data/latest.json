@@ -1,101 +1,105 @@
 {
-  "timestamp": "2026-12-19T22:42:23.923622+09:00",
-  "label": "22:42",
+  "timestamp": "2026-12-20T02:58:09.600037+09:00",
+  "label": "02:58",
   "items": [
     {
-      "keyword": "weather tomorrow",
+      "keyword": "리버풀 대 토트넘",
+      "traffic_raw": "10000+",
+      "traffic": 10000,
+      "news": {
+        "title": "리버풀·토트넘 20일 오전 2시 30분…판데이크는 마지막 점검, 토날리 출전 가능",
+        "source": "제민일보",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=853358"
+      }
+    },
+    {
+      "keyword": "맨 시티 대 헐 시티",
       "traffic_raw": "5000+",
       "traffic": 5000,
       "news": {
-        "title": "Licensable video: US: Snowplows Clear Snowy Snoqualmie Pass Ahead of First Major Winter Storm",
-        "source": "Reuters Connect",
-        "url": "https://www.reutersconnect.com/item/us-snowplows-clear-snowy-snoqualmie-pass-ahead-of-first-major-winter-storm/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTg0NzQ"
+        "title": "Manchester City vs Hull City: Premier League preview, team news, stats & head-to-head",
+        "source": "BBC",
+        "url": "https://www.bbc.com/sport/football/live/crjeq8q85j5jt"
       }
     },
     {
-      "keyword": "브렌트퍼드 대 뉴캐슬",
+      "keyword": "이영애",
       "traffic_raw": "2000+",
       "traffic": 2000,
       "news": {
-        "title": "[오피셜] 2026년 프리미어리그 첫 한국인 출전 기대해도 좋을까 ‘국가대표 센터백’ 김지수, 뉴캐슬전 교체 명단 포함",
-        "source": "SPOTV NEWS",
-        "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025899"
+        "title": "이영애, 55세 안 믿기는 초미니 '영애씨'…'산소 같은 여자'의 반전",
+        "source": "Chosunbiz",
+        "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/GY4WEZRVGZTGIOJTGVRGCYZVHE/"
       }
     },
     {
-      "keyword": "정청래",
+      "keyword": "리즈 유나이티드 대 풀럼",
       "traffic_raw": "1000+",
       "traffic": 1000,
       "news": {
-        "title": "[사설] ‘黨단합용 대법원장 탄핵’이라니, 이러고도 公黨인가",
-        "source": "세계일보",
-        "url": "https://www.segye.com/newsView/20261217516276"
+        "title": "리즈 vs 풀럼 예측: 상위권 경쟁의 뜨거운 승부",
+        "source": "Vietnam.vn",
+        "url": "https://www.vietnam.vn/ko/nhan-dinh-leeds-vs-fulham-diem-nong-cuoc-dua-top-dau"
       }
     },
     {
-      "keyword": "이정재",
+      "keyword": "노리치 시티 대 울브스",
       "traffic_raw": "1000+",
       "traffic": 1000,
       "news": {
-        "title": "퉁퉁 붓고 붉어진 얼굴 공개…이정재, 화장품 사업 뛰어든 이유",
-        "source": "한국경제",
-        "url": "https://www.hankyung.com/article/2026121904017"
+        "title": "Norwich City 3-1 Wolves: Nine-man Canaries win in support of Clement",
+        "source": "BBC",
+        "url": "https://www.bbc.com/sport/football/live/c6kgrxrx5y4pt"
       }
     },
     {
-      "keyword": "погода завтра",
-      "traffic_raw": "1000+",
-      "traffic": 1000,
-      "news": null
-    },
-    {
-      "keyword": "스완지 시티 대 프레스턴 노스 엔드",
-      "traffic_raw": "500+",
-      "traffic": 500,
-      "news": {
-        "title": "Stephen Eustaquio | I'm really enjoying my football",
-        "source": "Swansea City",
-        "url": "https://www.swanseacity.com/news/stephen-eustaquio-im-really-enjoying-my-football"
-      }
-    },
-    {
-      "keyword": "brentford vs newcastle",
-      "traffic_raw": "500+",
-      "traffic": 500,
-      "news": {
-        "title": "Preview: Brentford vs Newcastle United - prediction, team news, lineups",
-        "source": "Sports Mole",
-        "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-newcastle-prediction-team-news-lineups_611338.html"
-      }
-    },
-    {
-      "keyword": "lotto result 6/45",
+      "keyword": "레버쿠젠 대 아인트라흐트",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "No winner of ₱750.63M Ultra Lotto jackpot on Dec. 18",
-        "source": "Inquirer.net",
-        "url": "https://newsinfo.inquirer.net/2360077/no-winner-of-%E2%82%B1750-63m-ultra-lotto-jackpot-on-dec-18"
+        "title": "European football: Afonso Moreira double sends Leverkusen top and puts pressure on Dortmund",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg"
       }
     },
     {
-      "keyword": "소득세",
+      "keyword": "남현희",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "'종합소득세 예약신고' 쉬워진다…150만 명 이상 혜택",
-        "source": "조세일보",
-        "url": "https://m.joseilbo.com/news/view.htm?newsid=581844"
+        "title": "'징역 13년' 전청조, 남현희 향해 \"몰랐을까요?\"…체포 순간 재조명",
+        "source": "TV조선뉴스",
+        "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/17/2026121790205.html"
       }
     },
     {
-      "keyword": "한고은",
+      "keyword": "엄지성",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "스완지시티 엄지성, 2경기 연속 득점포…시즌 6호골 신고",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261219061800007"
+      }
+    },
+    {
+      "keyword": "아우크스부르크 대 파더보른",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "Augsburg vs Paderborn: German Bundesliga stats & head-to-head",
+        "source": "BBC",
+        "url": "https://www.bbc.com/sport/football/live/cqy4jzjz3xrmt"
+      }
+    },
+    {
+      "keyword": "듄: 파트 3",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "한고은 남편, 구운계란 200개 머리에 이고 촬영장 등장",
-        "source": "동아일보",
-        "url": "https://www.donga.com/news/Culture/article/all/20261219/135229181/1"
+        "title": "중국서 ‘듄: 파트 3’ 시사회 취소 잇따라···정식 개봉도 ‘불투명’ 무슨 일?",
+        "source": "경향신문",
+        "url": "https://www.khan.co.kr/article/202612191602001"
       }
     }
   ]
