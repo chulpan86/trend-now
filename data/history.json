@@ -736,5 +736,99 @@
         }
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-19T10:46:49.002852+09:00",
+    "label": "10:46",
+    "items": [
+      {
+        "keyword": "조갑제",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "대법원장 탄핵 규탄 대학생 공동 행동 확산",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8743180"
+        }
+      },
+      {
+        "keyword": "울산광역시",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": null
+      },
+      {
+        "keyword": "함양울산고속도로",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "道公, 10년 만에 기술형입찰 합숙심의 ‘촉각’",
+          "source": "대한경제",
+          "url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612111039248350915"
+        }
+      },
+      {
+        "keyword": "설인아",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "‘심박수 195’에도 전력 질주…‘무쇠소녀단3’ 한지현, 국대도 인정한 ‘新 에이스’",
+          "source": "브릿지경제",
+          "url": "https://www.viva100.com/article/20261218500315"
+        }
+      },
+      {
+        "keyword": "전북특별자치도교육청",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": null
+      },
+      {
+        "keyword": "박기량",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "박기량 치어리더, 팬심까지 '체포하겠어'[O! SPORTS 숏폼]",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/17/202612171620779331O"
+        }
+      },
+      {
+        "keyword": "대구광역시",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": null
+      },
+      {
+        "keyword": "김영란",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "“재수 없다” 김영란, 男배우 실명 거론… “좋아하는 여자들 있던데” 질색 발언",
+          "source": "TWIG",
+          "url": "https://www.twig24.com/news/entertainments/2026/12/17/20261217500184"
+        }
+      },
+      {
+        "keyword": "오타니 쇼헤이",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "“오타니가 日에서 뛴다? 보험도 안 들고 다친다면…” 다저스 슈퍼스타, 락아웃에 오히려 푹 쉬고 재정비",
+          "source": "마이데일리",
+          "url": "https://www.mydaily.co.kr/page/view/2026121910184552488"
+        }
+      },
+      {
+        "keyword": "새마을금고",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "새마을금고 합병 3년⋯부실 털어냈지만 정상화는 ‘숙제’",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2661789"
+        }
+      }
+    ]
   }
 ]
