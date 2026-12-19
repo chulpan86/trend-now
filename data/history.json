@@ -1,217 +1,5 @@
 [
   {
-    "timestamp": "2026-12-18T05:08:24.980445+09:00",
-    "label": "05:08",
-    "items": [
-      {
-        "keyword": "토마스 프랑크",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "토트넘서 못한 우승까지 단 두 걸음…팰리스 이끌고 준결승 오른 프랑크의 결연한 각오 \"승리 위해 전력 다할 것\"",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%90%E1%85%A9%E1%84%90%E1%85%B3%E1%84%82%E1%85%A5%E1%86%B7%E1%84%89%E1%85%A5-%E1%84%86%E1%85%A9%E1%86%BA%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%8B%E1%85%AE%E1%84%89%E1%85%B3%E1%86%BC%E1%84%81%E1%85%A1%E1%84%8C%E1%85%B5-%E1%84%83%E1%85%A1%E1%86%AB-%E1%84%83%E1%85%AE-%E1%84%80%E1%85%A5%E1%86%AF%E1%84%8B%E1%85%B3%E1%86%B7--%E1%84%91%E1%85%A2%E1%86%AF%E1%84%85%E1%85%B5%E1%84%89%E1%85%B3-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF%E1%84%80%E1%85%A9-%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%80%E1%85%A7%E1%86%AF%E1%84%89%E1%85%B3%E1%86%BC-%E1%84%8B%E1%85%A9%E1%84%85%E1%85%B3%E1%86%AB-%E1%84%91%E1%85%B3%E1%84%85%E1%85%A1%E1%86%BC%E1%84%8F%E1%85%B3%E1%84%8B%E1%85%B4-%E1%84%80%E1%85%A7%E1%86%AF%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%92%E1%85%A1%E1%86%AB-%E1%84%80%E1%85%A1%E1%86%A8%E1%84%8B%E1%85%A9-%E1%84%89%E1%85%B3%E1%86%BC%E1%84%85%E1%85%B5-%E1%84%8B%E1%85%B1%E1%84%92%E1%85%A2-%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A7%E1%86%A8-%E1%84%83%E1%85%A1%E1%84%92%E1%85%A1%E1%86%AF-%E1%84%80%E1%85%A5%E1%86%BA/bltef6d454191f25add"
-        }
-      },
-      {
-        "keyword": "대진연",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "간담회 나온 與청년위원장 \"탄핵 납득 청년 거의 없다\"",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/politics/assembly/2026/12/17/NL2OL7WUGJEHHNTFIUWC5TNFUI/"
-        }
-      },
-      {
-        "keyword": "이창용",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "與, 한은 '이전설' 반발에 \"공식화 안됐는데 정치언사…선 넘어\"(종합)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261217062051001"
-        }
-      },
-      {
-        "keyword": "압구정동",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "압구정 36억·반포 22억 '뚝'…강남 분위기 심상치 않다 [시장톡]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026121631496"
-        }
-      },
-      {
-        "keyword": "혼인",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "혼인신고하면 현금 100만원…초혼·재혼 상관없이 정부가 쏜다",
-          "source": "경기일보",
-          "url": "https://www.kyeonggi.com/article/20261217580518"
-        }
-      },
-      {
-        "keyword": "김우석",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "김우석 강나언 2년 만에 결별...“좋은 동료로” [공식]",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/hot-issues/12236580"
-        }
-      },
-      {
-        "keyword": "마이크론 실적발표",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "마이크론, 실적 발표 앞두고 AI 메모리 성장 주목…HBM 수익성이 핵심",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=852619"
-        }
-      },
-      {
-        "keyword": "연구",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "ETRI, '국가연구개발 우수 성과' 8년 연속 최다 선정",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261217140100063"
-        }
-      },
-      {
-        "keyword": "편의점",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "[2026결산] \"한국인 일상을 산다\"…방한객 2천만명이 다시 쓴 유통 지도",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261214047700030"
-        }
-      },
-      {
-        "keyword": "스팀 겨울할인",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "'정령의 기사단' 80% 할인, CFK 겨울 프로모션 시작",
-          "source": "디스이즈게임",
-          "url": "https://www.thisisgame.com/articles/434380"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-18T09:00:58.207630+09:00",
-    "label": "09:00",
-    "items": [
-      {
-        "keyword": "운세",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "[김나인의 주말의 운세] 12월 18일(금)~12월 20일(일)(오늘의 띠별 운세, 생년월일 운세)",
-          "source": "경인일보",
-          "url": "https://www.kyeongin.com/article/1776988"
-        }
-      },
-      {
-        "keyword": "임금",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "숙련도·성과 따라 차등 보상…노동부 임금체계 개선 우수기업 6곳",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261217114800530"
-        }
-      },
-      {
-        "keyword": "s&p 500",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "Wall Street Surges as AI Investment Expansion News Boosts Confidence",
-          "source": "SBS 뉴스",
-          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008898853"
-        }
-      },
-      {
-        "keyword": "고소영",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "고소영 \"직접 운전해 스케줄 다녀…매니저 기다리게 하는 게 미안해\"",
-          "source": "뉴스1",
-          "url": "https://www.news1.kr/entertain/celebrity-topic/6389326"
-        }
-      },
-      {
-        "keyword": "가상자산",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "북한 먹잇감…올해 가상화폐 도둑질 사상 최대 13조원",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261218025400009"
-        }
-      },
-      {
-        "keyword": "vix",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "VIX: Below the spike, above the old low for TVC:VIX by Investrade",
-          "source": "TradingView",
-          "url": "https://www.tradingview.com/chart/VIX/2cC3gZb2-VIX-Below-the-spike-above-the-old-low/"
-        }
-      },
-      {
-        "keyword": "환희",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "결혼 못 한 이유?...\"환희-브라이언, 부부 궁합 이혼도 못해\"",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/17/2026121708512226850"
-        }
-      },
-      {
-        "keyword": "셀트리온",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "셀트리온 '앱토즈마' 美 수요 증가로 공급 제한…이탈리아 긴급 수입",
-          "source": "메디코파마",
-          "url": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70971"
-        }
-      },
-      {
-        "keyword": "벼",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "산물벼 건조설비 확충…명품쌀 생산 박차",
-          "source": "농민신문",
-          "url": "https://www.nongmin.com/article/20261216500543"
-        }
-      },
-      {
-        "keyword": "real ávila พบ เรอัลมาดริด",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "Real Ávila 1-3 Real Madrid (Dec 17, 2026) Game Analysis",
-          "source": "ESPN",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401938083"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-18T15:01:19.466600+09:00",
     "label": "15:01",
     "items": [
@@ -823,6 +611,108 @@
           "title": "Epstein files bill becomes law after Congress overrides Trump veto",
           "source": "BBC",
           "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-19T22:42:23.923622+09:00",
+    "label": "22:42",
+    "items": [
+      {
+        "keyword": "weather tomorrow",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "Licensable video: US: Snowplows Clear Snowy Snoqualmie Pass Ahead of First Major Winter Storm",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/us-snowplows-clear-snowy-snoqualmie-pass-ahead-of-first-major-winter-storm/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTg0NzQ"
+        }
+      },
+      {
+        "keyword": "브렌트퍼드 대 뉴캐슬",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "[오피셜] 2026년 프리미어리그 첫 한국인 출전 기대해도 좋을까 ‘국가대표 센터백’ 김지수, 뉴캐슬전 교체 명단 포함",
+          "source": "SPOTV NEWS",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025899"
+        }
+      },
+      {
+        "keyword": "정청래",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "[사설] ‘黨단합용 대법원장 탄핵’이라니, 이러고도 公黨인가",
+          "source": "세계일보",
+          "url": "https://www.segye.com/newsView/20261217516276"
+        }
+      },
+      {
+        "keyword": "이정재",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "퉁퉁 붓고 붉어진 얼굴 공개…이정재, 화장품 사업 뛰어든 이유",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026121904017"
+        }
+      },
+      {
+        "keyword": "погода завтра",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": null
+      },
+      {
+        "keyword": "스완지 시티 대 프레스턴 노스 엔드",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "Stephen Eustaquio | I'm really enjoying my football",
+          "source": "Swansea City",
+          "url": "https://www.swanseacity.com/news/stephen-eustaquio-im-really-enjoying-my-football"
+        }
+      },
+      {
+        "keyword": "brentford vs newcastle",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "Preview: Brentford vs Newcastle United - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-newcastle-prediction-team-news-lineups_611338.html"
+        }
+      },
+      {
+        "keyword": "lotto result 6/45",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "No winner of ₱750.63M Ultra Lotto jackpot on Dec. 18",
+          "source": "Inquirer.net",
+          "url": "https://newsinfo.inquirer.net/2360077/no-winner-of-%E2%82%B1750-63m-ultra-lotto-jackpot-on-dec-18"
+        }
+      },
+      {
+        "keyword": "소득세",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "'종합소득세 예약신고' 쉬워진다…150만 명 이상 혜택",
+          "source": "조세일보",
+          "url": "https://m.joseilbo.com/news/view.htm?newsid=581844"
+        }
+      },
+      {
+        "keyword": "한고은",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "한고은 남편, 구운계란 200개 머리에 이고 촬영장 등장",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Culture/article/all/20261219/135229181/1"
         }
       }
     ]
