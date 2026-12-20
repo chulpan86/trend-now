@@ -1,107 +1,5 @@
 [
   {
-    "timestamp": "2026-12-19T03:30:20.802697+09:00",
-    "label": "03:30",
-    "items": [
-      {
-        "keyword": "아들",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "‘유동근♥전인화’ 아들, 택배 상하차까지…“부모에 손 벌리기 싫어”",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/hot-issues/12237420"
-        }
-      },
-      {
-        "keyword": "일본 지진",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "일본 홋카이도 아사히카와시 동쪽 바다서 규모 7.2 지진 발생",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261218176900530"
-        }
-      },
-      {
-        "keyword": "김포시",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": null
-      },
-      {
-        "keyword": "이하늬",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "이하늬, 둘째 임신 중 D라인 포착…‘천천히 강렬하게’ 촬영 현장 공개",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261217/135222261/1"
-        }
-      },
-      {
-        "keyword": "해병대 교육훈련단",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "포항문화재단, 해병대 교육훈련단과 장병 문화예술 향유 맞손",
-          "source": "경북매일",
-          "url": "https://www.kbmaeil.com/article/20261216500492"
-        }
-      },
-      {
-        "keyword": "황인범",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "포르투 황인범, 컵대회서 2도움‥팀은 8강 진출",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/sports/article/10001498_36946.html"
-        }
-      },
-      {
-        "keyword": "앤트로픽 주가",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "엔비디아, 해외 클라우드에 '칩 임대·수익공유' 제시...시간당 5달러",
-          "source": "YTN",
-          "url": "https://www.ytn.co.kr/_ln/0104_202612180817250997"
-        }
-      },
-      {
-        "keyword": "gta",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "Sideshow and Rockstar Announce Official GTA 6 Figures",
-          "source": "Insider Gaming",
-          "url": "https://insider-gaming.com/sideshow-rockstar-announce-official-gta-6-figures/"
-        }
-      },
-      {
-        "keyword": "roblox replay",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "Roblox sees rapid growth in adult users, making up one-third",
-          "source": "게임메카",
-          "url": "https://www.gamemeca.com/en/view.php?gid=1785732"
-        }
-      },
-      {
-        "keyword": "경상북도",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "경북도, 올해 투자유치 13조원 달성…7개사 시상",
-          "source": "뉴시스",
-          "url": "https://www.newsis.com/view/NISX20261218_0003914236"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-19T07:31:57.855122+09:00",
     "label": "07:31",
     "items": [
@@ -925,6 +823,112 @@
           "title": "\"박지성, 한국식 좀비인가\"…아르헨서 뭉친 3총사에 열광",
           "source": "SBS 뉴스",
           "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901226"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-20T17:52:03.213449+09:00",
+    "label": "17:52",
+    "items": [
+      {
+        "keyword": "kbo 리그",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "내년 프로야구 3월 20일 개막…“역대 가장 이른 시작”",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8743028"
+        }
+      },
+      {
+        "keyword": "비트코인",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "비트코인 평가 손실 538조원… 4년 전 폭락장 때 두 배",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/19/GDJ4CZJFCFDBJORRGT27UI2PNI/"
+        }
+      },
+      {
+        "keyword": "황우여",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "황우여 “우리 당이 사법부 지켜야”…김무성 “대의 위해 화해-대통합”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Politics/article/all/20261220/135231671/2"
+        }
+      },
+      {
+        "keyword": "실업",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261219052600002"
+        }
+      },
+      {
+        "keyword": "고양 소노 대 서울 sk",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "[포토] '좀더 빠르게' 전희철 감독",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122016455652215"
+        }
+      },
+      {
+        "keyword": "추방",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "美, 영주권 미취득 소말리아 난민 추방 추진",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/world/article/10001890_36925.html"
+        }
+      },
+      {
+        "keyword": "포항시",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "구미시, 경북도 투자유치대상 6년 연속 수상",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261220_0003916296"
+        }
+      },
+      {
+        "keyword": "강원 fc",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "K리그1 강원, 2027시즌 코칭스태프 선임 완료…최효진 수석 코치",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901520"
+        }
+      },
+      {
+        "keyword": "규제 완화",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "장기렌터카 규제 완화…금융사, 시장 판 흔든다",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1220715"
+        }
+      },
+      {
+        "keyword": "jersey vs italy",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "JSY:0/0 (0.0) | Live Cricket Score | ITA vs JSY | icc cwc qualifiers playoff 2026 | Cricket Scoreboard",
+          "source": "NDTV Sports",
+          "url": "https://sports.ndtv.com/cricket/ita-vs-jsy-scorecard-live-cricket-score-icc-cricket-world-cup-qualifiers-playoff-2026-match-26-itje12202026276114"
         }
       }
     ]
