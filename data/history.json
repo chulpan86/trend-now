@@ -838,5 +838,111 @@
         }
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-21T04:00:48.227134+09:00",
+    "label": "04:00",
+    "items": [
+      {
+        "keyword": "맨유",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "[PL STAR] 맨유 땅 치고 후회한다…‘이적료 0원’으로 합류한 칼버트 르윈, 최근 6G 6골 폭발→리즈 25년 만의 최고 순위 견인",
+          "source": "인터풋볼",
+          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701087"
+        }
+      },
+      {
+        "keyword": "arsenal vs man utd",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt"
+        }
+      },
+      {
+        "keyword": "숲",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "숲 틈의 크기, 다음 수종을 혼자 결정하지 않는다",
+          "source": "비건뉴스",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=426630"
+        }
+      },
+      {
+        "keyword": "우니온 베를린 대 호펜하임",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "Union Berlin - TSG Hoffenheim LIVE. Bundesliga latest updates",
+          "source": "MARCA",
+          "url": "https://www.marca.com/en/soccer/bundesliga/union-berlin-tsg-hoffenheim/2026/12/20/01_0108_20261220_816_1902-live.html"
+        }
+      },
+      {
+        "keyword": "pl",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "Historyczny moment: Polska po 14 latach przerwy otworzyła ambasadę w Damaszku",
+          "source": "RMF24",
+          "url": "https://www.rmf24.pl/fakty/swiat/news-historyczny-moment-polska-po-14-latach-przerwy-otworzyla-amb,nIdn,1031145"
+        }
+      },
+      {
+        "keyword": "อาร์เซนอล พบ แมนยู",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "LIVE ดูบอลสด อาร์เซนอล พบ แมนยู บอลวันนี้ (20 ธ.ค. 69) 23.30 น. พรีเมียร์ลีก 2026-27",
+          "source": "Thairath.co.th",
+          "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2976999"
+        }
+      },
+      {
+        "keyword": "arsenal đấu với man utd",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "Pochettino bày tỏ về Rashford và hàng thủ MU trước trận Arsenal",
+          "source": "yeuthethao.net.vn",
+          "url": "https://yeuthethao.net.vn/pochettino-bay-to-ve-rashford-va-hang-thu-mu-truoc-tran-arsenal-d907055.html"
+        }
+      },
+      {
+        "keyword": "al-nassr vs al kholood",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "How Mané and João Félix sparked Al-Nassr into the Saudi Super Cup final in Kuwait",
+          "source": "VAVEL.com",
+          "url": "https://www.vavel.com/en-us/soccer/2026/12/20/1284594-al-nassr-vs-al-kholood-live-score-saudi-pro-league.html"
+        }
+      },
+      {
+        "keyword": "celta vs atlético",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "La asistencia involuntaria de Cuti Romero hizo reencontrar con el triunfo al Atlético de Madrid, sin Julián Alvarez, contra el Celta",
+          "source": "Clarin.com",
+          "url": "https://www.clarin.com/deportes/celta-vigo-vs-atletico-madrid-cuti-romero-julian-alvarez-resultado-va-minuto-minuto_0_vaFutVkils.html"
+        }
+      },
+      {
+        "keyword": "대진연",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "캠퍼스 난입한 유튜버·외부단체…대학생들 \"정쟁의 도구 불쾌\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261219038900004"
+        }
+      }
+    ]
   }
 ]
