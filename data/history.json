@@ -1,107 +1,5 @@
 [
   {
-    "timestamp": "2026-12-19T16:12:14.633255+09:00",
-    "label": "16:12",
-    "items": [
-      {
-        "keyword": "정년",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "정년, 그때는 맞고 지금은 틀리다 [논설위원의 뉴스 요리]",
-          "source": "부산일보",
-          "url": "https://www.busan.com/view/busan/view.php?code=2026121610341002607"
-        }
-      },
-      {
-        "keyword": "오은영",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "오은영, 19㎏ 감량 성공…운동 싫어하는 그가 바꾼 식습관은?[셀럽웰빙]",
-          "source": "머니투데이",
-          "url": "https://www.mt.co.kr/entertainment/2026/12/19/2026121911141689578"
-        }
-      },
-      {
-        "keyword": "부산 kcc 대 울산 현대모비스",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "[프로농구 부산전적] 현대모비스 96-80 KCC",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261219048200007"
-        }
-      },
-      {
-        "keyword": "임영웅",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "'사랑은 늘 도망가'로 문 연다…임영웅, '킬링보이스' 예고",
-          "source": "전자신문",
-          "url": "https://www.etnews.com/20261219000010"
-        }
-      },
-      {
-        "keyword": "두산 베어스",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "프로야구 두산, 프랜차이즈 정수빈과 재계약…4년 최대 44억원",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8742703"
-        }
-      },
-      {
-        "keyword": "헌법재판소",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "김상환 헌재소장, ‘무분별한 탄핵소추 방지책’ 묻는 고교생에 “답변할 수 없는 상황”",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612191410001"
-        }
-      },
-      {
-        "keyword": "kbl",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": null
-      },
-      {
-        "keyword": "양산 도시철도",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "양산시, 도시철도 개통 맞춰 사송신도시 시내버스 노선 개편",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261218100700052"
-        }
-      },
-      {
-        "keyword": "다크 웹",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "‘통신3사 정보 유출’ KBS 보도에…과기부 “주의 당부”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8742756"
-        }
-      },
-      {
-        "keyword": "donald trump",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "Epstein files bill becomes law after Congress overrides Trump veto",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-19T22:42:23.923622+09:00",
     "label": "22:42",
     "items": [
@@ -942,6 +840,100 @@
           "source": "연합뉴스",
           "url": "https://www.yna.co.kr/view/AKR20261219038900004"
         }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-21T07:56:55.716483+09:00",
+    "label": "07:56",
+    "items": [
+      {
+        "keyword": "배당",
+        "traffic_raw": "10000+",
+        "traffic": 10000,
+        "news": {
+          "title": "증권주 배당수익률 8%시대…역대급 실적에 '잔칫상' 예고",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/stock/12238646"
+        }
+      },
+      {
+        "keyword": "삼성e&a",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "건설사 다 죽는다는데…'반도체 24조 잭팟' 터질 회사 정체 [분석+]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026122010427"
+        }
+      },
+      {
+        "keyword": "유해란",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "희비 교차한 여자골프 윤이나·유해란·고진영 [LPGA]",
+          "source": "골프한국",
+          "url": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022906"
+        }
+      },
+      {
+        "keyword": "klasemen arsenal vs manchester united f.c.",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": null
+      },
+      {
+        "keyword": "사랑이 온다",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "41화 하이라이트] ＂지켜줄 수 있을까요＂배정남에게 박유나를 부탁하는 권해효 [사랑이 온다] | KBS 261220 방송",
+          "source": "대한민국 대표 공영미디어 KBS",
+          "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026215379-01-000_MFSC14&program_code=T2026-0039&program_id=PS-2026215379-01-000&section_code=03&broadcast_complete_yn=N&section_id=27798"
+        }
+      },
+      {
+        "keyword": "자산",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "예보, ‘캄코시티’ 자산 14년만에 매각… 2132억 회수",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Economy/article/all/20261221/135234999/2"
+        }
+      },
+      {
+        "keyword": "마이클 조던",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "“100만달러에 팔렸으면”…9세 소년의 조던 카드, 28년 뒤 555만달러에 낙찰",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/world/12238814"
+        }
+      },
+      {
+        "keyword": "환희",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "환희, 곧 아빠 되나…무속인 \"딸의 기운이 있다\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261220_0003916319"
+        }
+      },
+      {
+        "keyword": "해운대구",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": null
+      },
+      {
+        "keyword": "한남더힐아파트",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": null
       }
     ]
   }
