@@ -1,107 +1,5 @@
 [
   {
-    "timestamp": "2026-12-19T22:42:23.923622+09:00",
-    "label": "22:42",
-    "items": [
-      {
-        "keyword": "weather tomorrow",
-        "traffic_raw": "5000+",
-        "traffic": 5000,
-        "news": {
-          "title": "Licensable video: US: Snowplows Clear Snowy Snoqualmie Pass Ahead of First Major Winter Storm",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/us-snowplows-clear-snowy-snoqualmie-pass-ahead-of-first-major-winter-storm/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTg0NzQ"
-        }
-      },
-      {
-        "keyword": "브렌트퍼드 대 뉴캐슬",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "[오피셜] 2026년 프리미어리그 첫 한국인 출전 기대해도 좋을까 ‘국가대표 센터백’ 김지수, 뉴캐슬전 교체 명단 포함",
-          "source": "SPOTV NEWS",
-          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025899"
-        }
-      },
-      {
-        "keyword": "정청래",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "[사설] ‘黨단합용 대법원장 탄핵’이라니, 이러고도 公黨인가",
-          "source": "세계일보",
-          "url": "https://www.segye.com/newsView/20261217516276"
-        }
-      },
-      {
-        "keyword": "이정재",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "퉁퉁 붓고 붉어진 얼굴 공개…이정재, 화장품 사업 뛰어든 이유",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026121904017"
-        }
-      },
-      {
-        "keyword": "погода завтра",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": null
-      },
-      {
-        "keyword": "스완지 시티 대 프레스턴 노스 엔드",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "Stephen Eustaquio | I'm really enjoying my football",
-          "source": "Swansea City",
-          "url": "https://www.swanseacity.com/news/stephen-eustaquio-im-really-enjoying-my-football"
-        }
-      },
-      {
-        "keyword": "brentford vs newcastle",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "Preview: Brentford vs Newcastle United - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/brentford/preview/brentford-vs-newcastle-prediction-team-news-lineups_611338.html"
-        }
-      },
-      {
-        "keyword": "lotto result 6/45",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "No winner of ₱750.63M Ultra Lotto jackpot on Dec. 18",
-          "source": "Inquirer.net",
-          "url": "https://newsinfo.inquirer.net/2360077/no-winner-of-%E2%82%B1750-63m-ultra-lotto-jackpot-on-dec-18"
-        }
-      },
-      {
-        "keyword": "소득세",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "'종합소득세 예약신고' 쉬워진다…150만 명 이상 혜택",
-          "source": "조세일보",
-          "url": "https://m.joseilbo.com/news/view.htm?newsid=581844"
-        }
-      },
-      {
-        "keyword": "한고은",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "한고은 남편, 구운계란 200개 머리에 이고 촬영장 등장",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Culture/article/all/20261219/135229181/1"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-20T02:58:09.600037+09:00",
     "label": "02:58",
     "items": [
@@ -934,6 +832,104 @@
         "traffic_raw": "100+",
         "traffic": 100,
         "news": null
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-21T10:46:44.810007+09:00",
+    "label": "10:46",
+    "items": [
+      {
+        "keyword": "이진우",
+        "traffic_raw": "10000+",
+        "traffic": 10000,
+        "news": {
+          "title": "‘리트 만점’ 故 이진우 저서 AI 검사해 보니…전체 96%, 문답은 100%",
+          "source": "주간조선",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60920"
+        }
+      },
+      {
+        "keyword": "총학생회",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "대학 총학 연합 \"23일 탄핵규탄 총궐기 행진\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/national_general/2026/12/21/RZXIERHDLZGTTGKHIQZKJRAOVE/"
+        }
+      },
+      {
+        "keyword": "민생지원금",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": null
+      },
+      {
+        "keyword": "저축",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "한투증권, 연금저축 투자 일임 서비스 '개인연금 MP랩' 출시",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261221047900008"
+        }
+      },
+      {
+        "keyword": "제네시스 gv90",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "국산 최고가 ‘회장님 車’ GV90 네오룬 타보니… 달리는 집무실 겸 일등석",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/auto/2026/12/21/GLGALPBTTFBT5OEPVMZCEFNFQY/"
+        }
+      },
+      {
+        "keyword": "한국산업인력공단",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220054800530"
+        }
+      },
+      {
+        "keyword": "인벤",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": null
+      },
+      {
+        "keyword": "인터엑스",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "[특징주] 인터엑스, 코스닥 입성 첫날 장 초반 160%대 급등",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261221033100008"
+        }
+      },
+      {
+        "keyword": "중국",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "中주도 AI협력기구 가동…\"공급망 통제 반대·AI 안전장치 구축\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261220031200083"
+        }
+      },
+      {
+        "keyword": "안랩",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "특징주, 한싹-정보보안 테마 상승세에 5.0% ↑",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1220864"
+        }
       }
     ]
   }

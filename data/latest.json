@@ -1,94 +1,98 @@
 {
-  "timestamp": "2026-12-21T07:56:55.716483+09:00",
-  "label": "07:56",
+  "timestamp": "2026-12-21T10:46:44.810007+09:00",
+  "label": "10:46",
   "items": [
     {
-      "keyword": "배당",
+      "keyword": "이진우",
       "traffic_raw": "10000+",
       "traffic": 10000,
       "news": {
-        "title": "증권주 배당수익률 8%시대…역대급 실적에 '잔칫상' 예고",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/stock/12238646"
+        "title": "‘리트 만점’ 故 이진우 저서 AI 검사해 보니…전체 96%, 문답은 100%",
+        "source": "주간조선",
+        "url": "https://weekly.chosun.com/news/articleView.html?idxno=60920"
       }
     },
     {
-      "keyword": "삼성e&a",
+      "keyword": "총학생회",
+      "traffic_raw": "2000+",
+      "traffic": 2000,
+      "news": {
+        "title": "대학 총학 연합 \"23일 탄핵규탄 총궐기 행진\"",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/national/national_general/2026/12/21/RZXIERHDLZGTTGKHIQZKJRAOVE/"
+      }
+    },
+    {
+      "keyword": "민생지원금",
+      "traffic_raw": "1000+",
+      "traffic": 1000,
+      "news": null
+    },
+    {
+      "keyword": "저축",
+      "traffic_raw": "1000+",
+      "traffic": 1000,
+      "news": {
+        "title": "한투증권, 연금저축 투자 일임 서비스 '개인연금 MP랩' 출시",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261221047900008"
+      }
+    },
+    {
+      "keyword": "제네시스 gv90",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "건설사 다 죽는다는데…'반도체 24조 잭팟' 터질 회사 정체 [분석+]",
-        "source": "한국경제",
-        "url": "https://www.hankyung.com/article/2026122010427"
+        "title": "국산 최고가 ‘회장님 車’ GV90 네오룬 타보니… 달리는 집무실 겸 일등석",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/auto/2026/12/21/GLGALPBTTFBT5OEPVMZCEFNFQY/"
       }
     },
     {
-      "keyword": "유해란",
+      "keyword": "한국산업인력공단",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "희비 교차한 여자골프 윤이나·유해란·고진영 [LPGA]",
-        "source": "골프한국",
-        "url": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022906"
+        "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261220054800530"
       }
     },
     {
-      "keyword": "klasemen arsenal vs manchester united f.c.",
+      "keyword": "인벤",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": null
     },
     {
-      "keyword": "사랑이 온다",
+      "keyword": "인터엑스",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "41화 하이라이트] ＂지켜줄 수 있을까요＂배정남에게 박유나를 부탁하는 권해효 [사랑이 온다] | KBS 261220 방송",
-        "source": "대한민국 대표 공영미디어 KBS",
-        "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026215379-01-000_MFSC14&program_code=T2026-0039&program_id=PS-2026215379-01-000&section_code=03&broadcast_complete_yn=N&section_id=27798"
+        "title": "[특징주] 인터엑스, 코스닥 입성 첫날 장 초반 160%대 급등",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261221033100008"
       }
     },
     {
-      "keyword": "자산",
+      "keyword": "중국",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "예보, ‘캄코시티’ 자산 14년만에 매각… 2132억 회수",
-        "source": "동아일보",
-        "url": "https://www.donga.com/news/Economy/article/all/20261221/135234999/2"
+        "title": "中주도 AI협력기구 가동…\"공급망 통제 반대·AI 안전장치 구축\"",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261220031200083"
       }
     },
     {
-      "keyword": "마이클 조던",
+      "keyword": "안랩",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "“100만달러에 팔렸으면”…9세 소년의 조던 카드, 28년 뒤 555만달러에 낙찰",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/world/12238814"
+        "title": "특징주, 한싹-정보보안 테마 상승세에 5.0% ↑",
+        "source": "매일경제 마켓",
+        "url": "https://stock.mk.co.kr/news/view/1220864"
       }
-    },
-    {
-      "keyword": "환희",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": {
-        "title": "환희, 곧 아빠 되나…무속인 \"딸의 기운이 있다\"",
-        "source": "뉴시스",
-        "url": "https://www.newsis.com/view/NISX20261220_0003916319"
-      }
-    },
-    {
-      "keyword": "해운대구",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": null
-    },
-    {
-      "keyword": "한남더힐아파트",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": null
     }
   ]
 }
