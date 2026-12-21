@@ -1,111 +1,5 @@
 [
   {
-    "timestamp": "2026-12-20T02:58:09.600037+09:00",
-    "label": "02:58",
-    "items": [
-      {
-        "keyword": "리버풀 대 토트넘",
-        "traffic_raw": "10000+",
-        "traffic": 10000,
-        "news": {
-          "title": "리버풀·토트넘 20일 오전 2시 30분…판데이크는 마지막 점검, 토날리 출전 가능",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=853358"
-        }
-      },
-      {
-        "keyword": "맨 시티 대 헐 시티",
-        "traffic_raw": "5000+",
-        "traffic": 5000,
-        "news": {
-          "title": "Manchester City vs Hull City: Premier League preview, team news, stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/crjeq8q85j5jt"
-        }
-      },
-      {
-        "keyword": "이영애",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "이영애, 55세 안 믿기는 초미니 '영애씨'…'산소 같은 여자'의 반전",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/GY4WEZRVGZTGIOJTGVRGCYZVHE/"
-        }
-      },
-      {
-        "keyword": "리즈 유나이티드 대 풀럼",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "리즈 vs 풀럼 예측: 상위권 경쟁의 뜨거운 승부",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/ko/nhan-dinh-leeds-vs-fulham-diem-nong-cuoc-dua-top-dau"
-        }
-      },
-      {
-        "keyword": "노리치 시티 대 울브스",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "Norwich City 3-1 Wolves: Nine-man Canaries win in support of Clement",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c6kgrxrx5y4pt"
-        }
-      },
-      {
-        "keyword": "레버쿠젠 대 아인트라흐트",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "European football: Afonso Moreira double sends Leverkusen top and puts pressure on Dortmund",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg"
-        }
-      },
-      {
-        "keyword": "남현희",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "'징역 13년' 전청조, 남현희 향해 \"몰랐을까요?\"…체포 순간 재조명",
-          "source": "TV조선뉴스",
-          "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/17/2026121790205.html"
-        }
-      },
-      {
-        "keyword": "엄지성",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "스완지시티 엄지성, 2경기 연속 득점포…시즌 6호골 신고",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261219061800007"
-        }
-      },
-      {
-        "keyword": "아우크스부르크 대 파더보른",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "Augsburg vs Paderborn: German Bundesliga stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cqy4jzjz3xrmt"
-        }
-      },
-      {
-        "keyword": "듄: 파트 3",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "중국서 ‘듄: 파트 3’ 시사회 취소 잇따라···정식 개봉도 ‘불투명’ 무슨 일?",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612191602001"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-20T05:53:13.380700+09:00",
     "label": "05:53",
     "items": [
@@ -929,6 +823,112 @@
           "title": "특징주, 한싹-정보보안 테마 상승세에 5.0% ↑",
           "source": "매일경제 마켓",
           "url": "https://stock.mk.co.kr/news/view/1220864"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-21T17:04:27.083564+09:00",
+    "label": "17:04",
+    "items": [
+      {
+        "keyword": "스토킹",
+        "traffic_raw": "20000+",
+        "traffic": 20000,
+        "news": {
+          "title": "유명 가수 스토킹에 출동 경찰관 차로 친 50대 검거",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261221085800060"
+        }
+      },
+      {
+        "keyword": "트레이드",
+        "traffic_raw": "10000+",
+        "traffic": 10000,
+        "news": {
+          "title": "배정대, KT와 3년 최대 14억원 계약 뒤 두산행",
+          "source": "한겨레",
+          "url": "https://www.hani.co.kr/arti/sports/baseball/1292909.html"
+        }
+      },
+      {
+        "keyword": "핵연료",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "‘통상에 안보 엮기’ 더 노골화…전작권·핵잠 등 협상 ‘불투명’",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612202225005"
+        }
+      },
+      {
+        "keyword": "권력 남용",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "與 \"계엄 때 회의록 내라\"... 법원행정처장 \"직권남용\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/21/IYKCMLCA5NE2FDCAZ2FGBMSFXU/"
+        }
+      },
+      {
+        "keyword": "이더 리움",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "이더리움 가격이 10% 상승",
+          "source": "Investing.com 한국어",
+          "url": "https://kr.investing.com/news/cryptocurrency-news/article-2214984"
+        }
+      },
+      {
+        "keyword": "태양광 발전",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "주목받는 ’충남공유지 태양광발전’… 李대통령, 충남지사에 응원문자",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261221163635rXv"
+        }
+      },
+      {
+        "keyword": "lck 어워드",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "[롤짤] \"납득할 만한 결과\" 작년과 달라진 LCK 어워드",
+          "source": "게임메카",
+          "url": "https://www.gamemeca.com/view.php?gid=1786069"
+        }
+      },
+      {
+        "keyword": "퇴직금",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "\"1월2일부터 출근하세요\"…공공기관의 364일 '꼼수 계약'",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612212737i"
+        }
+      },
+      {
+        "keyword": "일론 머스크",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "스페이스X, '더블 캐치' 시험발사 연기...연료 누출에 중단",
+          "source": "YTN 사이언스",
+          "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612211604236835"
+        }
+      },
+      {
+        "keyword": "도미닉 솔란케",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "손흥민 후계자 '단 한 명도' 없다 \"너무 심각한 수준... 골을 못 넣어\" 토트넘 암울한 현실",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122020501845241"
         }
       }
     ]

@@ -1,97 +1,105 @@
 {
-  "timestamp": "2026-12-21T10:46:44.810007+09:00",
-  "label": "10:46",
+  "timestamp": "2026-12-21T17:04:27.083564+09:00",
+  "label": "17:04",
   "items": [
     {
-      "keyword": "이진우",
+      "keyword": "스토킹",
+      "traffic_raw": "20000+",
+      "traffic": 20000,
+      "news": {
+        "title": "유명 가수 스토킹에 출동 경찰관 차로 친 50대 검거",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261221085800060"
+      }
+    },
+    {
+      "keyword": "트레이드",
       "traffic_raw": "10000+",
       "traffic": 10000,
       "news": {
-        "title": "‘리트 만점’ 故 이진우 저서 AI 검사해 보니…전체 96%, 문답은 100%",
-        "source": "주간조선",
-        "url": "https://weekly.chosun.com/news/articleView.html?idxno=60920"
+        "title": "배정대, KT와 3년 최대 14억원 계약 뒤 두산행",
+        "source": "한겨레",
+        "url": "https://www.hani.co.kr/arti/sports/baseball/1292909.html"
       }
     },
     {
-      "keyword": "총학생회",
+      "keyword": "핵연료",
       "traffic_raw": "2000+",
       "traffic": 2000,
       "news": {
-        "title": "대학 총학 연합 \"23일 탄핵규탄 총궐기 행진\"",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/national/national_general/2026/12/21/RZXIERHDLZGTTGKHIQZKJRAOVE/"
+        "title": "‘통상에 안보 엮기’ 더 노골화…전작권·핵잠 등 협상 ‘불투명’",
+        "source": "경향신문",
+        "url": "https://www.khan.co.kr/article/202612202225005"
       }
     },
     {
-      "keyword": "민생지원금",
-      "traffic_raw": "1000+",
-      "traffic": 1000,
-      "news": null
-    },
-    {
-      "keyword": "저축",
+      "keyword": "권력 남용",
       "traffic_raw": "1000+",
       "traffic": 1000,
       "news": {
-        "title": "한투증권, 연금저축 투자 일임 서비스 '개인연금 MP랩' 출시",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261221047900008"
+        "title": "與 \"계엄 때 회의록 내라\"... 법원행정처장 \"직권남용\"",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/politics/assembly/2026/12/21/IYKCMLCA5NE2FDCAZ2FGBMSFXU/"
       }
     },
     {
-      "keyword": "제네시스 gv90",
+      "keyword": "이더 리움",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "국산 최고가 ‘회장님 車’ GV90 네오룬 타보니… 달리는 집무실 겸 일등석",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/economy/auto/2026/12/21/GLGALPBTTFBT5OEPVMZCEFNFQY/"
+        "title": "이더리움 가격이 10% 상승",
+        "source": "Investing.com 한국어",
+        "url": "https://kr.investing.com/news/cryptocurrency-news/article-2214984"
       }
     },
     {
-      "keyword": "한국산업인력공단",
-      "traffic_raw": "200+",
-      "traffic": 200,
+      "keyword": "태양광 발전",
+      "traffic_raw": "500+",
+      "traffic": 500,
       "news": {
-        "title": "산업인력공단서 8만839명 개인정보 유출…주소·전화번호 등",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261220054800530"
+        "title": "주목받는 ’충남공유지 태양광발전’… 李대통령, 충남지사에 응원문자",
+        "source": "연합뉴스TV",
+        "url": "https://www.yonhapnewstv.co.kr/news/AKR20261221163635rXv"
       }
     },
     {
-      "keyword": "인벤",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": null
-    },
-    {
-      "keyword": "인터엑스",
-      "traffic_raw": "200+",
-      "traffic": 200,
+      "keyword": "lck 어워드",
+      "traffic_raw": "500+",
+      "traffic": 500,
       "news": {
-        "title": "[특징주] 인터엑스, 코스닥 입성 첫날 장 초반 160%대 급등",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261221033100008"
+        "title": "[롤짤] \"납득할 만한 결과\" 작년과 달라진 LCK 어워드",
+        "source": "게임메카",
+        "url": "https://www.gamemeca.com/view.php?gid=1786069"
       }
     },
     {
-      "keyword": "중국",
+      "keyword": "퇴직금",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "中주도 AI협력기구 가동…\"공급망 통제 반대·AI 안전장치 구축\"",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261220031200083"
+        "title": "\"1월2일부터 출근하세요\"…공공기관의 364일 '꼼수 계약'",
+        "source": "한국경제",
+        "url": "https://www.hankyung.com/article/202612212737i"
       }
     },
     {
-      "keyword": "안랩",
-      "traffic_raw": "100+",
-      "traffic": 100,
+      "keyword": "일론 머스크",
+      "traffic_raw": "200+",
+      "traffic": 200,
       "news": {
-        "title": "특징주, 한싹-정보보안 테마 상승세에 5.0% ↑",
-        "source": "매일경제 마켓",
-        "url": "https://stock.mk.co.kr/news/view/1220864"
+        "title": "스페이스X, '더블 캐치' 시험발사 연기...연료 누출에 중단",
+        "source": "YTN 사이언스",
+        "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612211604236835"
+      }
+    },
+    {
+      "keyword": "도미닉 솔란케",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "손흥민 후계자 '단 한 명도' 없다 \"너무 심각한 수준... 골을 못 넣어\" 토트넘 암울한 현실",
+        "source": "머니투데이",
+        "url": "https://www.mt.co.kr/sports/2026/12/20/2026122020501845241"
       }
     }
   ]
