@@ -528,5 +528,111 @@
         }
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-23T10:51:43.423736+09:00",
+    "label": "10:51",
+    "items": [
+      {
+        "keyword": "공공기관 지방이전",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "한은 세종 이전, 농협중앙회 전북行 ... 공공기관 174곳 지방 간다",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/economy/real_estate/2026/12/23/EVPD6K2NZNDOBGNFKYLJ7FGGW4/"
+        }
+      },
+      {
+        "keyword": "히샬리송",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "토트넘, 히샤를리송 트라브존스포르 이적 합의…이적료 170억원",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261222026300007"
+        }
+      },
+      {
+        "keyword": "앤 트로픽",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "Claude의 사전학습 연구 제한, Anthropic은 사다리를 걷어차고 있나",
+          "source": "GeekNews",
+          "url": "https://news.hada.io/article/anthropic-kicking-away-the-ladder"
+        }
+      },
+      {
+        "keyword": "국토교통부",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "전남광주시 북구, 주거복지 우수 지자체 선정…국토부 장관상 수상 - 보도자료 | 기사",
+          "source": "더팩트",
+          "url": "https://news.tf.co.kr/read/releasecopy/2404624.htm"
+        }
+      },
+      {
+        "keyword": "계약직",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "공공기관 무기계약직 ‘복지3종’ 총인건비서 빠진다",
+          "source": "매일노동뉴스",
+          "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238377"
+        }
+      },
+      {
+        "keyword": "성리",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "아이돌에서 '무명전설' 정상까지…성리, 팡스타에 '새 둥지'",
+          "source": "전자신문",
+          "url": "https://www.etnews.com/20261222000401"
+        }
+      },
+      {
+        "keyword": "추경호",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "[경북소식]전문건설협, 4000만원 성금 기탁 등",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261222_0003918712"
+        }
+      },
+      {
+        "keyword": "의용소방대",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "울산소방본부, 의용소방대 활동성과 공유… 지역 안전망 강화",
+          "source": "울산종합일보",
+          "url": "https://www.ujnews.co.kr/news/newsview.php?ncode=1065574904830609"
+        }
+      },
+      {
+        "keyword": "엠디에스코리아",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "[특징주] 엠디에스코리아, 코스닥 입성 첫날 공모가 두 배 웃돌아",
+          "source": "기후에너지데이터뱅크",
+          "url": "https://edata.ekn.kr/article/view/ekn202612230003"
+        }
+      },
+      {
+        "keyword": "영화",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "‘젤다의 전설’ 첫 실사 트레일러 공개, 가논돌프의 모습은?",
+          "source": "Hypebeast.KR",
+          "url": "https://hypebeast.kr/2026/12/the-legend-of-zelda-live-action-movie-first-trailer-ganondorf-cast-release-date"
+        }
+      }
+    ]
   }
 ]

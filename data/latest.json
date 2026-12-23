@@ -1,105 +1,105 @@
 {
-  "timestamp": "2026-12-23T06:43:57.925493+09:00",
-  "label": "06:43",
+  "timestamp": "2026-12-23T10:51:43.423736+09:00",
+  "label": "10:51",
   "items": [
     {
-      "keyword": "인테르 대 라치오",
+      "keyword": "공공기관 지방이전",
+      "traffic_raw": "5000+",
+      "traffic": 5000,
+      "news": {
+        "title": "한은 세종 이전, 농협중앙회 전북行 ... 공공기관 174곳 지방 간다",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/economy/real_estate/2026/12/23/EVPD6K2NZNDOBGNFKYLJ7FGGW4/"
+      }
+    },
+    {
+      "keyword": "히샬리송",
+      "traffic_raw": "1000+",
+      "traffic": 1000,
+      "news": {
+        "title": "토트넘, 히샤를리송 트라브존스포르 이적 합의…이적료 170억원",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261222026300007"
+      }
+    },
+    {
+      "keyword": "앤 트로픽",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "인터 밀란과 라치오, 22일 산시로서 수페르코파 이탈리아나 격돌",
-        "source": "재경일보",
-        "url": "https://news.jkn.co.kr/post/1184958"
+        "title": "Claude의 사전학습 연구 제한, Anthropic은 사다리를 걷어차고 있나",
+        "source": "GeekNews",
+        "url": "https://news.hada.io/article/anthropic-kicking-away-the-ladder"
       }
     },
     {
-      "keyword": "황성빈",
+      "keyword": "국토교통부",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "윤동희? 황성빈? 롯데 외야수 치열한 경쟁 예고",
-        "source": "국제신문",
-        "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261222.22013006822"
+        "title": "전남광주시 북구, 주거복지 우수 지자체 선정…국토부 장관상 수상 - 보도자료 | 기사",
+        "source": "더팩트",
+        "url": "https://news.tf.co.kr/read/releasecopy/2404624.htm"
       }
     },
     {
-      "keyword": "국내총생산",
-      "traffic_raw": "500+",
-      "traffic": 500,
-      "news": {
-        "title": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
-        "source": "이데일리",
-        "url": "https://www.edaily.co.kr/News/Read?newsId=06179526645681144&mediaCodeNo=257"
-      }
-    },
-    {
-      "keyword": "스페이스x 주가",
+      "keyword": "계약직",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "머스크, 미 아동에 스페이스X 2주씩 쐈다...트럼프 \"위대한 인물\"",
-        "source": "YTN 사이언스",
-        "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612221102443685"
+        "title": "공공기관 무기계약직 ‘복지3종’ 총인건비서 빠진다",
+        "source": "매일노동뉴스",
+        "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238377"
       }
     },
     {
-      "keyword": "x",
+      "keyword": "성리",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "X Is Down for Everyone",
-        "source": "Lifehacker",
-        "url": "https://lifehacker.com/tech/x-is-down-for-everyone"
+        "title": "아이돌에서 '무명전설' 정상까지…성리, 팡스타에 '새 둥지'",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20261222000401"
       }
     },
     {
-      "keyword": "정청래",
+      "keyword": "추경호",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "[돌발영상] 한준호 걱정했던 최민희 몇 시간 뒤 '당원권 정지' 확정",
-        "source": "YTN",
-        "url": "https://www.ytn.co.kr/replay/view.php?idx=16&key=202612221612575082"
+        "title": "[경북소식]전문건설협, 4000만원 성금 기탁 등",
+        "source": "뉴시스",
+        "url": "https://www.newsis.com/view/NISX20261222_0003918712"
       }
     },
     {
-      "keyword": "푸바오",
+      "keyword": "의용소방대",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "중국 돌아간 ‘푸바오’ 동생들 영상 공개…“식욕 늘고 경계심 줄어”",
-        "source": "KBS 뉴스",
-        "url": "https://news.kbs.co.kr/news/view.do?ncd=8745885"
+        "title": "울산소방본부, 의용소방대 활동성과 공유… 지역 안전망 강화",
+        "source": "울산종합일보",
+        "url": "https://www.ujnews.co.kr/news/newsview.php?ncode=1065574904830609"
       }
     },
     {
-      "keyword": "중앙일보",
+      "keyword": "엠디에스코리아",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "공정위, 다우-CJ 컨소시엄의 중앙일보 인수 승인",
-        "source": "동아일보",
-        "url": "https://www.donga.com/news/Economy/article/all/20261223/135251008/2"
+        "title": "[특징주] 엠디에스코리아, 코스닥 입성 첫날 공모가 두 배 웃돌아",
+        "source": "기후에너지데이터뱅크",
+        "url": "https://edata.ekn.kr/article/view/ekn202612230003"
       }
     },
     {
-      "keyword": "서영교",
+      "keyword": "영화",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "[단독] 조희대 측 \"직무정지 자체로 위헌…헌재에 ‘위헌 제거’ 책무 있어\"",
-        "source": "JTBC",
-        "url": "https://news.jtbc.co.kr/article/NB12334289"
-      }
-    },
-    {
-      "keyword": "일본 지진",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": {
-        "title": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
-        "source": "경향신문",
-        "url": "https://www.khan.co.kr/article/202612211501011"
+        "title": "‘젤다의 전설’ 첫 실사 트레일러 공개, 가논돌프의 모습은?",
+        "source": "Hypebeast.KR",
+        "url": "https://hypebeast.kr/2026/12/the-legend-of-zelda-live-action-movie-first-trailer-ganondorf-cast-release-date"
       }
     }
   ]
