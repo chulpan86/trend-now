@@ -1,35 +1,25 @@
 {
-  "timestamp": "2026-12-25T01:55:01.781051+09:00",
-  "label": "01:55",
+  "timestamp": "2026-12-25T06:43:54.544953+09:00",
+  "label": "06:43",
   "items": [
-    {
-      "keyword": "이상민",
-      "traffic_raw": "10000+",
-      "traffic": 10000,
-      "news": {
-        "title": "이상민 “채권자들에 확인, 7~8년 누군가 묵묵히 저의 채무 대위변제한 사실 없어”",
-        "source": "주간경향",
-        "url": "https://weekly.khan.co.kr/article/202612241944001"
-      }
-    },
     {
       "keyword": "서장훈",
       "traffic_raw": "2000+",
       "traffic": 2000,
       "news": {
-        "title": "출산 당일에도 외도 상대 찾은 남편…서장훈 분노 (이숙캠)",
-        "source": "스포츠동아",
-        "url": "https://sports.donga.com/ent/article/all/20261224/135260512/1"
+        "title": "이동건 \"수치심 느낄 것\"…경차 무시에 '충격' [RE:TV]",
+        "source": "뉴스1",
+        "url": "https://www.news1.kr/entertain/broadcast-tv/6398449"
       }
     },
     {
-      "keyword": "india national cricket team vs sri lanka national cricket team",
+      "keyword": "피파온라인4",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "Ball by Ball Commentary & Live Score - IND vs SL, 2nd T20I",
-        "source": "Cricinfo",
-        "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/ball-by-ball-commentary"
+        "title": "넥슨, 대한축구협회와 공식 파트너십 2030년까지 연장… 국가대표팀 라이선스 확보",
+        "source": "미주중앙일보",
+        "url": "https://www.koreadaily.com/article/20261223183739499"
       }
     },
     {
@@ -53,13 +43,23 @@
       }
     },
     {
-      "keyword": "fc온라인",
-      "traffic_raw": "200+",
-      "traffic": 200,
+      "keyword": "roblox",
+      "traffic_raw": "100+",
+      "traffic": 100,
       "news": {
-        "title": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
-        "source": "금강일보",
-        "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200731"
+        "title": "FTC sues Roblox, alleging it misled parents on child safety",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "url": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121"
+      }
+    },
+    {
+      "keyword": "엘레나 리바키나",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "질문에 답하는 아리나 사발렌카",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/PYH20261224144200061"
       }
     },
     {
@@ -77,20 +77,16 @@
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "Magnifica Air: Luxury Airline Plans, Fleet and Launch Date",
-        "source": "MiGFlug",
-        "url": "https://migflug.com/afterburner/de/magnifica-air-luxury-airline-airbus-a220-a321neo-launch-2027-2028-private-class/"
+        "title": "“디저트도 아닌데 유행인가”…항공업계가 꽂혔다는 비행기 뭐길래",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/business/12242392"
       }
     },
     {
       "keyword": "소방",
       "traffic_raw": "100+",
       "traffic": 100,
-      "news": {
-        "title": "세종 소방관 2명, 특별성과 포상금 1천만원 공동모금회에 기부",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261224121200063"
-      }
+      "news": null
     },
     {
       "keyword": "중소벤처기업진흥공단",
