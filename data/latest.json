@@ -1,105 +1,105 @@
 {
-  "timestamp": "2026-12-25T10:58:33.397490+09:00",
-  "label": "10:58",
+  "timestamp": "2026-12-25T17:37:37.659322+09:00",
+  "label": "17:37",
   "items": [
     {
-      "keyword": "김민재",
+      "keyword": "외야수",
+      "traffic_raw": "10000+",
+      "traffic": 10000,
+      "news": {
+        "title": "[영상] 프로야구 ‘쩐의 시대’…최근 5년 ‘혜자 계약’은?",
+        "source": "KBS 뉴스",
+        "url": "https://news.kbs.co.kr/news/view.do?ncd=8747490"
+      }
+    },
+    {
+      "keyword": "이자",
+      "traffic_raw": "10000+",
+      "traffic": 10000,
+      "news": {
+        "title": "고정형보다 비싸진 변동형 주담대, 갈아타려면 ‘재산정일·수수료’ 따져야",
+        "source": "Chosunbiz",
+        "url": "https://biz.chosun.com/stock/finance/2026/12/25/XGAAJX7W7NCM7CSG6RMLM4QKMI/"
+      }
+    },
+    {
+      "keyword": "당구",
       "traffic_raw": "2000+",
       "traffic": 2000,
       "news": {
-        "title": "'맨유-아스날-토트넘'까지 9개 구단이 김민재 원한다... 뮌헨은 이적 거부, 재계약까지 검토",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/sports/world-football/2026/12/25/GJSGEMJVMY4TSOBUGMZWKMJQMI/"
+        "title": "조명우, 허정한에 막판 뒤집기 랭킹1위로 올해 마감…女3쿠션 박세정 1위 지켜",
+        "source": "mkbn.mk.co.kr",
+        "url": "https://mkbn.mk.co.kr/news/sports/12242065"
       }
     },
     {
-      "keyword": "이규한",
-      "traffic_raw": "500+",
-      "traffic": 500,
+      "keyword": "xrp 레저",
+      "traffic_raw": "2000+",
+      "traffic": 2000,
       "news": {
-        "title": "이규한 “난 루틴 정확한 사람”…솔비와 극과 극 아침",
-        "source": "동아일보",
-        "url": "https://www.donga.com/news/Entertainment/article/all/20261224/135264939/1"
+        "title": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
+        "source": "코인리더스",
+        "url": "https://www.coinreaders.com/280983"
       }
     },
     {
-      "keyword": "관세사",
-      "traffic_raw": "500+",
-      "traffic": 500,
+      "keyword": "노화",
+      "traffic_raw": "1000+",
+      "traffic": 1000,
       "news": {
-        "title": "올해 관세사 수석 합격자도 AI 커닝 의혹···경찰 수사 중",
-        "source": "경향신문",
-        "url": "https://www.khan.co.kr/article/202612242021001"
+        "title": "저속 노화를 가능하게 해주는 NAD 스킨케어 아이템 7",
+        "source": "보그 코리아 (Vogue Korea)",
+        "url": "https://www.vogue.co.kr/2026/12/25/%EC%A0%80%EC%86%8D-%EB%85%B8%ED%99%94%EB%A5%BC-%EA%B0%80%EB%8A%A5%ED%95%98%EA%B2%8C-%ED%95%B4%EC%A3%BC%EB%8A%94-nad-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4-%EC%95%84%EC%9D%B4%ED%85%9C-7/"
       }
     },
     {
-      "keyword": "해군 부사관",
+      "keyword": "세종역",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "쌍둥이 자매 해군 부사관 임관",
+        "title": "[간추린 단신] 청주 오송 주민 “고속철도 세종 연결선 철회해야” 외",
+        "source": "KBS 뉴스",
+        "url": "https://news.kbs.co.kr/news/view.do?ncd=8744527"
+      }
+    },
+    {
+      "keyword": "조희대 대법원장 탄핵소추",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "'범여' 曺탄핵소추단, 헌재에 '주 2~3회 집중심리' 요청키로(종합)",
         "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/PYH20261224135100052"
+        "url": "https://www.yna.co.kr/view/AKR20261225026051001"
       }
     },
     {
-      "keyword": "한국교직원공제회",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "147대1 뚫고 합격한 예보 신입 6명…출근 직전 “안갈랍니다” 통보",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/economy/12242691"
-      }
-    },
-    {
-      "keyword": "안민석",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "안민석 \"가족을 돌봐야만 하는 학생, 교육청이 돌보겠다\"… 교육·돌봄 벽 허문다",
-        "source": "OhmyNews",
-        "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297236"
-      }
-    },
-    {
-      "keyword": "연차",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "\"연차 이틀이면 11일 쉰다\"…앞으로 10년치 달력 펼쳐봤더니",
-        "source": "아주경제",
-        "url": "https://www.ajunews.com/view/20261223112635025"
-      }
-    },
-    {
-      "keyword": "운석",
+      "keyword": "닛케이 평균주가",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "하동군, 2026 매니페스토 문화정책 콘체르토 문화거버넌스구현 분야 최우수상 수상",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/RPR20261224003900353"
+        "title": "일본 닛케이 6만355선 밀려…미국발 반도체 규제에 기술주 직격탄",
+        "source": "제민일보",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=855159"
       }
     },
     {
-      "keyword": "소방청",
+      "keyword": "관세청",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "[게시판] 행안부, 성탄절 명동 인파 안전관리 대책 점검",
+        "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
         "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261224050400530"
+        "url": "https://www.yna.co.kr/view/AKR20261225038000002"
       }
     },
     {
-      "keyword": "최홍만",
+      "keyword": "석유",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "최홍만 \"5년 사귄 승무원 여친 등에 'H.M' 문신, 나도 손에…못 잊는다\"",
-        "source": "뉴스1",
-        "url": "https://www.news1.kr/entertain/celebrity-topic/6397945"
+        "title": "석유 최고가, 2주 더 동결…국제유가 보며 단계적 종료 수순",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261224116100003"
       }
     }
   ]
