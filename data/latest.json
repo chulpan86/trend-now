@@ -1,15 +1,55 @@
 {
-  "timestamp": "2026-12-26T01:05:35.828924+09:00",
-  "label": "01:05",
+  "timestamp": "2026-12-26T06:44:46.209238+09:00",
+  "label": "06:44",
   "items": [
     {
-      "keyword": "시가총액",
+      "keyword": "재난지원금",
+      "traffic_raw": "2000+",
+      "traffic": 2000,
+      "news": {
+        "title": "일조량 부족…시설 재배 작물도 직격탄",
+        "source": "KBS 뉴스",
+        "url": "https://news.kbs.co.kr/news/view.do?ncd=8747698"
+      }
+    },
+    {
+      "keyword": "리사",
+      "traffic_raw": "1000+",
+      "traffic": 1000,
+      "news": {
+        "title": "무엇이든 해줄지니 - 비서진 : 이서진×김광규, 리사 굿즈 티셔츠 직접 구매해 입고 노리는 친밀도 상승",
+        "source": "programs.sbs.co.kr",
+        "url": "https://programs.sbs.co.kr/enter/mygeniesecretary/clip/90105/OC485226017"
+      }
+    },
+    {
+      "keyword": "뉴욕 대 샌안토니오",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "2026년 격동의 코스피…작년 주도주 '조방원' 지고, 금융주는 버텼다",
-        "source": "한국경제",
-        "url": "https://www.hankyung.com/article/202612102543i"
+        "title": "‘웸반야마 41점·4점 플레이’ 스퍼스, 닉스 93-91 제압…파이널 리매치 설욕",
+        "source": "제민일보",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=855222"
+      }
+    },
+    {
+      "keyword": "nba",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "Spurs hold off Knicks to win NBA Finals rematch",
+        "source": "KNBR",
+        "url": "https://www.thesportsleader.com/2026/12/25/spurs-hold-off-knicks-to-win-nba-finals-rematch/"
+      }
+    },
+    {
+      "keyword": "삼성전기",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "브로드컴, 삼성전기 반도체 유리기판에 첫 합격점 '신뢰성 인정'",
+        "source": "디일렉",
+        "url": "https://www.thelec.kr/news/articleView.html?idxno=67378"
       }
     },
     {
@@ -29,59 +69,9 @@
       }
     },
     {
-      "keyword": "천천히 강렬 하게",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "시대극 싫어해도 빠지게 된다 ‘천천히 강렬하게’, “제목다운 작품”",
-        "source": "미디어오늘",
-        "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339339"
-      }
-    },
-    {
-      "keyword": "성시경",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "성시경 - 사랑에 빠지고 싶다 | KBS 261225 방송",
-        "source": "대한민국 대표 공영미디어 KBS",
-        "url": "https://www.kbs.co.kr/index.html?source=smr&sname=vod&stype=vod&contents_id=K02_PS-2026206997-01-000_MFSC1&program_code=T2022-1011&program_id=PS-2026206997-01-000&section_code=04&broadcast_complete_yn=N&section_id=16480"
-      }
-    },
-    {
-      "keyword": "너의 그라운드",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "‘너의 그라운드’ 한효주·공명, 13년 만에 재회한 첫사랑…크리스마스 안방극장 출격",
-        "source": "제민일보",
-        "url": "http://www.jemin.com/news/articleView.html?idxno=855097"
-      }
-    },
-    {
-      "keyword": "전북 현대 모터스 fc",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "'왼발 스페셜리스트' 이영재, 평생의 동반자 만났다...26일 서울서 결혼식",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/sports/football/2026/12/24/MIYTOYZTMZRDSYZSMRTDKZTDGU/"
-      }
-    },
-    {
-      "keyword": "이선민",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": {
-        "title": "\"고기보다 해물♥\" 구성환, 반전 고백에 기안84 황당 ('나혼산')",
-        "source": "Chosunbiz",
-        "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/GNSTGM3CME2TGMZWMMZWGY3EHE/"
-      }
-    },
-    {
       "keyword": "배준호",
-      "traffic_raw": "100+",
-      "traffic": 100,
+      "traffic_raw": "200+",
+      "traffic": 200,
       "news": {
         "title": "EPL, 5대 축구 리그 중 유일하게 크리스마스에도 쉬지 않는다?",
         "source": "동아일보",
@@ -89,13 +79,23 @@
       }
     },
     {
-      "keyword": "미디어오늘",
+      "keyword": "이선민",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "조국 \"탄핵철회 주장은 비겁 그 자체‥조희대 헌법 수호자 아냐\"",
-        "source": "MBC 뉴스",
-        "url": "https://imnews.imbc.com/news/2026/politics/article/10003154_36911.html"
+        "title": "\"모발 이식 5일차\" 이선민, 모자 탈출→구성환도 타투 고백",
+        "source": "Chosunbiz",
+        "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/"
+      }
+    },
+    {
+      "keyword": "천천히 강렬 하게",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "김국희, '천천히 강렬하게'서 제인킴→'크로스 2' 비서실장…성탄절 나란히 공개",
+        "source": "제민일보",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=855226"
       }
     }
   ]
