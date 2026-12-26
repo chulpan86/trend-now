@@ -1,101 +1,97 @@
 {
-  "timestamp": "2026-12-26T06:44:46.209238+09:00",
-  "label": "06:44",
+  "timestamp": "2026-12-26T10:54:51.874321+09:00",
+  "label": "10:54",
   "items": [
     {
-      "keyword": "재난지원금",
+      "keyword": "야구",
+      "traffic_raw": "5000+",
+      "traffic": 5000,
+      "news": {
+        "title": "\"미국서 야구 다시 배웠다… 이대로 끝내고 싶지 않아\"",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/sports/world-baseball/2026/12/26/LYU4QFCKL5HUTAPSVCBRW5MCDU/"
+      }
+    },
+    {
+      "keyword": "인공지능",
+      "traffic_raw": "5000+",
+      "traffic": 5000,
+      "news": {
+        "title": "족쇄 풀린 AI, 다음날 자기들끼리 집단 결혼식에 키스까지",
+        "source": "동아일보",
+        "url": "https://www.donga.com/news/Inter/article/all/20261225/135266729/1"
+      }
+    },
+    {
+      "keyword": "세종특별자치시",
       "traffic_raw": "2000+",
       "traffic": 2000,
       "news": {
-        "title": "일조량 부족…시설 재배 작물도 직격탄",
-        "source": "KBS 뉴스",
-        "url": "https://news.kbs.co.kr/news/view.do?ncd=8747698"
+        "title": "주민 설득해 지은 1630억 청사... 5년 만에 公기관 모두 지방으로",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/"
       }
     },
     {
-      "keyword": "리사",
-      "traffic_raw": "1000+",
-      "traffic": 1000,
+      "keyword": "정철원",
+      "traffic_raw": "2000+",
+      "traffic": 2000,
       "news": {
-        "title": "무엇이든 해줄지니 - 비서진 : 이서진×김광규, 리사 굿즈 티셔츠 직접 구매해 입고 노리는 친밀도 상승",
-        "source": "programs.sbs.co.kr",
-        "url": "https://programs.sbs.co.kr/enter/mygeniesecretary/clip/90105/OC485226017"
+        "title": "300억은 아니지만, 55억도 우리에겐 그만큼 큰 돈이다...그래서, 탈꼴찌 가능할까",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/sports/baseball/2026/12/25/GM2WCYTGMM3DKN3FGYYTAY3EMI/"
       }
     },
     {
-      "keyword": "뉴욕 대 샌안토니오",
+      "keyword": "김포시",
       "traffic_raw": "500+",
       "traffic": 500,
-      "news": {
-        "title": "‘웸반야마 41점·4점 플레이’ 스퍼스, 닉스 93-91 제압…파이널 리매치 설욕",
-        "source": "제민일보",
-        "url": "https://www.jemin.com/news/articleView.html?idxno=855222"
-      }
+      "news": null
     },
     {
-      "keyword": "nba",
+      "keyword": "용인서울고속도로",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "Spurs hold off Knicks to win NBA Finals rematch",
-        "source": "KNBR",
-        "url": "https://www.thesportsleader.com/2026/12/25/spurs-hold-off-knicks-to-win-nba-finals-rematch/"
+        "title": "수원 도심 '동맥경화' 뚫을 '오산~용인 민자고속도로' 본격화",
+        "source": "이데일리",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=03007766645681472&mediaCodeNo=257"
       }
     },
     {
-      "keyword": "삼성전기",
+      "keyword": "음악회",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "브로드컴, 삼성전기 반도체 유리기판에 첫 합격점 '신뢰성 인정'",
-        "source": "디일렉",
-        "url": "https://www.thelec.kr/news/articleView.html?idxno=67378"
+        "title": "베토벤으로 채우는 1년…울산시향의 2027년 공연[울산톡톡]",
+        "source": "서울경제",
+        "url": "https://www.sedaily.com/article/20130555"
       }
     },
     {
-      "keyword": "대한민국",
+      "keyword": "대전광역시",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": null
     },
     {
-      "keyword": "임혜인",
+      "keyword": "대한민국 축구 국가대표팀",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "임혁필 딸 임혜인, 서울예대 수시 합격..\"재수하며 맘 고생 많았는데\"",
-        "source": "Chosunbiz",
-        "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/MFTDENJUMFRDOMLCMVSTOOJWGQ/"
+        "title": "'대한민국 캡틴' 손흥민 새삼 대단하다...월드컵 우승하고 대표팀 은퇴한 요렌테 \"A매치 휴식기가 정말 큰 도움...예전에는 훈련할 시간도 없었다\"",
+        "source": "인터풋볼",
+        "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701428"
       }
     },
     {
-      "keyword": "배준호",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "EPL, 5대 축구 리그 중 유일하게 크리스마스에도 쉬지 않는다?",
-        "source": "동아일보",
-        "url": "https://www.donga.com/news/Inter/article/all/20261225/135266433/1"
-      }
-    },
-    {
-      "keyword": "이선민",
+      "keyword": "대전 날씨",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "\"모발 이식 5일차\" 이선민, 모자 탈출→구성환도 타투 고백",
-        "source": "Chosunbiz",
-        "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MM3GMNBSGZTDQMTEMZRWIOBUGQ/"
-      }
-    },
-    {
-      "keyword": "천천히 강렬 하게",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": {
-        "title": "김국희, '천천히 강렬하게'서 제인킴→'크로스 2' 비서실장…성탄절 나란히 공개",
-        "source": "제민일보",
-        "url": "https://www.jemin.com/news/articleView.html?idxno=855226"
+        "title": "서울 체감 영하 21도 최강 한파‥서해안 폭설",
+        "source": "MBC 뉴스",
+        "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003252_37012.html"
       }
     }
   ]

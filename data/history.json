@@ -614,5 +614,103 @@
         }
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-26T10:54:51.874321+09:00",
+    "label": "10:54",
+    "items": [
+      {
+        "keyword": "야구",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "\"미국서 야구 다시 배웠다… 이대로 끝내고 싶지 않아\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-baseball/2026/12/26/LYU4QFCKL5HUTAPSVCBRW5MCDU/"
+        }
+      },
+      {
+        "keyword": "인공지능",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "족쇄 풀린 AI, 다음날 자기들끼리 집단 결혼식에 키스까지",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Inter/article/all/20261225/135266729/1"
+        }
+      },
+      {
+        "keyword": "세종특별자치시",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "주민 설득해 지은 1630억 청사... 5년 만에 公기관 모두 지방으로",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/welfare-medical/2026/12/26/6IIK5SVQ55ANVLCOPR5AIBGB2Q/"
+        }
+      },
+      {
+        "keyword": "정철원",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "300억은 아니지만, 55억도 우리에겐 그만큼 큰 돈이다...그래서, 탈꼴찌 가능할까",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/25/GM2WCYTGMM3DKN3FGYYTAY3EMI/"
+        }
+      },
+      {
+        "keyword": "김포시",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": null
+      },
+      {
+        "keyword": "용인서울고속도로",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "수원 도심 '동맥경화' 뚫을 '오산~용인 민자고속도로' 본격화",
+          "source": "이데일리",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03007766645681472&mediaCodeNo=257"
+        }
+      },
+      {
+        "keyword": "음악회",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "베토벤으로 채우는 1년…울산시향의 2027년 공연[울산톡톡]",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20130555"
+        }
+      },
+      {
+        "keyword": "대전광역시",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": null
+      },
+      {
+        "keyword": "대한민국 축구 국가대표팀",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "'대한민국 캡틴' 손흥민 새삼 대단하다...월드컵 우승하고 대표팀 은퇴한 요렌테 \"A매치 휴식기가 정말 큰 도움...예전에는 훈련할 시간도 없었다\"",
+          "source": "인터풋볼",
+          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701428"
+        }
+      },
+      {
+        "keyword": "대전 날씨",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "서울 체감 영하 21도 최강 한파‥서해안 폭설",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003252_37012.html"
+        }
+      }
+    ]
   }
 ]
