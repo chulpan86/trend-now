@@ -1,105 +1,101 @@
 {
-  "timestamp": "2026-12-27T04:12:43.413116+09:00",
-  "label": "04:12",
+  "timestamp": "2026-12-27T08:13:34.651784+09:00",
+  "label": "08:13",
   "items": [
     {
-      "keyword": "헐 시티 대 리버풀",
+      "keyword": "김영철",
       "traffic_raw": "2000+",
       "traffic": 2000,
       "news": {
-        "title": "'출전 장담하기 어려운 상황' 리버풀 날벼락 떨어졌다! '연이은 악재' 버질 반 다이크→빅토르 무뇨스, 헐 시티전 OUT 위기",
-        "source": "스포츠조선",
-        "url": "https://www.sportschosun.com/football/2026-12-24/202612240100142630010614"
+        "title": "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
+        "source": "세계일보",
+        "url": "https://www.segye.com/newsView/20261218509655"
       }
     },
     {
-      "keyword": "에버튼 대 선덜랜드 순위",
+      "keyword": "김종국",
+      "traffic_raw": "2000+",
+      "traffic": 2000,
+      "news": {
+        "title": "김종국, 결혼 1년만에 아내 언급 “사랑하는 아내에게 감사” [2026 KBS 연예대상]",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/broadcasting-service/12243408"
+      }
+    },
+    {
+      "keyword": "대구신문",
+      "traffic_raw": "1000+",
+      "traffic": 1000,
+      "news": null
+    },
+    {
+      "keyword": "예금",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "데이비드 모예스, 에버턴 최다 경기 감독에게 아직 없는 트로피",
-        "source": "Martin Cid Magazine",
-        "url": "https://ko.martincid.com/people/%EB%8D%B0%EC%9D%B4%EB%B9%84%EB%93%9C-%EB%AA%A8%EC%98%88%EC%8A%A4-%EC%97%90%EB%B2%84%ED%84%B4-%EC%B5%9C%EB%8B%A4-%EA%B2%BD%EA%B8%B0-%EA%B0%90%EB%8F%85%EC%97%90%EA%B2%8C/"
+        "title": "은행권 정기예금 금리 줄인상…\"시장금리 상승 반영\"(종합)",
+        "source": "매일경제 마켓",
+        "url": "https://stock.mk.co.kr/news/view/1156658"
       }
     },
     {
-      "keyword": "기사",
+      "keyword": "인도",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "‘먼’ 그 무엇",
-        "source": "당당뉴스",
-        "url": "https://www.dangdangnews.com/news/articleView.html?idxno=54309"
+        "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
       }
     },
     {
-      "keyword": "셀틱 대 머더웰",
+      "keyword": "newcastle vs man city",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "셀틱, 머더웰과 1-1 무승부…막판 동점골 허용",
-        "source": "재경일보",
-        "url": "https://news.jkn.co.kr/post/1199223"
+        "title": "Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error",
+        "source": "BBC",
+        "url": "https://www.bbc.com/sport/football/live/cm200679g4e5t"
       }
     },
     {
-      "keyword": "spurs vs bournemouth",
-      "traffic_raw": "500+",
-      "traffic": 500,
-      "news": {
-        "title": "(1) Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
-        "source": "The Guardian",
-        "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live"
-      }
-    },
-    {
-      "keyword": "웨스트 햄 대 노리치 시티",
+      "keyword": "맨체스터 유나이티드 fc",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "웨스트햄 대 노리치 시티 중계 – 챔피언십 실시간 무료 생중계 | All Football",
+        "title": "[오피셜]최악의 '공식발표' 나왔다! 맨체스터 유나이티드 리산드로 마르티네스→마타이스 더 리흐트, 결국 부상으로 노팅엄전 OUT",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/sports/world-football/2026/12/27/MQ2DSZTGHA2DOODFHEYDAYZXMY/"
+      }
+    },
+    {
+      "keyword": "天気",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "２８日の天気（東日本）",
+        "source": "沖縄タイムス社",
+        "url": "https://www.okinawatimes.co.jp/articles/-/1997776"
+      }
+    },
+    {
+      "keyword": "นิวคาสเซิล พบ แมนซิตี",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "พรีเมียร์ลีก: หมุดหมาย: เฌเรมี โดกู ยิงประตูที่ 50 ในอาชีพ",
         "source": "懂球帝",
-        "url": "https://m.dongqiudi.com/ko/live/4563776"
+        "url": "https://m.dongqiudi.com/th/article/100106879"
       }
     },
     {
-      "keyword": "군함",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "현재 미국과 쿠바 사이의 긴장이 고조된 이유는?",
-        "source": "BBC",
-        "url": "https://www.bbc.com/korean/articles/c9p88njjy7dvo"
-      }
-    },
-    {
-      "keyword": "임종훈",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "세계 1위 임종훈-신유빈, 탁구 종합선수권 4강 진출",
-        "source": "동아일보",
-        "url": "https://www.donga.com/news/Sports/article/all/20261226/135269279/1"
-      }
-    },
-    {
-      "keyword": "엄지성",
+      "keyword": "newcastle đấu với man city",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "'엄지성 시즌 5호 도움' 스완지시티, 울버햄프턴 원정 2-2 무승부…오포쿠 후반 추가시간 동점골",
-        "source": "제민일보",
-        "url": "https://www.jemin.com/news/articleView.html?idxno=855368"
-      }
-    },
-    {
-      "keyword": "레스터 시티 대 afc 윔블던",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": {
-        "title": "Leicester City 4-1 AFC Wimbledon: Foxes fight back to thump Dons",
-        "source": "BBC",
-        "url": "https://www.bbc.com/sport/football/live/cqgllk27kle6t"
+        "title": "Kết quả bóng đá Newcastle - Man City: Chữa ngượng kịp thời (Ngoại hạng Anh)",
+        "source": "Tin tức 24h",
+        "url": "https://www.24h.com.vn/bong-da/ket-qua-bong-da-newcastle-man-city-chua-nguong-kip-thoi-ngoai-hang-anh-c48a1822489.html"
       }
     }
   ]

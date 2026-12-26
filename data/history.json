@@ -1,111 +1,5 @@
 [
   {
-    "timestamp": "2026-12-25T17:37:37.659322+09:00",
-    "label": "17:37",
-    "items": [
-      {
-        "keyword": "외야수",
-        "traffic_raw": "10000+",
-        "traffic": 10000,
-        "news": {
-          "title": "[영상] 프로야구 ‘쩐의 시대’…최근 5년 ‘혜자 계약’은?",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8747490"
-        }
-      },
-      {
-        "keyword": "이자",
-        "traffic_raw": "10000+",
-        "traffic": 10000,
-        "news": {
-          "title": "고정형보다 비싸진 변동형 주담대, 갈아타려면 ‘재산정일·수수료’ 따져야",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/stock/finance/2026/12/25/XGAAJX7W7NCM7CSG6RMLM4QKMI/"
-        }
-      },
-      {
-        "keyword": "당구",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "조명우, 허정한에 막판 뒤집기 랭킹1위로 올해 마감…女3쿠션 박세정 1위 지켜",
-          "source": "mkbn.mk.co.kr",
-          "url": "https://mkbn.mk.co.kr/news/sports/12242065"
-        }
-      },
-      {
-        "keyword": "xrp 레저",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
-          "source": "코인리더스",
-          "url": "https://www.coinreaders.com/280983"
-        }
-      },
-      {
-        "keyword": "노화",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "저속 노화를 가능하게 해주는 NAD 스킨케어 아이템 7",
-          "source": "보그 코리아 (Vogue Korea)",
-          "url": "https://www.vogue.co.kr/2026/12/25/%EC%A0%80%EC%86%8D-%EB%85%B8%ED%99%94%EB%A5%BC-%EA%B0%80%EB%8A%A5%ED%95%98%EA%B2%8C-%ED%95%B4%EC%A3%BC%EB%8A%94-nad-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4-%EC%95%84%EC%9D%B4%ED%85%9C-7/"
-        }
-      },
-      {
-        "keyword": "세종역",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "[간추린 단신] 청주 오송 주민 “고속철도 세종 연결선 철회해야” 외",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8744527"
-        }
-      },
-      {
-        "keyword": "조희대 대법원장 탄핵소추",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "'범여' 曺탄핵소추단, 헌재에 '주 2~3회 집중심리' 요청키로(종합)",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261225026051001"
-        }
-      },
-      {
-        "keyword": "닛케이 평균주가",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "일본 닛케이 6만355선 밀려…미국발 반도체 규제에 기술주 직격탄",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855159"
-        }
-      },
-      {
-        "keyword": "관세청",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261225038000002"
-        }
-      },
-      {
-        "keyword": "석유",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "석유 최고가, 2주 더 동결…국제유가 보며 단계적 종료 수순",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261224116100003"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-26T01:05:35.828924+09:00",
     "label": "01:05",
     "items": [
@@ -713,6 +607,108 @@
           "title": "Leicester City 4-1 AFC Wimbledon: Foxes fight back to thump Dons",
           "source": "BBC",
           "url": "https://www.bbc.com/sport/football/live/cqgllk27kle6t"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-27T08:13:34.651784+09:00",
+    "label": "08:13",
+    "items": [
+      {
+        "keyword": "김영철",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
+          "source": "세계일보",
+          "url": "https://www.segye.com/newsView/20261218509655"
+        }
+      },
+      {
+        "keyword": "김종국",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "김종국, 결혼 1년만에 아내 언급 “사랑하는 아내에게 감사” [2026 KBS 연예대상]",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12243408"
+        }
+      },
+      {
+        "keyword": "대구신문",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": null
+      },
+      {
+        "keyword": "예금",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "은행권 정기예금 금리 줄인상…\"시장금리 상승 반영\"(종합)",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1156658"
+        }
+      },
+      {
+        "keyword": "인도",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+        }
+      },
+      {
+        "keyword": "newcastle vs man city",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cm200679g4e5t"
+        }
+      },
+      {
+        "keyword": "맨체스터 유나이티드 fc",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "[오피셜]최악의 '공식발표' 나왔다! 맨체스터 유나이티드 리산드로 마르티네스→마타이스 더 리흐트, 결국 부상으로 노팅엄전 OUT",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/27/MQ2DSZTGHA2DOODFHEYDAYZXMY/"
+        }
+      },
+      {
+        "keyword": "天気",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "２８日の天気（東日本）",
+          "source": "沖縄タイムス社",
+          "url": "https://www.okinawatimes.co.jp/articles/-/1997776"
+        }
+      },
+      {
+        "keyword": "นิวคาสเซิล พบ แมนซิตี",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "พรีเมียร์ลีก: หมุดหมาย: เฌเรมี โดกู ยิงประตูที่ 50 ในอาชีพ",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/th/article/100106879"
+        }
+      },
+      {
+        "keyword": "newcastle đấu với man city",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "Kết quả bóng đá Newcastle - Man City: Chữa ngượng kịp thời (Ngoại hạng Anh)",
+          "source": "Tin tức 24h",
+          "url": "https://www.24h.com.vn/bong-da/ket-qua-bong-da-newcastle-man-city-chua-nguong-kip-thoi-ngoai-hang-anh-c48a1822489.html"
         }
       }
     ]
