@@ -1,107 +1,5 @@
 [
   {
-    "timestamp": "2026-12-25T01:55:01.781051+09:00",
-    "label": "01:55",
-    "items": [
-      {
-        "keyword": "이상민",
-        "traffic_raw": "10000+",
-        "traffic": 10000,
-        "news": {
-          "title": "이상민 “채권자들에 확인, 7~8년 누군가 묵묵히 저의 채무 대위변제한 사실 없어”",
-          "source": "주간경향",
-          "url": "https://weekly.khan.co.kr/article/202612241944001"
-        }
-      },
-      {
-        "keyword": "서장훈",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "출산 당일에도 외도 상대 찾은 남편…서장훈 분노 (이숙캠)",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/ent/article/all/20261224/135260512/1"
-        }
-      },
-      {
-        "keyword": "india national cricket team vs sri lanka national cricket team",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "Ball by Ball Commentary & Live Score - IND vs SL, 2nd T20I",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/ball-by-ball-commentary"
-        }
-      },
-      {
-        "keyword": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "[잇슈 컬처] 성시경, 오늘 발라드 신곡 발표…팬들 “크리스마스 선물”",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8747069"
-        }
-      },
-      {
-        "keyword": "유럽 중앙은행",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "“현금 챙겨두세요” 잇단 권고…AI 개발자들은 땅속으로? [핫클립]",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8747594"
-        }
-      },
-      {
-        "keyword": "fc온라인",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
-          "source": "금강일보",
-          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200731"
-        }
-      },
-      {
-        "keyword": "천천히 강렬하게 파트3",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "‘천천히 강렬하게’, 이 시대는 강한 이야기가 필요한 시대인가",
-          "source": "미디어오늘",
-          "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339307"
-        }
-      },
-      {
-        "keyword": "에어버스 a321neo",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "Magnifica Air: Luxury Airline Plans, Fleet and Launch Date",
-          "source": "MiGFlug",
-          "url": "https://migflug.com/afterburner/de/magnifica-air-luxury-airline-airbus-a220-a321neo-launch-2027-2028-private-class/"
-        }
-      },
-      {
-        "keyword": "소방",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "세종 소방관 2명, 특별성과 포상금 1천만원 공동모금회에 기부",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261224121200063"
-        }
-      },
-      {
-        "keyword": "중소벤처기업진흥공단",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": null
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-25T06:43:54.544953+09:00",
     "label": "06:43",
     "items": [
@@ -710,6 +608,108 @@
           "source": "MBC 뉴스",
           "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003252_37012.html"
         }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-26T16:57:16.513772+09:00",
+    "label": "16:57",
+    "items": [
+      {
+        "keyword": "영공",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "핀란드 \"영공서 격추한 비행체, 폭발물 탑재 러 미사일인 듯\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/world/article/10003265_36925.html"
+        }
+      },
+      {
+        "keyword": "한화시스템",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "한화시스템, 레이저 대공무기 '천광' 추가 양산 계약…1653억원 규모",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612238536i"
+        }
+      },
+      {
+        "keyword": "한반도",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "일본 대설·한파 주말 강타, 긴키 70㎝·홋카이도 60㎝…연말 여행 교통 비상",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855260"
+        }
+      },
+      {
+        "keyword": "필리버스터",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "이 대통령 ‘필리버스터 철회’ 요청에 국민의힘 “대법원장 탄핵 입장부터 밝혀라”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612261409001"
+        }
+      },
+      {
+        "keyword": "미확인비행체",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "한반도 서해상에 UFO?···미군이 포착한 의문의 15초",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612261007001"
+        }
+      },
+      {
+        "keyword": "소비",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "회 4점 남기고 \"환불해달라\"…사장님들 속 터지는 '거지 소비' [권용훈의 트렌드워치]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612239164i"
+        }
+      },
+      {
+        "keyword": "박충권",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "박원석 “김어준, 대학생 시위 ‘배후 조종’ 빌드업…지금 그 방송 나가면 안 돼”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612261136001"
+        }
+      },
+      {
+        "keyword": "양지원",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "‘미스터트롯4’ 안산 장윤정은 곽영광…4년 만의 재도전 끝에 올하트",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855089"
+        }
+      },
+      {
+        "keyword": "스테픈 커리",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "'커리 통산 2만7000점·32점' 골든스테이트, 클리퍼스에 109-114 패배…NBA 역대 15번째 대기록 빛바랬다",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=854904"
+        }
+      },
+      {
+        "keyword": "kbl",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": null
       }
     ]
   }
