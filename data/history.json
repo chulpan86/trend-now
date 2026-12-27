@@ -712,5 +712,107 @@
         }
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-27T12:25:15.466511+09:00",
+    "label": "12:25",
+    "items": [
+      {
+        "keyword": "서인영",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "“1억 꽃 알레르기” 진짜였나..서인영, 꽃 한 송이 없는 신부대기실 ‘눈길’",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/entertainments/music/2026/12/26/MMYDCNLDGAZTGYZQGFRDANJQMQ/"
+        }
+      },
+      {
+        "keyword": "배윤정",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "13㎏ 감량에 안면거상 효과…배윤정 만난 가인 “언니 예뻐졌다”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Culture/article/all/20261226/135268655/1"
+        }
+      },
+      {
+        "keyword": "새해",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "불꽃놀이에 123층 해돋이까지…도심서 즐기는 새해맞이",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20131007"
+        }
+      },
+      {
+        "keyword": "김어준",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "박원석 “김어준, 대학생 시위 ‘배후 조종’ 빌드업…지금 그 방송 나가면 안 돼”",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612261136001"
+        }
+      },
+      {
+        "keyword": "직원",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "낮엔 사장님, 밤엔 '자기야'…직원 3명에 \"5000만원 물어내\" 왜? [사장님 고충백서]",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612238402i"
+        }
+      },
+      {
+        "keyword": "화재",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "성탄절 선물 사러 간 사이 참변…삼남매 화재 합동감식",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12334940"
+        }
+      },
+      {
+        "keyword": "로버트 다우니 주니어",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "로버트 다우니 주니어, 닥터 둠의 크리스마스 리스트에 세 명의 피터 파커를 올리다",
+          "source": "Hypebeast.KR",
+          "url": "https://hypebeast.kr/2026/12/robert-downey-jr-doctor-doom-christmas-list-three-spider-men"
+        }
+      },
+      {
+        "keyword": "이투스교육",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "'일타강사' 이지영 \"더는 못하겠다\" 최후통첩…대체 무슨 일",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/2026122518407"
+        }
+      },
+      {
+        "keyword": "이낙연",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "[속보]중고생 ‘조희대 탄핵규탄’ 교복행진에 기동대 200명 등 배치",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11641391"
+        }
+      },
+      {
+        "keyword": "부산 도시철도 2호선",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": null
+      }
+    ]
   }
 ]
