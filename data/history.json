@@ -1,107 +1,5 @@
 [
   {
-    "timestamp": "2026-12-26T16:57:16.513772+09:00",
-    "label": "16:57",
-    "items": [
-      {
-        "keyword": "영공",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "핀란드 \"영공서 격추한 비행체, 폭발물 탑재 러 미사일인 듯\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/world/article/10003265_36925.html"
-        }
-      },
-      {
-        "keyword": "한화시스템",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "한화시스템, 레이저 대공무기 '천광' 추가 양산 계약…1653억원 규모",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612238536i"
-        }
-      },
-      {
-        "keyword": "한반도",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "일본 대설·한파 주말 강타, 긴키 70㎝·홋카이도 60㎝…연말 여행 교통 비상",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855260"
-        }
-      },
-      {
-        "keyword": "필리버스터",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "이 대통령 ‘필리버스터 철회’ 요청에 국민의힘 “대법원장 탄핵 입장부터 밝혀라”",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612261409001"
-        }
-      },
-      {
-        "keyword": "미확인비행체",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "한반도 서해상에 UFO?···미군이 포착한 의문의 15초",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612261007001"
-        }
-      },
-      {
-        "keyword": "소비",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "회 4점 남기고 \"환불해달라\"…사장님들 속 터지는 '거지 소비' [권용훈의 트렌드워치]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612239164i"
-        }
-      },
-      {
-        "keyword": "박충권",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "박원석 “김어준, 대학생 시위 ‘배후 조종’ 빌드업…지금 그 방송 나가면 안 돼”",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612261136001"
-        }
-      },
-      {
-        "keyword": "양지원",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "‘미스터트롯4’ 안산 장윤정은 곽영광…4년 만의 재도전 끝에 올하트",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855089"
-        }
-      },
-      {
-        "keyword": "스테픈 커리",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "'커리 통산 2만7000점·32점' 골든스테이트, 클리퍼스에 109-114 패배…NBA 역대 15번째 대기록 빛바랬다",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=854904"
-        }
-      },
-      {
-        "keyword": "kbl",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": null
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-26T23:38:25.161083+09:00",
     "label": "23:38",
     "items": [
@@ -713,6 +611,112 @@
           "title": "'여자농구 역사 썼다!' 사상 첫 자매 동반 올스타 탄생…변소정 \"끼는 동생이 더 많아\"→변하정 \"내가 생각해도 맞다\" [부산 인터뷰]",
           "source": "엑스포츠뉴스",
           "url": "https://www.xportsnews.com/article/2232718"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-28T06:40:52.681663+09:00",
+    "label": "06:40",
+    "items": [
+      {
+        "keyword": "크리스털 팰리스 대 아스널",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "크리스털 팰리스, 아스널과 1-1 무승부…선두 지켜",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/post/1201451"
+        }
+      },
+      {
+        "keyword": "맨유",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "‘최악 성적’에 성탄 연휴도 포기한 맨유 감독 “연휴 내내 노팅엄전 승리만 생각”",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20131257"
+        }
+      },
+      {
+        "keyword": "박서진",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "‘생애 첫 대상’ 김영희, “긴 터널 속, 지독히 외롭게 힘들었다”",
+          "source": "문화일보",
+          "url": "https://www.munhwa.com/article/11641380"
+        }
+      },
+      {
+        "keyword": "thứ hạng của man utd gặp nottingham forest",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "Bruno Fernandes có 19 đường kiến tạo, Man United thắng Nottingham Forest 2-0 để rời vùng nguy hiểm",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/vi/news/533398"
+        }
+      },
+      {
+        "keyword": "ลำดับของ แมนยู พบ ฟอเรสต์",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "ดูบอลสด แมนยู พบ น็อตติ้งแฮม ฟอเรสต์ ฟุตบอลพรีเมียร์ลีก อังกฤษ คืนนี้ เวลา 23.30 น.",
+          "source": "Sanook",
+          "url": "https://www.sanook.com/sport/1674897/"
+        }
+      },
+      {
+        "keyword": "프리미어리그",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "'손흥민 넘어선' 맨시티 홀란, EPL 통산 149경기서 128골",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261227014900007"
+        }
+      },
+      {
+        "keyword": "คริสตัลพาเลซ พบ อาร์เซนอล",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "พรีเมียร์ลีก: มิเกล อาร์เตตา กับ โทมัส แฟรงก์ เตรียมดวลกันเป็นครั้งที่ 11",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/th/article/100106742"
+        }
+      },
+      {
+        "keyword": "palace vs arsenal",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
+        }
+      },
+      {
+        "keyword": "재판",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "대법 \"법관 기피신청 기각 결정 전 재판절차 진행하면 무효\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261226043300004"
+        }
+      },
+      {
+        "keyword": "무료중계",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "[오피셜]맨체스터 유나이티드 하늘이 돕는다, 선덜랜드 깜짝 '공식발표'...핵심 선수 부상 이탈 인정, 감독도 \"당분간 경기 출전 불가\" 선언",
+          "source": "스포츠조선",
+          "url": "https://www.sportschosun.com/football/2026-12-27/202612270100153810011587"
         }
       }
     ]
