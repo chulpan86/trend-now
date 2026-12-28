@@ -720,5 +720,111 @@
         }
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-28T10:49:20.157696+09:00",
+    "label": "10:49",
+    "items": [
+      {
+        "keyword": "투자",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "AI 부채 늘면서 보험 비용도 사상 최고치로 급등",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228020100009"
+        }
+      },
+      {
+        "keyword": "장례",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "3일장 치르는데 1700만원… 유족들은 장례 영수증에 한숨",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/welfare-medical/2026/12/28/FWYONVQ2MNBB5JXUXCNBQIKLVA/"
+        }
+      },
+      {
+        "keyword": "수출규제",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "트럼프 “대중 반도체 수출통제법, 3차 세계대전 촉발할 수도”···대통령 서명 없이 발효할 듯",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612280848001"
+        }
+      },
+      {
+        "keyword": "연세대학교",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "교육부, 전국 대학에 '해외 IP 접속 제한' 등 보안 강화 권고",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10003531_36918.html"
+        }
+      },
+      {
+        "keyword": "지역화폐",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "지역화폐株, 실적 좋아졌는데 주가는 4분의 1토막… 국민배당으로 반전 올까",
+          "source": "주간동아",
+          "url": "https://weekly.donga.com/List/article/all/11/6513049/1"
+        }
+      },
+      {
+        "keyword": "갑질",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "\"회사 허락 없이 집 나가지 마\"…괴롭힘 신고에 돌아온 공문",
+          "source": "SBS 뉴스",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910200"
+        }
+      },
+      {
+        "keyword": "중동",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "美밴스·베선트, 이란에 직접협상 제안 서한‥이란은 무응답",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/world/article/10003537_36925.html"
+        }
+      },
+      {
+        "keyword": "구제역",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "청주·충주 농장 5곳서 구제역 추가 발생…가축 151마리 처분",
+          "source": "충청매일",
+          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120071"
+        }
+      },
+      {
+        "keyword": "관광객",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "절벽 밑 가방 건지고, 낯선 외국인 품고…\"제주관광 지킨 영웅\"",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261228_0003925360"
+        }
+      },
+      {
+        "keyword": "삼성증권",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "삼성증권, 홈페이지 28일부터 내년 1월 3일 운영 중단",
+          "source": "파이낸셜포스트",
+          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308995"
+        }
+      }
+    ]
   }
 ]
