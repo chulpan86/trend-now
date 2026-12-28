@@ -1,209 +1,5 @@
 [
   {
-    "timestamp": "2026-12-27T08:13:34.651784+09:00",
-    "label": "08:13",
-    "items": [
-      {
-        "keyword": "김영철",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
-          "source": "세계일보",
-          "url": "https://www.segye.com/newsView/20261218509655"
-        }
-      },
-      {
-        "keyword": "김종국",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "김종국, 결혼 1년만에 아내 언급 “사랑하는 아내에게 감사” [2026 KBS 연예대상]",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/broadcasting-service/12243408"
-        }
-      },
-      {
-        "keyword": "대구신문",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": null
-      },
-      {
-        "keyword": "예금",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "은행권 정기예금 금리 줄인상…\"시장금리 상승 반영\"(종합)",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1156658"
-        }
-      },
-      {
-        "keyword": "인도",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
-        }
-      },
-      {
-        "keyword": "newcastle vs man city",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cm200679g4e5t"
-        }
-      },
-      {
-        "keyword": "맨체스터 유나이티드 fc",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "[오피셜]최악의 '공식발표' 나왔다! 맨체스터 유나이티드 리산드로 마르티네스→마타이스 더 리흐트, 결국 부상으로 노팅엄전 OUT",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/sports/world-football/2026/12/27/MQ2DSZTGHA2DOODFHEYDAYZXMY/"
-        }
-      },
-      {
-        "keyword": "天気",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "２８日の天気（東日本）",
-          "source": "沖縄タイムス社",
-          "url": "https://www.okinawatimes.co.jp/articles/-/1997776"
-        }
-      },
-      {
-        "keyword": "นิวคาสเซิล พบ แมนซิตี",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "พรีเมียร์ลีก: หมุดหมาย: เฌเรมี โดกู ยิงประตูที่ 50 ในอาชีพ",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/th/article/100106879"
-        }
-      },
-      {
-        "keyword": "newcastle đấu với man city",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "Kết quả bóng đá Newcastle - Man City: Chữa ngượng kịp thời (Ngoại hạng Anh)",
-          "source": "Tin tức 24h",
-          "url": "https://www.24h.com.vn/bong-da/ket-qua-bong-da-newcastle-man-city-chua-nguong-kip-thoi-ngoai-hang-anh-c48a1822489.html"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-27T12:25:15.466511+09:00",
-    "label": "12:25",
-    "items": [
-      {
-        "keyword": "서인영",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "“1억 꽃 알레르기” 진짜였나..서인영, 꽃 한 송이 없는 신부대기실 ‘눈길’",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/music/2026/12/26/MMYDCNLDGAZTGYZQGFRDANJQMQ/"
-        }
-      },
-      {
-        "keyword": "배윤정",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "13㎏ 감량에 안면거상 효과…배윤정 만난 가인 “언니 예뻐졌다”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Culture/article/all/20261226/135268655/1"
-        }
-      },
-      {
-        "keyword": "새해",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "불꽃놀이에 123층 해돋이까지…도심서 즐기는 새해맞이",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20131007"
-        }
-      },
-      {
-        "keyword": "김어준",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "박원석 “김어준, 대학생 시위 ‘배후 조종’ 빌드업…지금 그 방송 나가면 안 돼”",
-          "source": "경향신문",
-          "url": "https://www.khan.co.kr/article/202612261136001"
-        }
-      },
-      {
-        "keyword": "직원",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "낮엔 사장님, 밤엔 '자기야'…직원 3명에 \"5000만원 물어내\" 왜? [사장님 고충백서]",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/202612238402i"
-        }
-      },
-      {
-        "keyword": "화재",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "성탄절 선물 사러 간 사이 참변…삼남매 화재 합동감식",
-          "source": "JTBC",
-          "url": "https://news.jtbc.co.kr/article/NB12334940"
-        }
-      },
-      {
-        "keyword": "로버트 다우니 주니어",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "로버트 다우니 주니어, 닥터 둠의 크리스마스 리스트에 세 명의 피터 파커를 올리다",
-          "source": "Hypebeast.KR",
-          "url": "https://hypebeast.kr/2026/12/robert-downey-jr-doctor-doom-christmas-list-three-spider-men"
-        }
-      },
-      {
-        "keyword": "이투스교육",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "'일타강사' 이지영 \"더는 못하겠다\" 최후통첩…대체 무슨 일",
-          "source": "한국경제",
-          "url": "https://www.hankyung.com/article/2026122518407"
-        }
-      },
-      {
-        "keyword": "이낙연",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "[속보]중고생 ‘조희대 탄핵규탄’ 교복행진에 기동대 200명 등 배치",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11641391"
-        }
-      },
-      {
-        "keyword": "부산 도시철도 2호선",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": null
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-27T19:49:06.282753+09:00",
     "label": "19:49",
     "items": [
@@ -721,6 +517,112 @@
           "title": "Why students in this university city face a 'housing curse'",
           "source": "Yahoo News Australia",
           "url": "https://au.news.yahoo.com/why-students-university-city-face-072537039.html"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-29T05:27:56.710349+09:00",
+    "label": "05:27",
+    "items": [
+      {
+        "keyword": "삼성",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612285925i"
+        }
+      },
+      {
+        "keyword": "옥주현",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "핑클, 22년 만에 완전체 활동 재개…KBS, 설 특집 ‘나우핑클’ 편성",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8749736"
+        }
+      },
+      {
+        "keyword": "서울 이랜드 fc",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "[공식발표] \"목표는 오직 승격뿐!\" 서울E, 양발 풀백 김주성 품었다...'K리그2 베스트 11급' 수비수로 측면 보강 성공",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/sports/football/2026/12/28/HFRWCM3FMRRWKZTDGJRTONRWGM/"
+        }
+      },
+      {
+        "keyword": "달 착륙",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "달 착륙 영상은 조작됐을까…AI가 찾아낸 또 하나의 증거",
+          "source": "주간경향",
+          "url": "https://weekly.khan.co.kr/article/202612281611001"
+        }
+      },
+      {
+        "keyword": "카카오",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "카카오모빌리티, 서울시 자율주행 사업 연장…안전 기능 강화",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228037900017"
+        }
+      },
+      {
+        "keyword": "서울 경전철 서부선",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "[속보]서부선 민자투자사업자 재공고 불발···서울시 ‘재정사업’ 전환한다",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612281828001"
+        }
+      },
+      {
+        "keyword": "전라남도",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "함평군, 감염병 예방부터 결핵 관리까지…감염병 예방관리사업 평가 우수기관 선정",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/region/article/all/20261228/135276659/1"
+        }
+      },
+      {
+        "keyword": "롯데그룹",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "2027년 새해 카운트다운, 광화문·명동 전광판 16곳서 동시에",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228050700004"
+        }
+      },
+      {
+        "keyword": "화사",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "젠슨 황이 좋아해서?…화사 30분 공연에 4억 원 썼다는 기업",
+          "source": "연합뉴스TV",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261228145411Oi7"
+        }
+      },
+      {
+        "keyword": "에이티즈",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "에이티즈 소속사, 멤버 열애설에 \"허위 사실 유포 법적 대응\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261228080400005"
         }
       }
     ]
