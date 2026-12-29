@@ -1,213 +1,5 @@
 [
   {
-    "timestamp": "2026-12-28T02:11:00.297295+09:00",
-    "label": "02:11",
-    "items": [
-      {
-        "keyword": "맨유 대 노팅엄 포레스트",
-        "traffic_raw": "10000+",
-        "traffic": 10000,
-        "news": {
-          "title": "‘최악 성적’에 성탄 연휴도 포기한 맨유 감독 “연휴 내내 노팅엄전 승리만 생각”",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20131257"
-        }
-      },
-      {
-        "keyword": "알나스르 대 알와슬",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "Kingsley Coman leads Al Nassr's reserves against Al Wasl",
-          "source": "jadwallive.com",
-          "url": "https://jadwallive.com/en/news/22048"
-        }
-      },
-      {
-        "keyword": "주앙 페드루",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "'주앙 페드루 해트트릭' 첼시, 코번트리 원정 3-1 승리…복귀전 선발서 시즌 8호골",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855610"
-        }
-      },
-      {
-        "keyword": "제니",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "200억에 산 대사관 싹 밀었다…제니, 562평 빌딩 짓는다",
-          "source": "이데일리",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01869606645682784&mediaCodeNo=257"
-        }
-      },
-      {
-        "keyword": "청담동",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "‘65억→33억’ 김태희·비 살던 청담동 집도 세 번 유찰 [부동산360]",
-          "source": "헤럴드경제",
-          "url": "https://biz.heraldcorp.com/article/10980818"
-        }
-      },
-      {
-        "keyword": "coventry vs chelsea",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "Gruev own goal helps Aston Villa beat Leeds 2-0 and extend unbeaten run",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/en/en-sports/2026/12/27/4XWGHL467ZE3FPPVW3TCTF6INU/"
-        }
-      },
-      {
-        "keyword": "man utd vs nottm forest",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "Premier League: Bottom side Man Utd still pushing for opener against Nottm Forest",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
-        }
-      },
-      {
-        "keyword": "원더독스",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "7점 차에도 포기 없었다…김연경 원더독스 악착 수비, 수퍼스전 끝까지 물고 늘어졌다",
-          "source": "제민일보",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=855601"
-        }
-      },
-      {
-        "keyword": "천위페이",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": null
-      },
-      {
-        "keyword": "김지영",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "'여자농구 역사 썼다!' 사상 첫 자매 동반 올스타 탄생…변소정 \"끼는 동생이 더 많아\"→변하정 \"내가 생각해도 맞다\" [부산 인터뷰]",
-          "source": "엑스포츠뉴스",
-          "url": "https://www.xportsnews.com/article/2232718"
-        }
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-28T06:40:52.681663+09:00",
-    "label": "06:40",
-    "items": [
-      {
-        "keyword": "크리스털 팰리스 대 아스널",
-        "traffic_raw": "5000+",
-        "traffic": 5000,
-        "news": {
-          "title": "크리스털 팰리스, 아스널과 1-1 무승부…선두 지켜",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/post/1201451"
-        }
-      },
-      {
-        "keyword": "맨유",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "‘최악 성적’에 성탄 연휴도 포기한 맨유 감독 “연휴 내내 노팅엄전 승리만 생각”",
-          "source": "서울경제",
-          "url": "https://www.sedaily.com/article/20131257"
-        }
-      },
-      {
-        "keyword": "박서진",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "‘생애 첫 대상’ 김영희, “긴 터널 속, 지독히 외롭게 힘들었다”",
-          "source": "문화일보",
-          "url": "https://www.munhwa.com/article/11641380"
-        }
-      },
-      {
-        "keyword": "thứ hạng của man utd gặp nottingham forest",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "Bruno Fernandes có 19 đường kiến tạo, Man United thắng Nottingham Forest 2-0 để rời vùng nguy hiểm",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/vi/news/533398"
-        }
-      },
-      {
-        "keyword": "ลำดับของ แมนยู พบ ฟอเรสต์",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "ดูบอลสด แมนยู พบ น็อตติ้งแฮม ฟอเรสต์ ฟุตบอลพรีเมียร์ลีก อังกฤษ คืนนี้ เวลา 23.30 น.",
-          "source": "Sanook",
-          "url": "https://www.sanook.com/sport/1674897/"
-        }
-      },
-      {
-        "keyword": "프리미어리그",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "'손흥민 넘어선' 맨시티 홀란, EPL 통산 149경기서 128골",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261227014900007"
-        }
-      },
-      {
-        "keyword": "คริสตัลพาเลซ พบ อาร์เซนอล",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "พรีเมียร์ลีก: มิเกล อาร์เตตา กับ โทมัส แฟรงก์ เตรียมดวลกันเป็นครั้งที่ 11",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/th/article/100106742"
-        }
-      },
-      {
-        "keyword": "palace vs arsenal",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
-        }
-      },
-      {
-        "keyword": "재판",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "대법 \"법관 기피신청 기각 결정 전 재판절차 진행하면 무효\"",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261226043300004"
-        }
-      },
-      {
-        "keyword": "무료중계",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "[오피셜]맨체스터 유나이티드 하늘이 돕는다, 선덜랜드 깜짝 '공식발표'...핵심 선수 부상 이탈 인정, 감독도 \"당분간 경기 출전 불가\" 선언",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/football/2026-12-27/202612270100153810011587"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-28T10:49:20.157696+09:00",
     "label": "10:49",
     "items": [
@@ -627,6 +419,112 @@
           "title": "경기도체육상 대상에 '올림픽 2관왕' 쇼트트랙 김길리",
           "source": "연합뉴스",
           "url": "https://www.yna.co.kr/view/AKR20261228143800061"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-29T20:50:18.669391+09:00",
+    "label": "20:50",
+    "items": [
+      {
+        "keyword": "안양 정관장 대 창원 lg",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "‘마레이 출전 가능성↑’ 1위 정관장 vs 5위 LG…29일 안양서 3라운드 격돌",
+          "source": "제민일보",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855897"
+        }
+      },
+      {
+        "keyword": "마이클 버리",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "\"AI 거품 이미 터졌다, 하지만…\" 마이클 버리의 경고",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612297809i"
+        }
+      },
+      {
+        "keyword": "한국보훈복지의료공단",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "보훈공단·한국노인복지중앙회, 노후복지 증진 협약",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229122400062"
+        }
+      },
+      {
+        "keyword": "지참금",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "아파트 5채, 포르셰, 금괴…60억대 지참금 자랑한 中신부",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Inter/article/all/20261229/135283640/2"
+        }
+      },
+      {
+        "keyword": "과태료",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "정부, '픽시 자전거' 제동‥자전거 도로 달리면 과태료 낸다",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10003842_36918.html"
+        }
+      },
+      {
+        "keyword": "북대서양 조약 기구",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "러 외무 \"나토 추가 확장 중단·동유럽 전력 축소 요구 여전히 유효\"",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/world/europe/6402098"
+        }
+      },
+      {
+        "keyword": "장봉도",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "“장봉도 소외 해소…교통 혼잡 대책 병행을”",
+          "source": "인천일보",
+          "url": "http://incheonilbo.com/news/articleView.html?idxno=1340435"
+        }
+      },
+      {
+        "keyword": "수성못",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "경일대 학생들, 수성못서 지역 미술작품 미디어아트로 재해석",
+          "source": "한국일보",
+          "url": "https://www.hankookilbo.com/news/article/A2026122909050001539"
+        }
+      },
+      {
+        "keyword": "노현정",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "현대家 결혼 후 방송 떠났던 노현정…20년 만에 '깜짝 행보'",
+          "source": "한국경제",
+          "url": "https://www.hankyung.com/article/202612298893H"
+        }
+      },
+      {
+        "keyword": "김민경",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "김민경, 다이어트 200% 성공…신기루도 “뼈말라 다 됐네” 깜짝",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/hot-issues/12244997"
         }
       }
     ]
