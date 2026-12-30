@@ -528,5 +528,107 @@
         }
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-30T16:41:57.853615+09:00",
+    "label": "16:41",
+    "items": [
+      {
+        "keyword": "부모",
+        "traffic_raw": "5000+",
+        "traffic": 5000,
+        "news": {
+          "title": "“조희대 비판은 왜 안하나” 대학가에 슬슬 ‘불편한 심기’ 드러내는 민주당",
+          "source": "경향신문",
+          "url": "https://www.khan.co.kr/article/202612251459001"
+        }
+      },
+      {
+        "keyword": "박나래",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "\"술잔에 맞아\" 박나래 ‘매니저 갑질’ 무혐의…‘주사이모’ 의혹은?",
+          "source": "JTBC",
+          "url": "https://news.jtbc.co.kr/article/NB12335494"
+        }
+      },
+      {
+        "keyword": "2026 mbc 방송연예대상",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "출연료 전액 쾌척 김민, 신인상 받고 ‘묵언 소감’ 왜?",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Society/article/all/20261230/135288271/1"
+        }
+      },
+      {
+        "keyword": "동해선",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "부·울·경 광역철도 경주까지 확장…북울산~아화 47.9㎞ 복선전철 확정",
+          "source": "이투데이",
+          "url": "https://www.etoday.co.kr/news/view/2667029"
+        }
+      },
+      {
+        "keyword": "서경석",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "‘육사 수석·서울대’ 서경석, 14세 딸 공부 안 시키는 이유…“알아서 하게 둬”",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/ent/article/all/20261230/135289226/1"
+        }
+      },
+      {
+        "keyword": "전재수",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "국민 4명 중 3명 \"해수부 부산 이전, 긍정적 효과 기대\"",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229129300051"
+        }
+      },
+      {
+        "keyword": "나주시",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "[패트롤] 나주시-화순군-고흥군-보성군",
+          "source": "에너지경제신문",
+          "url": "https://www.ekn.kr/web/view.php?key=20261230026029591"
+        }
+      },
+      {
+        "keyword": "미래",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": null
+      },
+      {
+        "keyword": "lakers vs rockets",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "Luka Doncic cleared to return as Lakers host Rockets on Tuesday night",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/en/news/552014"
+        }
+      },
+      {
+        "keyword": "한서희",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "마약으로 감옥 갔던 한서희 “필로폰 투약 제일 후회해” 눈물",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Culture/article/all/20261230/135288389/1"
+        }
+      }
+    ]
   }
 ]

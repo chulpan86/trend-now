@@ -1,105 +1,101 @@
 {
-  "timestamp": "2026-12-30T09:59:43.313404+09:00",
-  "label": "09:59",
+  "timestamp": "2026-12-30T16:41:57.853615+09:00",
+  "label": "16:41",
   "items": [
     {
-      "keyword": "동구",
-      "traffic_raw": "2000+",
-      "traffic": 2000,
+      "keyword": "부모",
+      "traffic_raw": "5000+",
+      "traffic": 5000,
       "news": {
-        "title": "[오산소식] 독산성에서 2027 정미년 새해맞이 행사",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261229148000061"
+        "title": "“조희대 비판은 왜 안하나” 대학가에 슬슬 ‘불편한 심기’ 드러내는 민주당",
+        "source": "경향신문",
+        "url": "https://www.khan.co.kr/article/202612251459001"
       }
     },
     {
-      "keyword": "투수",
-      "traffic_raw": "1000+",
-      "traffic": 1000,
-      "news": {
-        "title": "프로야구 NC, MLB서 7시즌 활약한 투수 우드포드 영입",
-        "source": "KBS 뉴스",
-        "url": "https://news.kbs.co.kr/news/view.do?ncd=8749662"
-      }
-    },
-    {
-      "keyword": "김정은",
+      "keyword": "박나래",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "김정은 \"트럼프에 여전히 좋은 감정‥한국은 무조건 배척해야\"",
-        "source": "MBC 뉴스",
-        "url": "https://imnews.imbc.com/news/2026/politics/article/10004100_36911.html"
+        "title": "\"술잔에 맞아\" 박나래 ‘매니저 갑질’ 무혐의…‘주사이모’ 의혹은?",
+        "source": "JTBC",
+        "url": "https://news.jtbc.co.kr/article/NB12335494"
       }
     },
     {
-      "keyword": "한반도",
+      "keyword": "2026 mbc 방송연예대상",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "'先평화론'에 \"평화 제도화해야\" vs \"핵위협부터 해소\"",
-        "source": "매일경제 마켓",
-        "url": "https://stock.mk.co.kr/news/view/1157710"
-      }
-    },
-    {
-      "keyword": "김대호",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "[사진]전현무,'나혼산으로 왔어요'",
-        "source": "Chosunbiz",
-        "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/29/GUYTSYZZMU3DAODFMRSTIZTGGY/"
-      }
-    },
-    {
-      "keyword": "나영석",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "나영석, 우울증·번아웃 호소…“병원 가볼 생각하고 있어”",
+        "title": "출연료 전액 쾌척 김민, 신인상 받고 ‘묵언 소감’ 왜?",
         "source": "동아일보",
-        "url": "https://www.donga.com/news/Entertainment/article/all/20261229/135287882/1"
+        "url": "https://www.donga.com/news/Society/article/all/20261230/135288271/1"
       }
     },
     {
-      "keyword": "박승수",
+      "keyword": "동해선",
+      "traffic_raw": "500+",
+      "traffic": 500,
+      "news": {
+        "title": "부·울·경 광역철도 경주까지 확장…북울산~아화 47.9㎞ 복선전철 확정",
+        "source": "이투데이",
+        "url": "https://www.etoday.co.kr/news/view/2667029"
+      }
+    },
+    {
+      "keyword": "서경석",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "‘전역모 논란’ 박승수, EPL 데뷔 무산되나→‘부진 끝 임대 이적 논의’",
+        "title": "‘육사 수석·서울대’ 서경석, 14세 딸 공부 안 시키는 이유…“알아서 하게 둬”",
         "source": "스포츠동아",
-        "url": "https://sports.donga.com/sports/article/all/20261229/135283377/1"
+        "url": "https://sports.donga.com/ent/article/all/20261230/135289226/1"
       }
     },
     {
-      "keyword": "나이스",
+      "keyword": "전재수",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "\"겨울철 집 안에서 보내는 시간 느는데\"... 청호나이스, '온기·위생·숙면'에 초점",
-        "source": "녹색경제신문",
-        "url": "https://www.greened.kr/news/articleView.html?idxno=358963"
+        "title": "국민 4명 중 3명 \"해수부 부산 이전, 긍정적 효과 기대\"",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261229129300051"
       }
     },
     {
-      "keyword": "thứ hạng của everton gặp man city",
+      "keyword": "나주시",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "Video bóng đá Everton - Man City: Cái kết cay đắng (Ngoại hạng Anh)",
-        "source": "Tin tức 24h",
-        "url": "https://www.24h.com.vn/bong-da/video-bong-da-everton-man-city-cai-ket-cay-dang-ngoai-hang-anh-c48a1823304.html"
+        "title": "[패트롤] 나주시-화순군-고흥군-보성군",
+        "source": "에너지경제신문",
+        "url": "https://www.ekn.kr/web/view.php?key=20261230026029591"
       }
     },
     {
-      "keyword": "앤서니 데이비스",
+      "keyword": "미래",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": null
+    },
+    {
+      "keyword": "lakers vs rockets",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "NBA 골든스테이트, '왕조 주역' 그린 내보내고 데이비스 영입",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261230031800007"
+        "title": "Luka Doncic cleared to return as Lakers host Rockets on Tuesday night",
+        "source": "懂球帝",
+        "url": "https://m.dongqiudi.com/en/news/552014"
+      }
+    },
+    {
+      "keyword": "한서희",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "마약으로 감옥 갔던 한서희 “필로폰 투약 제일 후회해” 눈물",
+        "source": "동아일보",
+        "url": "https://www.donga.com/news/Culture/article/all/20261230/135288389/1"
       }
     }
   ]
