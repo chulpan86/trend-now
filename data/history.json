@@ -1,111 +1,5 @@
 [
   {
-    "timestamp": "2026-12-28T18:00:18.640334+09:00",
-    "label": "18:00",
-    "items": [
-      {
-        "keyword": "미국 쿠바",
-        "traffic_raw": "10000+",
-        "traffic": 10000,
-        "news": {
-          "title": "[속보] 트럼프 \"쿠바 정밀 타격‥공격용 드론·미사일 제거\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/world/article/10003643_36925.html"
-        }
-      },
-      {
-        "keyword": "권력 분립",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "與 만난 대학생들, '조희대 탄핵' 쓴소리 \"청취가 소통인 건 아냐\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/10003615_36911.html"
-        }
-      },
-      {
-        "keyword": "이해욱",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "DL이앤씨 노조, 갑질 논란 이해욱 회장 고소…직접사과 요구",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261228109800003"
-        }
-      },
-      {
-        "keyword": "cuba",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "Live updates: US launches strike on Cuba",
-          "source": "CNN",
-          "url": "https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk"
-        }
-      },
-      {
-        "keyword": "사미자",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "사미자, 건보료만 연 1440만원…60억 집 탓? 계산해보니",
-          "source": "조선일보",
-          "url": "https://www.chosun.com/entertainments/enter_general/2026/12/28/GIZGINTCMVSDCZDDGNSDMYTDGE/"
-        }
-      },
-      {
-        "keyword": "방탄소년단",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "[NOTICE] Update on Legal Proceedings Aga",
-          "source": "Weverse",
-          "url": "https://weverse.io/tws/notice/42099"
-        }
-      },
-      {
-        "keyword": "sk그룹",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "[단독] 최태원의 반도체 승부수…SK하이닉스 핵심조직, 서린빌딩으로",
-          "source": "매일경제",
-          "url": "https://www.mk.co.kr/news/business/12244126"
-        }
-      },
-      {
-        "keyword": "황연주",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "여자 프로배구 현대건설, 31일 홈경기서 황연주 은퇴식",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261228122300007"
-        }
-      },
-      {
-        "keyword": "더 시즌즈 - 성시경의 고막남친",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "'59세' 신승훈, 솔로탈출? \"자기야, 보고있지?\" 카메라 향해 깜짝 영상편지 '반전'",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/25/GI4DOOJXMQZDMNJXGI2GKOBWHE/"
-        }
-      },
-      {
-        "keyword": "bbc",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "Why students in this university city face a 'housing curse'",
-          "source": "Yahoo News Australia",
-          "url": "https://au.news.yahoo.com/why-students-university-city-face-072537039.html"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-29T05:27:56.710349+09:00",
     "label": "05:27",
     "items": [
@@ -525,6 +419,112 @@
           "title": "김포서 주택 내 우물에 빠진 70대 남성 숨져",
           "source": "연합뉴스",
           "url": "https://www.yna.co.kr/view/AKR20261228016600065"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-30T09:59:43.313404+09:00",
+    "label": "09:59",
+    "items": [
+      {
+        "keyword": "동구",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "[오산소식] 독산성에서 2027 정미년 새해맞이 행사",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261229148000061"
+        }
+      },
+      {
+        "keyword": "투수",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "프로야구 NC, MLB서 7시즌 활약한 투수 우드포드 영입",
+          "source": "KBS 뉴스",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8749662"
+        }
+      },
+      {
+        "keyword": "김정은",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "김정은 \"트럼프에 여전히 좋은 감정‥한국은 무조건 배척해야\"",
+          "source": "MBC 뉴스",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10004100_36911.html"
+        }
+      },
+      {
+        "keyword": "한반도",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "'先평화론'에 \"평화 제도화해야\" vs \"핵위협부터 해소\"",
+          "source": "매일경제 마켓",
+          "url": "https://stock.mk.co.kr/news/view/1157710"
+        }
+      },
+      {
+        "keyword": "김대호",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "[사진]전현무,'나혼산으로 왔어요'",
+          "source": "Chosunbiz",
+          "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/29/GUYTSYZZMU3DAODFMRSTIZTGGY/"
+        }
+      },
+      {
+        "keyword": "나영석",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "나영석, 우울증·번아웃 호소…“병원 가볼 생각하고 있어”",
+          "source": "동아일보",
+          "url": "https://www.donga.com/news/Entertainment/article/all/20261229/135287882/1"
+        }
+      },
+      {
+        "keyword": "박승수",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "‘전역모 논란’ 박승수, EPL 데뷔 무산되나→‘부진 끝 임대 이적 논의’",
+          "source": "스포츠동아",
+          "url": "https://sports.donga.com/sports/article/all/20261229/135283377/1"
+        }
+      },
+      {
+        "keyword": "나이스",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "\"겨울철 집 안에서 보내는 시간 느는데\"... 청호나이스, '온기·위생·숙면'에 초점",
+          "source": "녹색경제신문",
+          "url": "https://www.greened.kr/news/articleView.html?idxno=358963"
+        }
+      },
+      {
+        "keyword": "thứ hạng của everton gặp man city",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "Video bóng đá Everton - Man City: Cái kết cay đắng (Ngoại hạng Anh)",
+          "source": "Tin tức 24h",
+          "url": "https://www.24h.com.vn/bong-da/video-bong-da-everton-man-city-cai-ket-cay-dang-ngoai-hang-anh-c48a1823304.html"
+        }
+      },
+      {
+        "keyword": "앤서니 데이비스",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "NBA 골든스테이트, '왕조 주역' 그린 내보내고 데이비스 영입",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261230031800007"
         }
       }
     ]
