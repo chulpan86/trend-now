@@ -1,111 +1,5 @@
 [
   {
-    "timestamp": "2026-12-30T09:59:43.313404+09:00",
-    "label": "09:59",
-    "items": [
-      {
-        "keyword": "동구",
-        "traffic_raw": "2000+",
-        "traffic": 2000,
-        "news": {
-          "title": "[오산소식] 독산성에서 2027 정미년 새해맞이 행사",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261229148000061"
-        }
-      },
-      {
-        "keyword": "투수",
-        "traffic_raw": "1000+",
-        "traffic": 1000,
-        "news": {
-          "title": "프로야구 NC, MLB서 7시즌 활약한 투수 우드포드 영입",
-          "source": "KBS 뉴스",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8749662"
-        }
-      },
-      {
-        "keyword": "김정은",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "김정은 \"트럼프에 여전히 좋은 감정‥한국은 무조건 배척해야\"",
-          "source": "MBC 뉴스",
-          "url": "https://imnews.imbc.com/news/2026/politics/article/10004100_36911.html"
-        }
-      },
-      {
-        "keyword": "한반도",
-        "traffic_raw": "500+",
-        "traffic": 500,
-        "news": {
-          "title": "'先평화론'에 \"평화 제도화해야\" vs \"핵위협부터 해소\"",
-          "source": "매일경제 마켓",
-          "url": "https://stock.mk.co.kr/news/view/1157710"
-        }
-      },
-      {
-        "keyword": "김대호",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "[사진]전현무,'나혼산으로 왔어요'",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/29/GUYTSYZZMU3DAODFMRSTIZTGGY/"
-        }
-      },
-      {
-        "keyword": "나영석",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "나영석, 우울증·번아웃 호소…“병원 가볼 생각하고 있어”",
-          "source": "동아일보",
-          "url": "https://www.donga.com/news/Entertainment/article/all/20261229/135287882/1"
-        }
-      },
-      {
-        "keyword": "박승수",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "‘전역모 논란’ 박승수, EPL 데뷔 무산되나→‘부진 끝 임대 이적 논의’",
-          "source": "스포츠동아",
-          "url": "https://sports.donga.com/sports/article/all/20261229/135283377/1"
-        }
-      },
-      {
-        "keyword": "나이스",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "\"겨울철 집 안에서 보내는 시간 느는데\"... 청호나이스, '온기·위생·숙면'에 초점",
-          "source": "녹색경제신문",
-          "url": "https://www.greened.kr/news/articleView.html?idxno=358963"
-        }
-      },
-      {
-        "keyword": "thứ hạng của everton gặp man city",
-        "traffic_raw": "200+",
-        "traffic": 200,
-        "news": {
-          "title": "Video bóng đá Everton - Man City: Cái kết cay đắng (Ngoại hạng Anh)",
-          "source": "Tin tức 24h",
-          "url": "https://www.24h.com.vn/bong-da/video-bong-da-everton-man-city-cai-ket-cay-dang-ngoai-hang-anh-c48a1823304.html"
-        }
-      },
-      {
-        "keyword": "앤서니 데이비스",
-        "traffic_raw": "100+",
-        "traffic": 100,
-        "news": {
-          "title": "NBA 골든스테이트, '왕조 주역' 그린 내보내고 데이비스 영입",
-          "source": "연합뉴스",
-          "url": "https://www.yna.co.kr/view/AKR20261230031800007"
-        }
-      }
-    ]
-  },
-  {
     "timestamp": "2026-12-30T16:41:57.853615+09:00",
     "label": "16:41",
     "items": [
@@ -623,6 +517,108 @@
           "title": "[단독] 네팔 대홍수 실종 한국인 9명 중 2명 시신 확인…넉 달 만 수습",
           "source": "JTBC",
           "url": "https://news.jtbc.co.kr/article/NB12335690"
+        }
+      }
+    ]
+  },
+  {
+    "timestamp": "2027-01-01T02:41:59.280471+09:00",
+    "label": "02:41",
+    "items": [
+      {
+        "keyword": "새해 첫날",
+        "traffic_raw": "200000+",
+        "traffic": 200000,
+        "news": {
+          "title": "경기도, 연말연시 강설·강추위에 '비상 1단계' 가동",
+          "source": "연합뉴스",
+          "url": "https://www.yna.co.kr/view/AKR20261231096700061"
+        }
+      },
+      {
+        "keyword": "주가",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "\"스페이스X, 앤트로픽 AI 도용했다가 적발\"",
+          "source": "YTN 사이언스",
+          "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612311101405958"
+        }
+      },
+      {
+        "keyword": "황정음",
+        "traffic_raw": "2000+",
+        "traffic": 2000,
+        "news": {
+          "title": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
+          "source": "서울경제",
+          "url": "https://www.sedaily.com/article/20133108"
+        }
+      },
+      {
+        "keyword": "new year's day",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": {
+          "title": "What's open and closed on New Year's Eve and New Year's Day 2027 in CT",
+          "source": "CT Insider",
+          "url": "https://www.ctinsider.com/news/article/new-years-eve-whats-open-closed-ct-2027-22599571.php"
+        }
+      },
+      {
+        "keyword": "이상미",
+        "traffic_raw": "1000+",
+        "traffic": 1000,
+        "news": null
+      },
+      {
+        "keyword": "디스패치",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/entertain/12246832"
+        }
+      },
+      {
+        "keyword": "오늘",
+        "traffic_raw": "500+",
+        "traffic": 500,
+        "news": {
+          "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/"
+        }
+      },
+      {
+        "keyword": "멜론",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 벗어나지 못해” 종영 소감",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/news/hot-issues/12246671"
+        }
+      },
+      {
+        "keyword": "이찬원",
+        "traffic_raw": "200+",
+        "traffic": 200,
+        "news": {
+          "title": "미스터트롯4 마스터 예심 眞 권태하...\"어머니한테 효도하고 파\"",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/"
+        }
+      },
+      {
+        "keyword": "이도현",
+        "traffic_raw": "100+",
+        "traffic": 100,
+        "news": {
+          "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
+          "source": "YTN",
+          "url": "https://www.ytn.co.kr/_sn/0117_202612291048505961"
         }
       }
     ]

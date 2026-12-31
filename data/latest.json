@@ -1,105 +1,101 @@
 {
-  "timestamp": "2026-12-31T18:58:06.909099+09:00",
-  "label": "18:58",
+  "timestamp": "2027-01-01T02:41:59.280471+09:00",
+  "label": "02:41",
   "items": [
     {
-      "keyword": "장례",
-      "traffic_raw": "10000+",
-      "traffic": 10000,
+      "keyword": "새해 첫날",
+      "traffic_raw": "200000+",
+      "traffic": 200000,
       "news": {
-        "title": "빈소 없이 90분간 고인 추모... 새롭게 등장한 ‘작은 장례식’",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/national/welfare-medical/2026/12/31/4OWKPYYFGNC6FCGDXCL7YJ2LCM/"
+        "title": "경기도, 연말연시 강설·강추위에 '비상 1단계' 가동",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261231096700061"
       }
     },
     {
-      "keyword": "초과근무",
+      "keyword": "주가",
       "traffic_raw": "2000+",
       "traffic": 2000,
       "news": {
-        "title": "[단독]공무원 초과근무 인증, 1시간→2시간 완화...\"현장 불만 반영\"",
-        "source": "머니투데이",
-        "url": "https://www.mt.co.kr/policy/2026/12/30/2026123015402031950"
+        "title": "\"스페이스X, 앤트로픽 AI 도용했다가 적발\"",
+        "source": "YTN 사이언스",
+        "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612311101405958"
       }
     },
     {
-      "keyword": "승리",
+      "keyword": "황정음",
+      "traffic_raw": "2000+",
+      "traffic": 2000,
+      "news": {
+        "title": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
+        "source": "서울경제",
+        "url": "https://www.sedaily.com/article/20133108"
+      }
+    },
+    {
+      "keyword": "new year's day",
       "traffic_raw": "1000+",
       "traffic": 1000,
       "news": {
-        "title": "아내 만삭인데…\"승리, 매주 유흥업소 다녔다\" 버닝썬 추가 폭로",
-        "source": "머니투데이",
-        "url": "https://www.mt.co.kr/entertainment/2026/12/31/2026123110593753150"
+        "title": "What's open and closed on New Year's Eve and New Year's Day 2027 in CT",
+        "source": "CT Insider",
+        "url": "https://www.ctinsider.com/news/article/new-years-eve-whats-open-closed-ct-2027-22599571.php"
       }
     },
     {
-      "keyword": "골든스테이트 워리어스 대 휴스턴 로키츠",
+      "keyword": "이상미",
       "traffic_raw": "1000+",
       "traffic": 1000,
-      "news": {
-        "title": "Warriors 106-105 Rockets (Dec 30, 2026) Game Recap",
-        "source": "ESPN",
-        "url": "https://www.espn.com/nba/recap/_/gameId/401910225"
-      }
+      "news": null
     },
     {
-      "keyword": "배스킨라빈스",
+      "keyword": "디스패치",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "배스킨라빈스, 1월 신제품에 초콜릿·츄러스 조합 적용",
-        "source": "로이슈",
-        "url": "https://www.lawissue.co.kr/view.php?ud=202612310954084228204ead0791_12"
+        "title": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/entertain/12246832"
       }
     },
     {
-      "keyword": "경기일보",
+      "keyword": "오늘",
+      "traffic_raw": "500+",
+      "traffic": 500,
+      "news": {
+        "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/"
+      }
+    },
+    {
+      "keyword": "멜론",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "[오늘의 운세/12월 31일]",
-        "source": "동아일보",
-        "url": "https://www.donga.com/news/Culture/article/all/20261231/135294600/2"
+        "title": "음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 벗어나지 못해” 종영 소감",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/hot-issues/12246671"
       }
     },
     {
-      "keyword": "항공기",
+      "keyword": "이찬원",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "아메리칸항공, 상승…여객기 이번주 첫 쿠바 영공 통과",
-        "source": "마켓인",
-        "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01423526645684096"
+        "title": "미스터트롯4 마스터 예심 眞 권태하...\"어머니한테 효도하고 파\"",
+        "source": "조선일보",
+        "url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/"
       }
     },
     {
-      "keyword": "홍백가합전",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "日홍백가합전 남성팀에 정통 엔카가수 '0명'…\"장르 쇠락 방증\"",
-        "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261229128400073"
-      }
-    },
-    {
-      "keyword": "서동주",
-      "traffic_raw": "200+",
-      "traffic": 200,
-      "news": {
-        "title": "서동주, 3배 잭팟 비트코인 팔아 집 사더니…대폭락에 눈물 [머니팁]",
-        "source": "한국경제",
-        "url": "https://www.hankyung.com/article/202612313230v"
-      }
-    },
-    {
-      "keyword": "네팔",
+      "keyword": "이도현",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "[단독] 네팔 대홍수 실종 한국인 9명 중 2명 시신 확인…넉 달 만 수습",
-        "source": "JTBC",
-        "url": "https://news.jtbc.co.kr/article/NB12335690"
+        "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
+        "source": "YTN",
+        "url": "https://www.ytn.co.kr/_sn/0117_202612291048505961"
       }
     }
   ]
