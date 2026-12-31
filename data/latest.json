@@ -1,101 +1,105 @@
 {
-  "timestamp": "2027-01-01T02:41:59.280471+09:00",
-  "label": "02:41",
+  "timestamp": "2027-01-01T07:56:54.637278+09:00",
+  "label": "07:56",
   "items": [
     {
       "keyword": "새해 첫날",
-      "traffic_raw": "200000+",
-      "traffic": 200000,
+      "traffic_raw": "20000+",
+      "traffic": 20000,
       "news": {
-        "title": "경기도, 연말연시 강설·강추위에 '비상 1단계' 가동",
+        "title": "정미년 새해 첫날 전남광주 한파·대설…해돋이 보기 어려워",
         "source": "연합뉴스",
-        "url": "https://www.yna.co.kr/view/AKR20261231096700061"
-      }
-    },
-    {
-      "keyword": "주가",
-      "traffic_raw": "2000+",
-      "traffic": 2000,
-      "news": {
-        "title": "\"스페이스X, 앤트로픽 AI 도용했다가 적발\"",
-        "source": "YTN 사이언스",
-        "url": "https://science.ytn.co.kr/program/view.php?mcd=0082&key=202612311101405958"
-      }
-    },
-    {
-      "keyword": "황정음",
-      "traffic_raw": "2000+",
-      "traffic": 2000,
-      "news": {
-        "title": "황정음, ‘리프팅 시술’ 부작용 여전…“옛날엔 웃으면 엄청 예뻤는데 아직 어색해”",
-        "source": "서울경제",
-        "url": "https://www.sedaily.com/article/20133108"
+        "url": "https://www.yna.co.kr/view/AKR20270101008700054"
       }
     },
     {
       "keyword": "new year's day",
-      "traffic_raw": "1000+",
-      "traffic": 1000,
+      "traffic_raw": "2000+",
+      "traffic": 2000,
       "news": {
-        "title": "What's open and closed on New Year's Eve and New Year's Day 2027 in CT",
-        "source": "CT Insider",
-        "url": "https://www.ctinsider.com/news/article/new-years-eve-whats-open-closed-ct-2027-22599571.php"
+        "title": "Are Michaels, Hobby Lobby open on New Year's Eve 2026, New Year's Day 2027?",
+        "source": "The Providence Journal",
+        "url": "https://www.providencejournal.com/story/shopping/2026/12/31/michaels-hobby-lobby-hours-on-new-years-eve-2026-new-years-day-2027/93438826007/"
       }
     },
     {
-      "keyword": "이상미",
-      "traffic_raw": "1000+",
-      "traffic": 1000,
-      "news": null
-    },
-    {
-      "keyword": "디스패치",
+      "keyword": "골프",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "뷔·장원영, 새해 앞두고 불거진 열애설…SNS서 추측 확산",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/entertain/12246832"
+        "title": "\"일단 부딪혀볼래요\" 닥공여왕의 LPGA 출사표",
+        "source": "이데일리",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=01118486648593456&mediaCodeNo=257"
       }
     },
     {
-      "keyword": "오늘",
+      "keyword": "사직야구장",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "[오늘의 운세] 1월 1일 금요일 (음력 11월 24일 庚辰)",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/national/national_general/2026/12/31/2NQDARV5OVEFLFCEWBR4CRFQZY/"
+        "title": "롯데 옮기면 프로야구 5개 팀이 돔 안방",
+        "source": "국제신문",
+        "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20270101.22002010432"
       }
     },
     {
-      "keyword": "멜론",
+      "keyword": "원자력 잠수함",
+      "traffic_raw": "500+",
+      "traffic": 500,
+      "news": {
+        "title": "한국이 핵잠 연료 구할 방법도 모른다고?…우크라 매체가 ‘빼먹은 사실’ [밀리터리+]",
+        "source": "나우뉴스",
+        "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261231601010"
+      }
+    },
+    {
+      "keyword": "국가유공자",
+      "traffic_raw": "500+",
+      "traffic": 500,
+      "news": {
+        "title": "속초시, 국가유공자 보훈수당 월 5만 원 인상…새해부터 지급",
+        "source": "글로벌이코노믹",
+        "url": "https://www.g-enews.com/article/Society/2026/12/20261230090542813020ae620e86_1"
+      }
+    },
+    {
+      "keyword": "한강 벨트",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 벗어나지 못해” 종영 소감",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/hot-issues/12246671"
+        "title": "서울 아파트 전셋값, 98주만에 상승 멈춰… 매매가는 5주째 하락",
+        "source": "동아일보",
+        "url": "https://www.donga.com/news/Economy/article/all/20261231/135299793/2"
       }
     },
     {
-      "keyword": "이찬원",
+      "keyword": "장은실",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "미스터트롯4 마스터 예심 眞 권태하...\"어머니한테 효도하고 파\"",
+        "title": "[사진]장은실, '드레스에 숨긴 반전 근육'",
         "source": "조선일보",
-        "url": "https://www.chosun.com/culture-life/culture_general/2026/12/31/BRFKYP5WA5AVFDDN7UTPP7OLQU/"
+        "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/30/MIYTGMLDMNSDANZUHBTDCYLBMY/"
       }
     },
     {
-      "keyword": "이도현",
+      "keyword": "추경호",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "이병헌·이동욱·고윤정·이도현 초호화 라인업 완성…영화 '남벌' 크랭크인",
-        "source": "YTN",
-        "url": "https://www.ytn.co.kr/_sn/0117_202612291048505961"
+        "title": "李 \"기본소득 대상 영남이 적은 건 신청을 안 해서\"",
+        "source": "MBC 뉴스",
+        "url": "https://imnews.imbc.com/news/2026/politics/article/10004458_36911.html"
+      }
+    },
+    {
+      "keyword": "넥슨",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "넥슨·엔씨 새 판 짜는데…게임업계 전문경영인 체제 향배는?",
+        "source": "디지털데일리",
+        "url": "https://m.ddaily.co.kr/page/view/2026123108150889218"
       }
     }
   ]
