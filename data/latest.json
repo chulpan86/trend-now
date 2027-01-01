@@ -1,97 +1,105 @@
 {
-  "timestamp": "2027-01-01T20:58:28.264480+09:00",
-  "label": "20:58",
+  "timestamp": "2027-01-02T04:28:59.175349+09:00",
+  "label": "04:28",
   "items": [
     {
-      "keyword": "아버지",
-      "traffic_raw": "2000+",
-      "traffic": 2000,
-      "news": {
-        "title": "“아버지처럼 되긴 싫었다”…‘좋은 아빠’ 되려다 6600만원 빚더미에",
-        "source": "매일경제",
-        "url": "https://www.mk.co.kr/news/economy/12247683"
-      }
-    },
-    {
-      "keyword": "이투데이",
-      "traffic_raw": "1000+",
-      "traffic": 1000,
-      "news": null
-    },
-    {
-      "keyword": "광주광역시",
+      "keyword": "엄지성",
       "traffic_raw": "1000+",
       "traffic": 1000,
       "news": {
-        "title": "[전북의 창] 정읍사랑상품권 1,300억 원 발행…할인율 14%로 상향",
-        "source": "KBS 뉴스",
-        "url": "https://news.kbs.co.kr/news/view.do?ncd=8753751"
+        "title": "[스포츠 영상] 물오른 엄지성‥'돌파도 예술, 슈팅도 예술!'",
+        "source": "MBC 뉴스",
+        "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004320_37004.html"
       }
     },
     {
-      "keyword": "대한민국의 국회의장",
+      "keyword": "알나스르 대 알힐랄",
+      "traffic_raw": "1000+",
+      "traffic": 1000,
+      "news": {
+        "title": "[사우디 리그] 호날두, 슈팅으로 워밍업",
+        "source": "국제뉴스",
+        "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798865"
+      }
+    },
+    {
+      "keyword": "스완지 시티 대 찰턴",
+      "traffic_raw": "1000+",
+      "traffic": 1000,
+      "news": {
+        "title": "Freyr Alexandersson: Swansea City boss plans one beer to toast first home win",
+        "source": "BBC",
+        "url": "https://www.bbc.com/sport/football/articles/cx244977l9e4o?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D"
+      }
+    },
+    {
+      "keyword": "al-nassr vs al-hilal",
       "traffic_raw": "500+",
       "traffic": 500,
-      "news": null
-    },
-    {
-      "keyword": "김정은",
-      "traffic_raw": "200+",
-      "traffic": 200,
       "news": {
-        "title": "김정은, 새해 첫날 ’탄도미사일 요격’ 이례적 주장",
-        "source": "연합뉴스TV",
-        "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101194116Vaw"
+        "title": "Licensable picture: Saudi Pro League - Al Nassr v Al Hilal",
+        "source": "Reuters Connect",
+        "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-hilal/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTExQlVXMUo"
       }
     },
     {
-      "keyword": "송가인",
-      "traffic_raw": "200+",
-      "traffic": 200,
+      "keyword": "롯데하이마트",
+      "traffic_raw": "500+",
+      "traffic": 500,
       "news": {
-        "title": "싸이와 피네이션 식구들, 손글씨로 쓴 새해 다짐",
-        "source": "전자신문",
-        "url": "https://www.etnews.com/20270101000066"
+        "title": "삼성스토어 모바일, ‘삼세페’ 맞춰 트레이더스 20개점 동시 오픈",
+        "source": "동아일보",
+        "url": "https://www.donga.com/news/Culture/article/all/20261231/135297041/1"
       }
     },
     {
-      "keyword": "음악회",
-      "traffic_raw": "200+",
-      "traffic": 200,
+      "keyword": "브리스틀 시티 대 웨스트 햄",
+      "traffic_raw": "500+",
+      "traffic": 500,
       "news": {
-        "title": "정미년, 1월 인천 문화나들이",
-        "source": "기호일보",
-        "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045672"
+        "title": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+        "source": "ESPN",
+        "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham"
       }
     },
     {
-      "keyword": "최주환",
+      "keyword": "종합병원",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "[프로야구] 키움 \"최주환, 타팀 이적 의사 있던 것은 사실…재계약에 집중할 것\"",
-        "source": "뉴스핌",
-        "url": "https://www.newspim.com/news/view/20270101000191"
+        "title": "[줌in제주] 제주 첫 상급종합병원…새해부터 병원 이용 어떻게 달라지나",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261230142200056"
       }
     },
     {
-      "keyword": "레알 마드리드 cf",
+      "keyword": "배준호",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "‘맨유와 공식 합의’ 레알 마드리드, 16세 유망주 JJ 가브리엘 영입",
-        "source": "제민일보",
-        "url": "https://www.jemin.com/news/articleView.html?idxno=856726"
+        "title": "초대박! 韓 축구 이끌 '미래' 배준호, 스토크 떠나 마침내 유럽 빅 클럽 입성하나…\"리옹이 영입 경쟁 선두\"",
+        "source": "Goal.com",
+        "url": "https://www.goal.com/kr/%EB%89%B4%EC%8A%A4/%E1%84%8E%E1%85%A9%E1%84%83%E1%85%A2%E1%84%87%E1%85%A1%E1%86%A8-%E9%9F%93-%E1%84%8E%E1%85%AE%E1%86%A8%E1%84%80%E1%85%AE-%E1%84%8B%E1%85%B5%E1%84%81%E1%85%B3%E1%86%AF-%E1%84%86%E1%85%B5%E1%84%85%E1%85%A2-%E1%84%87%E1%85%A2%E1%84%8C%E1%85%AE%E1%86%AB%E1%84%92%E1%85%A9-%E1%84%89%E1%85%B3%E1%84%90%E1%85%A9%E1%84%8F%E1%85%B3-%E1%84%84%E1%85%A5%E1%84%82%E1%85%A1-%E1%84%86%E1%85%A1%E1%84%8E%E1%85%B5%E1%86%B7%E1%84%82%E1%85%A2-%E1%84%8B%E1%85%B2%E1%84%85%E1%85%A5%E1%86%B8-%E1%84%87%E1%85%B5%E1%86%A8-%E1%84%8F%E1%85%B3%E1%86%AF%E1%84%85%E1%85%A5%E1%86%B8-%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%89%E1%85%A5%E1%86%BC%E1%84%92%E1%85%A1%E1%84%82%E1%85%A1--%E1%84%85%E1%85%B5%E1%84%8B%E1%85%A9%E1%86%BC%E1%84%8B%E1%85%B5-%E1%84%8B%E1%85%A7%E1%86%BC%E1%84%8B%E1%85%B5%E1%86%B8-%E1%84%80%E1%85%A7%E1%86%BC%E1%84%8C%E1%85%A2%E1%86%BC-%E1%84%89%E1%85%A5%E1%86%AB%E1%84%83%E1%85%AE/bltd0a5c9405f3ecc96"
       }
     },
     {
-      "keyword": "전력",
+      "keyword": "네옴 sc 대 알아흘리 사우디",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "Galtier Says NEOM Deserved to Beat Al-Ahli Late On",
+        "source": "jadwallive.com",
+        "url": "https://jadwallive.com/en/news/24071"
+      }
+    },
+    {
+      "keyword": "박해진",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "‘2027 K-에너지 리부트’…수출 1조 달러 너머, 전력이 경쟁력이다",
-        "source": "전기신문",
-        "url": "https://www.electimes.com/news/articleView.html?idxno=376615"
+        "title": "굿파트너2 13회 다시보기 : 믿음의 대가",
+        "source": "programs.sbs.co.kr",
+        "url": "https://programs.sbs.co.kr/drama/goodpartner2/vod/88591/22000641870"
       }
     }
   ]
