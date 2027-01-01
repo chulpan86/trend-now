@@ -1,89 +1,97 @@
 {
-  "timestamp": "2027-01-01T12:28:44.979353+09:00",
-  "label": "12:28",
+  "timestamp": "2027-01-01T20:58:28.264480+09:00",
+  "label": "20:58",
   "items": [
     {
-      "keyword": "대구신문",
-      "traffic_raw": "5000+",
-      "traffic": 5000,
-      "news": null
-    },
-    {
-      "keyword": "김상환",
+      "keyword": "아버지",
       "traffic_raw": "2000+",
       "traffic": 2000,
       "news": {
-        "title": "‘조희대 탄핵’ 맡은 김상환 헌재소장 “첨예한 사건일수록 깊이 숙고”",
-        "source": "경향신문",
-        "url": "https://www.khan.co.kr/article/202612311200111"
+        "title": "“아버지처럼 되긴 싫었다”…‘좋은 아빠’ 되려다 6600만원 빚더미에",
+        "source": "매일경제",
+        "url": "https://www.mk.co.kr/news/economy/12247683"
       }
     },
     {
-      "keyword": "용인반도체클러스터",
+      "keyword": "이투데이",
       "traffic_raw": "1000+",
       "traffic": 1000,
       "news": null
     },
     {
-      "keyword": "여자 월드컵",
-      "traffic_raw": "500+",
-      "traffic": 500,
+      "keyword": "광주광역시",
+      "traffic_raw": "1000+",
+      "traffic": 1000,
       "news": {
-        "title": "여자 축구 ‘황금 세대’ 떴다… “브라질 월드컵에서 일 낼게요”",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/sports/football/2027/01/01/XJCIIVPMDJD4TGHKCOQKN36QRA/"
+        "title": "[전북의 창] 정읍사랑상품권 1,300억 원 발행…할인율 14%로 상향",
+        "source": "KBS 뉴스",
+        "url": "https://news.kbs.co.kr/news/view.do?ncd=8753751"
       }
     },
     {
-      "keyword": "발전",
+      "keyword": "대한민국의 국회의장",
+      "traffic_raw": "500+",
+      "traffic": 500,
+      "news": null
+    },
+    {
+      "keyword": "김정은",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "신인천-개별요금, 부산-직도입…남부발전 LNG 새판 짰다",
+        "title": "김정은, 새해 첫날 ’탄도미사일 요격’ 이례적 주장",
+        "source": "연합뉴스TV",
+        "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101194116Vaw"
+      }
+    },
+    {
+      "keyword": "송가인",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "싸이와 피네이션 식구들, 손글씨로 쓴 새해 다짐",
+        "source": "전자신문",
+        "url": "https://www.etnews.com/20270101000066"
+      }
+    },
+    {
+      "keyword": "음악회",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "정미년, 1월 인천 문화나들이",
+        "source": "기호일보",
+        "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045672"
+      }
+    },
+    {
+      "keyword": "최주환",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "[프로야구] 키움 \"최주환, 타팀 이적 의사 있던 것은 사실…재계약에 집중할 것\"",
+        "source": "뉴스핌",
+        "url": "https://www.newspim.com/news/view/20270101000191"
+      }
+    },
+    {
+      "keyword": "레알 마드리드 cf",
+      "traffic_raw": "200+",
+      "traffic": 200,
+      "news": {
+        "title": "‘맨유와 공식 합의’ 레알 마드리드, 16세 유망주 JJ 가브리엘 영입",
+        "source": "제민일보",
+        "url": "https://www.jemin.com/news/articleView.html?idxno=856726"
+      }
+    },
+    {
+      "keyword": "전력",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "‘2027 K-에너지 리부트’…수출 1조 달러 너머, 전력이 경쟁력이다",
         "source": "전기신문",
-        "url": "https://www.electimes.com/news/articleView.html?idxno=376894"
-      }
-    },
-    {
-      "keyword": "장윤기",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": null
-    },
-    {
-      "keyword": "해양 오염",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": {
-        "title": "“닦아도 닦아도 안떨어져” 바다 덮친 기름에 제주 어민들 한숨",
-        "source": "동아일보",
-        "url": "https://www.donga.com/news/Society/article/all/20261231/135300723/2"
-      }
-    },
-    {
-      "keyword": "채널a",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": null
-    },
-    {
-      "keyword": "구금",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": {
-        "title": "[속보] 캄보디아 구금됐던 경주시 공무원 석방…현지서 불구속 재판",
-        "source": "경향신문",
-        "url": "https://www.khan.co.kr/article/202612312020001"
-      }
-    },
-    {
-      "keyword": "신춘문예",
-      "traffic_raw": "100+",
-      "traffic": 100,
-      "news": {
-        "title": "[2027 경향 신춘문예]시 부문 심사평 “노동·다문화·돌봄 녹여낸 시편…우리 삶에 힘이 되길”",
-        "source": "경향신문",
-        "url": "https://www.khan.co.kr/article/202701010600035"
+        "url": "https://www.electimes.com/news/articleView.html?idxno=376615"
       }
     }
   ]
