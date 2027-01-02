@@ -1,105 +1,101 @@
 {
-  "timestamp": "2027-01-02T09:59:05.499103+09:00",
-  "label": "09:59",
+  "timestamp": "2027-01-02T16:33:35.014703+09:00",
+  "label": "16:33",
   "items": [
     {
-      "keyword": "그냥사람친구",
-      "traffic_raw": "10000+",
-      "traffic": 10000,
+      "keyword": "나 혼자 산다",
+      "traffic_raw": "2000+",
+      "traffic": 2000,
       "news": {
-        "title": "“1등 때문 일부러 사고냈냐”..이서진, ‘리틀 한지민’ 정연 의심에 억울 (‘그사친’)",
-        "source": "Chosunbiz",
-        "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/02/MI3TIM3EMNRGCYJUGYYDSMRSMQ/"
+        "title": "이엘, 인왕산 3층 하우스 공개…“코드 쿤스트와 똑같다”",
+        "source": "동아일보",
+        "url": "https://www.donga.com/news/Entertainment/article/all/20270102/135304728/1"
       }
     },
     {
-      "keyword": "우주소녀",
+      "keyword": "대구 한국가스공사 대 수원 kt",
+      "traffic_raw": "1000+",
+      "traffic": 1000,
+      "news": null
+    },
+    {
+      "keyword": "고양 소노 대 부산 kcc",
       "traffic_raw": "1000+",
       "traffic": 1000,
       "news": {
-        "title": "발매 7년 지났는데 또 1위…새해 첫날마다 소환되는 이 노래",
-        "source": "미주중앙일보",
-        "url": "https://www.koreadaily.com/article/20261231223546067"
+        "title": "[BK 프리뷰] ‘가드진 부상’ 소노와 ’허훈 없는’ KCC, 새해 첫 승의 주인공은?",
+        "source": "바스켓코리아",
+        "url": "https://www.basketkorea.com/news/newsview.php?ncode=1065540455406396"
       }
     },
     {
-      "keyword": "전기 자동차",
-      "traffic_raw": "1000+",
-      "traffic": 1000,
-      "news": {
-        "title": "[모빌리티 ON] KGM, '렉스턴 PHEV' 팝업스토어 운영 外 : 네이버 블로그",
-        "source": "Naver Blog",
-        "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224539098087&redirect=Dlog"
-      }
-    },
-    {
-      "keyword": "드레스",
+      "keyword": "포항시",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "연말 시상식에서 가장 빛났던 드레스의 주인공은 누구?",
-        "source": "W Korea",
-        "url": "https://www.wkorea.com/2027/01/01/%EC%97%B0%EB%A7%90-%EC%8B%9C%EC%83%81%EC%8B%9D%EC%97%90%EC%84%9C-%EA%B0%80%EC%9E%A5-%EB%B9%9B%EB%82%AC%EB%8D%98-%EB%93%9C%EB%A0%88%EC%8A%A4%EC%9D%98-%EC%A3%BC%EC%9D%B8%EA%B3%B5%EC%9D%80-%EB%88%84/"
+        "title": "새해 첫날 제주에 강풍·폭설…항공편 결항·어선 화재도(종합)",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20270101038451056"
       }
     },
     {
-      "keyword": "사기",
+      "keyword": "윤이나",
       "traffic_raw": "500+",
       "traffic": 500,
       "news": {
-        "title": "캄보디아서 北 25세 남성 구금…12억 달러 비트코인 세탁 혐의",
-        "source": "문화일보",
-        "url": "https://www.munhwa.com/article/11642743"
+        "title": "프로골퍼 박성현, 팬카페와 동물보호단체에 2천500만원 기부",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261231084200007"
       }
     },
     {
-      "keyword": "삼성 라이온즈",
-      "traffic_raw": "500+",
-      "traffic": 500,
-      "news": {
-        "title": "10승 투수 없이 우승한 삼성, 내년엔 최강 ‘선발야구’ 시동",
-        "source": "KBS 뉴스",
-        "url": "https://news.kbs.co.kr/news/view.do?ncd=8750476"
-      }
-    },
-    {
-      "keyword": "광주시",
+      "keyword": "입양",
       "traffic_raw": "200+",
       "traffic": 200,
       "news": {
-        "title": "경기 광주시, 경기도 특별조정교부금 152억원 확보…현안 사업 29건 추진",
-        "source": "경기일보",
-        "url": "https://www.kyeonggi.com/article/20261231580223"
+        "title": "보호소 입양견 만남 공간은 통행 많은 곳 피해야",
+        "source": "비건뉴스",
+        "url": "https://www.vegannews.co.kr/news/article.html?no=435728"
       }
     },
     {
-      "keyword": "비발디 파크",
+      "keyword": "천마산",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "\"이런 경험은 처음\"…외국서도 소문 자자한 한국 겨울 명소",
-        "source": "한국경제",
-        "url": "https://www.hankyung.com/article/202612298560i"
+        "title": "친구들과 새해 일출 보러 갔다가…천마산서 고교생 추락해 숨져",
+        "source": "연합뉴스TV",
+        "url": "https://www.yonhapnewstv.co.kr/news/AKR20270102094854hpW"
       }
     },
     {
-      "keyword": "야구선수",
+      "keyword": "충남 아산 fc",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "\"야구 선수들의 무덤\" KBO 출신도 비극…대체 몇 명의 목숨 앗아갔나, 도미니카共 '죽음의 도로'",
-        "source": "Chosunbiz",
-        "url": "https://biz.chosun.com/sports/baseball/2027/01/01/GZSDONBWMZSDGMJUMEYWIOJXGU/"
+        "title": "변성환 감독 손 잡고 출항 준비하는 충남아산…코칭·지원스태프 구성 완료 “자부심 느낄 수 있는 팀 만들겠다”",
+        "source": "스포츠월드",
+        "url": "https://www.sportsworldi.com/newsView/20270101507109"
       }
     },
     {
-      "keyword": "두나무",
+      "keyword": "김해시",
       "traffic_raw": "100+",
       "traffic": 100,
       "news": {
-        "title": "[데스크에서] 점쟁이 노릇하는 ‘관치 경제’",
-        "source": "조선일보",
-        "url": "https://www.chosun.com/opinion/desk/2027/01/01/M3U3T6ZENZDZLH7ANY2PREVE7U/"
+        "title": "[신년사] 정영두 김해시장 \"시민 삶이 시정 판단 기준…성과로 보답할 것\"",
+        "source": "연합뉴스",
+        "url": "https://www.yna.co.kr/view/AKR20261231091600052"
+      }
+    },
+    {
+      "keyword": "송지호 바다하늘길",
+      "traffic_raw": "100+",
+      "traffic": 100,
+      "news": {
+        "title": "영하 14도에도 36만명 몰려…2027년 ‘정미년’ 첫날 풍경",
+        "source": "JTBC",
+        "url": "https://news.jtbc.co.kr/article/NB12335886"
       }
     }
   ]
